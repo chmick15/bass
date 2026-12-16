@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "riff",
     "confiance_tab": "exact-simplifie",
-    "note": "Riff vérifié en ligne (Ultimate-Guitar + BigBassTabs) : fondamentale répétée + note d'approche chromatique en fin de mesure (Si→Do#, Ré→Mi, Fa#→Sol#, Mi→Sol#), avec notes étouffées sur les croches faibles. Version facile : fondamentales en croches seules (exercice 2.1).",
+    "note": "Riff vérifié en ligne (Ultimate-Guitar versions officielles + BigBassTabs, tonalité Si mineur) : par mesure, fondamentale au temps 1, reprise au « et de 2 », ghost note (corde étouffée) au « et de 3 », fondamentale au temps 4, note d'approche au « et de 4 » (Do#, Mi, Sol#, Sol#). Le groove est syncopé : ce ne sont pas des croches régulières.",
     "songsterr": [
       {
         "nom": "Get Lucky",
@@ -155,7 +155,7 @@
       },
       "objectif": "Jouer le riff principal de Get Lucky à 100 BPM, sur la grille Bm-D-F#m-E, avec le moteur de croches.",
       "competence": "Répertoire : disco ; suivi de grille",
-      "explication": "Get Lucky est construit sur 4 accords (Si mineur, Ré, Fa# mineur, Mi) et un riff qui danse sur le moteur de croches. La version pédagogique : fondamentales en croches + accents du riff. Le secret du groove disco : les croches ne sont PAS toutes égales en volume — les temps sont légèrement appuyés, les 'et' plus légers. C'est ce contraste qui fait 'danser'.",
+      "explication": "Get Lucky est construit sur 4 accords (Si mineur, Ré, Fa# mineur, Mi) et un riff qui danse sur le moteur de croches. On commence par la grille en croches (2.1), puis on installe le riff réel syncopé (2.2). Le secret du groove disco : les croches ne sont PAS toutes égales en volume — les temps sont légèrement appuyés, les 'et' plus légers. C'est ce contraste qui fait 'danser'.",
       "position_mains": "Fondamentales : Si = corde A case 2 ; Ré = corde D à vide ; Fa# = corde E case 2 ; Mi = corde E à vide. Le riff utilise la pentatonique de Si mineur autour de ces fondamentales.",
       "echauffement": [
         {
@@ -187,8 +187,8 @@
         },
         {
           "nom": "2.2 — Le riff principal",
-          "description": "Ajouter le motif du riff (simplifié) : sur Si, jouer Si-Si-Si (croches) avec la note d'approche La sur le 'et' de 4, puis même logique sur les autres accords. Version pédagogique : motif répété sur chaque fondamentale.",
-          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|--2-2-2-2-2-4---|--5-5-5-5-5-7---|----------------|----------------|\nE|----------------|----------------|--2-2-2-2-2-4---|--0-0-0-0-0-4---|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Si→Do# | Ré→Mi | Fa#→Sol# | Mi→Sol# : le riff réel, note d'approche sur le dernier 'et')",
+          "description": "Le motif réel, mesure par mesure : fondamentale au temps 1, encore au « et de 2 », ghost note (corde posée sans sonner) au « et de 3 », fondamentale au temps 4, note d'approche au « et de 4 » (Do# vers Ré, Mi vers Fa#, Sol# vers Mi puis vers Si au retour). Jouer lentement (60 BPM) en comptant « 1 et 2 et 3 et 4 et ».",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|2-----2---x-2-4-|5-----5---x-5-7-|----------------|----------------|\nE|----------------|----------------|2-----2---x-2-4-|0-----0---x-0-4-|\n   1 & 2 & 3 & 4 &  ×4  (Si | Ré | Fa# | Mi : fondamentale au temps 1, reprise au « et de 2 », ghost note au « et de 3 », fondamentale au temps 4, note d'approche au « et de 4 » — le riff réel)",
           "diagramme": "Principe du riff disco : fondamentale en croches + 1 note d'approche (ici La) qui 'tire' vers l'accord suivant. Cette note d'approche prépare la notion de chromatisme (semaine 16).",
           "tempo_depart": 85,
           "paliers": [

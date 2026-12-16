@@ -184,8 +184,8 @@
         },
         {
           "nom": "2.2 — Le riff d'Otherside",
-          "description": "Apprendre le riff principal (simplifié) sur la corde A, en noires et croches, 8 répétitions.",
-          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|--3-3-3-3-------|\nE|--5-5-5-3-1-1-1-|--------0-3-3-3-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (La-La-La-Sol, Fa-Fa-Fa-Fa | Do-Do-Do-Do, Mi-Sol-Sol-Sol : riff réel)",
+          "description": "Apprendre le riff principal en croches, 8 répétitions : La-La-La-Sol puis Fa-Fa-Fa-Fa (mesure 1), Do-Do-Do-Do puis Mi-Sol-Sol-Sol (mesure 2). Toutes les notes sont détachées.",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|3-3-3-3---------|--------0-3-3-3-|\nE|5-5-5-3-1-1-1-1-|----------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (La-La-La-Sol, Fa-Fa-Fa-Fa | Do-Do-Do-Do, Mi-Sol-Sol-Sol : riff réel)",
           "diagramme": "Riff simplifié (motif répété) : A-A-C-A-B-A. Doigté : index case 0, majeur case 2, annulaire case 3.",
           "tempo_depart": 60,
           "paliers": [

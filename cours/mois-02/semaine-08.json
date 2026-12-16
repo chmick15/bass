@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "riff",
     "confiance_tab": "exact-simplifie",
-    "note": "Notes du riff vérifiées en ligne (Ultimate-Guitar) : Mi-Mi-Mi-Mi | Mi-Mi-Sol-Mi-La, avec La-Sol en fin de phrase de 4 mesures (E-E-E-E | E-E-G-E-A ... A-G), tout sur la corde E (cases 0, 3, 5). Rythme simplifié en croches ; les notes étouffées de l'original seront ajoutées en semaine 10.",
+    "note": "Riff vérifié en ligne (Ultimate-Guitar, version officielle 2,1 M vues) : mesure 1 = Mi aux temps 1, 2, 3 et au « et de 4 » ; mesure 2 = Mi (1), Mi (« et de 1 »), Sol (2), Mi (« et de 2 »), La (3), puis La (4) et Sol (« et de 4 ») qui rebouclent. Tout sur la corde E (cases 0, 3, 5).",
     "songsterr": [
       {
         "nom": "Another One Bites the Dust",
@@ -218,8 +218,8 @@
         },
         {
           "nom": "2.2 — Le riff complet",
-          "description": "Jouer le riff simplifié en boucle : E-E-E-E (noires et croches) puis G-A-Bb-B. Compter à voix haute.",
-          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|----------------|----------------|----------------|----------------|\nE|0---0---0---0-0-|0-0-3-0-5-5-----|0---0---0---0-0-|0-0-3-0-5-5-5-3-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Mi-Mi-Mi-Mi | Mi-Mi-Sol-Mi-La, en boucle ; La-Sol en fin de phrase)",
+          "description": "Jouer le riff réel en boucle. Mesure 1 : Mi aux temps 1, 2, 3, puis un Mi sur le « et de 4 » qui pousse vers la mesure 2. Mesure 2 : Mi (1), Mi (« et »), Sol (2), Mi (« et »), La (3), puis La (4) et Sol (« et de 4 ») qui rebouclent vers le Mi suivant. Compter à voix haute.",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|----------------|----------------|----------------|----------------|\nE|0---0---0-----0-|0-0-3-0-5---5-3-|0---0---0-----0-|0-0-3-0-5---5-3-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (mesure 1 : Mi aux temps 1-2-3 et « et de 4 » | mesure 2 : Mi-Mi-Sol-Mi-La puis La (4) et Sol (« et de 4 ») : riff réel, en boucle)",
           "diagramme": "Notes : E (à vide) G (3) A (5) Bb (6) B (7). Rythme pédagogique simplifié : l'original joue avec des notes étouffées, ajoutées en semaine 10.",
           "tempo_depart": 60,
           "paliers": [

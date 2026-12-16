@@ -41,9 +41,9 @@
         "exercices": "25 min",
         "enregistrement": "10 min"
       },
-      "objectif": "Jouer le riff de Billie Jean avec son rythme réel (croches et tenues) et des silences synchronisés, en boucle, à 75-80 BPM.",
+      "objectif": "Jouer le riff de Billie Jean avec son rythme réel (8 croches régulières, détachées) et des silences synchronisés, en boucle, à 75-80 BPM.",
       "competence": "Groove : tenues, silences, boucle",
-      "explication": "La semaine passée a posé les notes en noires ; cette semaine, on donne au riff son rythme réel : la note E est jouée et tenue, puis les notes suivantes arrivent en croches avec des silences précis entre elles. Ce contraste tenue/silence est exactement ce qui fait le 'pouls' du morceau. Règle : le silence se prépare comme une note — on décide AVANT de l'étouffer, jamais au dernier moment.",
+      "explication": "La semaine passée a installé les notes du riff en legato. Cette semaine, on donne au riff son caractère réel : 8 croches égales par mesure, mais jouées DÉTACHÉES — chaque note est courte, coupée dès qu'elle a sonné, et le silence entre les notes fait partie du groove. C'est ce contraste son/silence, parfaitement régulier, qui donne à Billie Jean sa pulsation mécanique inimitable. On travaille d'abord la motorisation sur une seule note, puis le riff complet.",
       "position_mains": "Version facile (cordes à vide et cases 2-3 de la corde A). Pour étouffer : le doigt main droite qui vient de jouer se repose sur la corde ; la main gauche relâche sa pression sans quitter la corde.",
       "echauffement": [
         {
@@ -59,9 +59,9 @@
       ],
       "exercices": [
         {
-          "nom": "1.1 — Le rythme du riff, sur une note",
-          "description": "Avant d'ajouter les notes : jouer SEULEMENT la rythmique du riff sur la corde E à vide (notes fantômes). Compter à voix haute.",
-          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|2-----2-2-2-2---|\n   1 & 2 & 3 & 4 &  (Fa# : le rythme du riff, sur la fondamentale)",
+          "nom": "1.1 — La motorisation : 8 croches détachées",
+          "description": "Jouer 8 croches régulières sur Fa# (corde E case 2), chaque note détachée : coupée dès qu'elle a sonné (paume ou levée de doigt). Compter « 1 et 2 et 3 et 4 et » à voix haute.",
+          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|2-2-2-2-2-2-2-2-|\n   1 & 2 & 3 & 4 &  (Fa# : 8 croches régulières détachées — la motorisation du riff)",
           "diagramme": null,
           "tempo_depart": 60,
           "paliers": [
@@ -71,12 +71,12 @@
             75
           ],
           "repetitions": "4 tours de 2 mesures × 3 paliers",
-          "critere_reussite": "Rythme stable à 75 BPM, silences nets."
+          "critere_reussite": "8 croches régulières et détachées à 75 BPM, sans dérapage."
         },
         {
           "nom": "1.2 — Le riff complet avec son rythme",
-          "description": "Appliquer la rythmique aux vraies notes : E (tenue), puis B-D-E en croches, C-B en tenues, silence, A-B. Jouer en boucle.",
-          "tablature": "G|----------------|----------------|\nD|----2---2-------|----2---2-------|\nA|------------2---|------------2---|\nE|2-4---2---4---4-|2-4---2---4---4-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Fa# Do# Mi Fa# | Mi Do# Si Do#, en boucle)",
+          "description": "Appliquer la motorisation aux vraies notes : le riff complet en croches détachées, en boucle. La main gauche reste en position (index sur Fa#/Mi/Si, annulaire sur Do#), seuls les doigts se lèvent pour couper.",
+          "tablature": "G|----------------|----------------|\nD|----2-----2-----|----2-----2-----|\nA|--4-------4-2-4-|--4-------4-2-4-|\nE|2-----2---------|2-----2---------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Fa# Do# Mi Fa# Mi Do# Si Do# : le riff réel, croches détachées, en boucle)",
           "diagramme": "Notes : E (E0) — B (A2) — D (D0) — E (E0) — C (A3) — B (A2) — silence — A (A0) — B (A2).",
           "tempo_depart": 60,
           "paliers": [
@@ -203,8 +203,8 @@
         },
         {
           "nom": "2.3 — Billie Jean avec pointés",
-          "description": "Modifier légèrement le riff de Billie Jean : la 2e note (B) devient pointée. Écouter comment le groove change : plus lourd, plus 'en avant'.",
-          "tablature": "G|----------------|\nD|----2---2-------|\nA|------------2---|\nE|2-4---2---4---4-|\n   1 & 2 & 3 & 4 &  (riff complet, chaque note coupée : pointé)",
+          "description": "Modifier légèrement le riff de Billie Jean : la 2e note (Do#) devient pointée. Écouter comment le groove change : plus lourd, plus « en avant ».",
+          "tablature": "G|----------------|\nD|----2-----2-----|\nA|--4-------4-2-4-|\nE|2-----2---------|\n   1 & 2 & 3 & 4 &  (riff complet, chaque note coupée : détaché)",
           "diagramme": null,
           "tempo_depart": 65,
           "paliers": [
@@ -291,7 +291,7 @@
         {
           "nom": "3.2 — Théorie : écrire le riff de Billie Jean",
           "description": "Écrire la rythmique du riff de Billie Jean (version pédagogique) avec le schéma O/—/· sur 2 mesures, puis vérifier en le jouant.",
-          "tablature": "G|----------------|----------------|\nD|--------0---0---|--------0---0---|\nA|------2---2---2-|------2---2---2-|\nE|0---------------|0---------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
+          "tablature": "G|----------------|----------------|\nD|----2-----2-----|----2-----2-----|\nA|--4-------4-2-4-|--4-------4-2-4-|\nE|2-----2---------|2-----2---------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (le riff à écrire : 8 croches régulières Fa# Do# Mi Fa# Mi Do# Si Do#)",
           "diagramme": "Réponse attendue (version pédagogique) : mesure 1 = O(tenue) O O(tenue) | mesure 2 = O O(tenue) . . — à comparer avec sa propre écriture.",
           "tempo_depart": null,
           "paliers": [],
