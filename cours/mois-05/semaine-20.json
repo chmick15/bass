@@ -33,7 +33,31 @@
     "riff_bpm": 100,
     "riff_source": "",
     "riff_url": "https://www.songsterr.com/a/wsa/daft-punk-lose-yourself-to-dance-bass-tab-s382153",
-    "riff_info": "Riff principal mesuré sur la piste basse Songsterr «  », répété 20 fois dans le morceau, tempo réel 100 BPM ; notes du riff : A# A# A# A# A#."
+    "riff_info": "Le riff attaque sur : 1, 1 a, 2, 3, 3 &. Sous-division dominante : doubles croches. Tonalité probable du riff : A# majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : La# (A2).",
+    "ateliers": [
+      {
+        "slug": "lose-yourself-to-dance",
+        "titre": "Lose Yourself To Dance",
+        "titre_complet": "Daft Punk — Lose Yourself To Dance",
+        "bpm": 100,
+        "source": "",
+        "riff_tab": "G|                                \nD|                                \nA|2     2 2       2   2           \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+        "rythme_tab": "G|                                \nD|                                \nA|0     0 0       0   0           \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+        "rythme_corde": "A",
+        "notes_tab": "G|                \nD|                \nA|2               \nE|                \n   1 & 2 & 3 & 4 &",
+        "analyse_rythme": "Le riff attaque sur : 1, 1 a, 2, 3, 3 &. Sous-division dominante : doubles croches.",
+        "analyse_notes": "Tonalité probable du riff : A# majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : La# (A2).",
+        "plan": [
+          "Rythme à nu : joue la tablature « rythme seul » (une seule corde à vide) en suivant le décompte, à 60 BPM puis 80 BPM, sans manquer une attaque. La régularité passe avant tout.",
+          "Notes isolées : joue la tablature « notes seules » en noires, en repérant chaque case sur le manche ; reviens en position entre deux notes éloignées.",
+          "Assemblage lent : riff complet à 50 % puis 75 % du tempo réel (boutons ×0,5 et ×0,75 sous la tablature du riff).",
+          "Tempo réel (100 BPM) : boucle 🔁 sur la tablature, ou lance la piste Songsterr (lien ci-dessous) et joue le riff par-dessus, puis accompagne tout le morceau."
+        ],
+        "repetitions": 20,
+        "nb_mesures_riff": 1,
+        "url": "https://www.songsterr.com/a/wsa/daft-punk-lose-yourself-to-dance-bass-tab-s382153"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le pattern slap 16es à 80 BPM et l'extrait de Lose Yourself to Dance.",

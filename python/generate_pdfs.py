@@ -271,18 +271,22 @@ def cover_section(w):
     m = w.get("morceau") or {}
     story.append(Paragraph("Repertoire de la semaine", S["h2"]))
     morceau_inner = [P(m.get("note", "")), P("Fiabilite de la tablature : %s" % m.get("confiance_tab", "-"), "small")]
-    if m.get("riff_tab") and "G|" in m.get("riff_tab", ""):
-        morceau_inner.append(P("Riff principal reel (mesure sur la transcription Songsterr de la piste basse) :", "small"))
-        morceau_inner.append(tab_block(m["riff_tab"]))
-        if m.get("riff_bpm"):
-            morceau_inner.append(P("Tempo reel : %d BPM" % m["riff_bpm"], "small"))
-        if m.get("riff_info"):
-            morceau_inner.append(P(m["riff_info"], "small"))
-        if m.get("riff_source"):
-            src = "Piste source : %s" % m["riff_source"]
-            if m.get("riff_url"):
-                src += " — %s" % m["riff_url"]
-            morceau_inner.append(P(src, "small"))
+    for a in m.get("ateliers") or []:
+        morceau_inner.append(P("<b>Atelier %s — tempo reel %d BPM</b>" % (a.get("titre", ""), a.get("bpm", 0))))
+        morceau_inner.append(P("Riff principal reel (piste Songsterr : %s) :" % a.get("source", ""), "small"))
+        morceau_inner.append(tab_block(a["riff_tab"]))
+        morceau_inner.append(P("Rythme analyse : %s" % a.get("analyse_rythme", ""), "small"))
+        morceau_inner.append(P("Notes analysees : %s" % a.get("analyse_notes", ""), "small"))
+        morceau_inner.append(P("Rythme a nu (corde %s a vide) :" % a.get("rythme_corde", ""), "small"))
+        morceau_inner.append(tab_block(a["rythme_tab"]))
+        morceau_inner.append(P("Notes isolees (noires) :", "small"))
+        morceau_inner.append(tab_block(a["notes_tab"]))
+        for i, etape in enumerate(a.get("plan") or [], 1):
+            morceau_inner.append(P("Etape %d : %s" % (i, etape), "small"))
+        if a.get("url"):
+            morceau_inner.append(P("Tablature Songsterr : %s" % a["url"], "small"))
+    if not (m.get("ateliers") or []):
+        pass
     for st in m.get("songsterr") or []:
         morceau_inner.append(P(
             "Tablature interactive avec lecture rythmee (Songsterr, verifiee) : %s — %s" % (st.get("nom", ""), st.get("url", "")),
@@ -386,6 +390,20 @@ def seance_section(s, w):
             ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
         ]))
         story.append(t)
+
+    ateliers = (w.get("morceau") or {}).get("ateliers") or []
+    if ateliers:
+        blob = json.dumps(s, ensure_ascii=False).lower()
+        cles = []
+        for a in ateliers:
+            kw = re.sub(r"[^a-z0-9' ]", " ", a.get("titre", "").lower()).split()
+            if any(t in blob for t in kw if len(t) > 3):
+                cles.append(a)
+        for a in cles:
+            ligne = "Atelier morceau de la semaine : %s (%d BPM)" % (a.get("titre", ""), a.get("bpm", 0))
+            if a.get("url"):
+                ligne += " — tablature Songsterr : %s" % a["url"]
+            story.append(boxed("Morceau", [P(ligne, "small")], bg=ACCENT_SOFT, border=ACCENT))
 
     if s.get("exercices"):
         story.append(Paragraph("Exercices", S["h3"]))

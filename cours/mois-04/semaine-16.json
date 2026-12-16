@@ -32,7 +32,31 @@
     "riff_bpm": 100,
     "riff_source": "Stevie Wonder - Moog Bass",
     "riff_url": "https://www.songsterr.com/a/wsa/stevie-wonder-superstition-bass-tab-s29553",
-    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Stevie Wonder - Moog Bass », répété 17 fois dans le morceau, tempo réel 100 BPM ; 36 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; 296 note(s) de la transcription Songsterr (manche 5-6 cordes) replacée(s) sur un manche 4 cordes ; notes du riff : D# D# D# D#."
+    "riff_info": "Le riff attaque sur : 1, 2, 3, 4. Sous-division dominante : doubles croches. 36 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original). 296 note(s) replacée(s) sur un manche 4 cordes. Tonalité probable du riff : D# majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Ré# (D1).",
+    "ateliers": [
+      {
+        "slug": "superstition",
+        "titre": "Superstition",
+        "titre_complet": "Stevie Wonder — Superstition",
+        "bpm": 100,
+        "source": "Stevie Wonder - Moog Bass",
+        "riff_tab": "G|                                \nD|1       1       1       1       \nA|                                \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+        "rythme_tab": "G|                                \nD|0       0       0       0       \nA|                                \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+        "rythme_corde": "D",
+        "notes_tab": "G|                \nD|1               \nA|                \nE|                \n   1 & 2 & 3 & 4 &",
+        "analyse_rythme": "Le riff attaque sur : 1, 2, 3, 4. Sous-division dominante : doubles croches. 36 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original). 296 note(s) replacée(s) sur un manche 4 cordes.",
+        "analyse_notes": "Tonalité probable du riff : D# majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Ré# (D1).",
+        "plan": [
+          "Rythme à nu : joue la tablature « rythme seul » (une seule corde à vide) en suivant le décompte, à 60 BPM puis 80 BPM, sans manquer une attaque. La régularité passe avant tout.",
+          "Notes isolées : joue la tablature « notes seules » en noires, en repérant chaque case sur le manche ; reviens en position entre deux notes éloignées.",
+          "Assemblage lent : riff complet à 50 % puis 75 % du tempo réel (boutons ×0,5 et ×0,75 sous la tablature du riff).",
+          "Tempo réel (100 BPM) : boucle 🔁 sur la tablature, ou lance la piste Songsterr (lien ci-dessous) et joue le riff par-dessus, puis accompagne tout le morceau."
+        ],
+        "repetitions": 17,
+        "nb_mesures_riff": 1,
+        "url": "https://www.songsterr.com/a/wsa/stevie-wonder-superstition-bass-tab-s29553"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le motif de doubles croches à 60 BPM, le motif octave slap, et la transcription du riff.",

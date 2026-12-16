@@ -197,6 +197,86 @@ def tab_ascii(riff, nb_mesures_riff, sub):
     return "\n".join(corps) + "\n" + count
 
 
+MAJ = ["C", "D", "E", "F", "G", "A", "B"]
+GAMMES = {
+    "majeur": [0, 2, 4, 5, 7, 9, 11],
+    "mineur": [0, 2, 3, 5, 7, 8, 10],
+}
+
+
+def tonalite_probable(evs):
+    """Tonalité la plus compatible avec les hauteurs jouées.
+
+    La note la plus jouée par la basse est presque toujours la tonique ;
+    si elle correspond au relatif mineur du meilleur mode majeur, on nomme
+    la tonalité en mineur. À confirmer à l'oreille : une basse seule ne
+    tranche pas toujours.
+    """
+    histo = [0] * 12
+    for e in evs:
+        histo[e["m"] % 12] += 1
+    tonic_max = max(range(12), key=lambda p: (histo[p], p == 0))
+    scores = {}
+    for tonic in range(12):
+        for mode, degres in GAMMES.items():
+            scores[(tonic, mode)] = sum(histo[(tonic + d) % 12] for d in degres)
+    # égalité départagée par la tonique la plus jouée
+    (tonic, mode), score = max(
+        scores.items(), key=lambda kv: (kv[1], kv[0][0] == tonic_max))
+    if mode == "majeur" and tonic_max == (tonic + 9) % 12:
+        return "%s mineur (relatif de %s majeur)" % (NOMS[tonic_max], NOMS[tonic])
+    return "%s %s" % (NOMS[tonic], mode)
+
+
+def label_position(t):
+    """Position dans la mesure en vocabulaire de décompte français."""
+    temps = int(t)
+    frac = t - temps
+    suffixe = {0.0: "", 0.25: " e", 0.5: " &", 0.75: " a"}.get(round(frac, 2))
+    if suffixe is None:
+        return None
+    return str(temps + 1) + suffixe
+
+
+def positions_rythme(riff):
+    """Liste triée des attaques du riff, en décompte français."""
+    labels = []
+    for t in sorted({e["t"] for e in riff}):
+        lb = label_position(t)
+        if lb:
+            labels.append(lb)
+    return labels
+
+
+def tab_rythme(riff, nb_mesures, sub):
+    """Le même rythme, joué sur la corde la plus utilisée du riff, à vide."""
+    from collections import Counter
+    cordes = Counter(e["c"] for e in riff)
+    corde = cordes.most_common(1)[0][0]
+    nom_corde = STR_LIGNES[corde]
+    riff_simple = [dict(e, f=0) for e in riff]
+    tab = tab_ascii(riff_simple, nb_mesures, sub)
+    return tab, nom_corde
+
+
+def tab_notes(riff):
+    """Les hauteurs du riff, une par temps (noires), au doigté du riff."""
+    vues = set()
+    uniques = []
+    for e in riff:
+        cle = (e["c"], e["f"])
+        if cle not in vues:
+            vues.add(cle)
+            uniques.append(e)
+    par_mesure = 4
+    nb = max(1, -(-len(uniques) // par_mesure))
+    faux = []
+    for i, e in enumerate(uniques):
+        faux.append(dict(e, t=float(i % par_mesure) + (i // par_mesure) * 4,
+                         d=1.0, s=False))
+    return tab_ascii(faux, nb, 2), uniques
+
+
 def main():
     data = json.load(open(ANALYSE))
     index = {p["slug"]: p for p in json.load(
@@ -237,6 +317,9 @@ def main():
             source_slug, song_id) if source_slug else (
             "https://www.songsterr.com/a/wsa/%s-bass-tab-s%d" % (slug, song_id or 0))
         notes_nom = " ".join(midi_nom(e["m"]) for e in riff)
+        tab_ry, corde_ry = tab_rythme(riff, nb_r, sub)
+        tab_no, notes_uniques = tab_notes(riff)
+        pos = positions_rythme(riff)
         resultats[slug] = {
             "titre": p["titre"],
             "bpm": p["bpm"],
@@ -259,6 +342,14 @@ def main():
                 for e in riff
             ],
             "tab": tab_ascii(riff, nb_r, sub),
+            "tonalite_probable": tonalite_probable(riff),
+            "positions_rythme": pos,
+            "notes_uniques": [
+                {"nom": midi_nom(e["m"]), "c": e["c"], "f": e["f"]} for e in notes_uniques
+            ],
+            "rythme_tab": tab_ry,
+            "rythme_corde": corde_ry,
+            "notes_tab": tab_no,
         }
         print("OK %-22s BPM %-4s riff %d mesure(s) x%d  %s" % (
             slug, p["bpm"], nb_r, rep, notes_nom[:60]))

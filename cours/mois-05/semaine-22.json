@@ -30,7 +30,31 @@
     "riff_bpm": 122,
     "riff_source": "Track 1",
     "riff_url": "https://www.songsterr.com/a/wsa/daft-punk-around-the-world-bass-tab-s83791",
-    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Track 1 », répété 4 fois dans le morceau, tempo réel 122 BPM ; 57 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; notes du riff : A E F# E D C B A G."
+    "riff_info": "Le riff attaque sur : 1, 1 &, 2, 2 &, 3, 3 &, 4. Sous-division dominante : doubles croches. 57 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original). Tonalité probable du riff : E mineur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : La (A0) — Mi (D2) — Fa# (D4) — Ré (A5) — Do (A3) — Si (A2) — La (E5) — Sol (E3).",
+    "ateliers": [
+      {
+        "slug": "around-the-world",
+        "titre": "Around The World",
+        "titre_complet": "Daft Punk — Around The World",
+        "bpm": 122,
+        "source": "Track 1",
+        "riff_tab": "G|                                \nD|4   2                           \nA|0       5   3   2               \nE|                    5   3       \n   1 e & a 2 e & a 3 e & a 4 e & a",
+        "rythme_tab": "G|                                \nD|0   0                           \nA|0       0   0   0               \nE|                    0   0       \n   1 e & a 2 e & a 3 e & a 4 e & a",
+        "rythme_corde": "A",
+        "notes_tab": "G|                |                \nD|    2   4       |                \nA|0           5   |3   2           \nE|                |        5   3   \n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
+        "analyse_rythme": "Le riff attaque sur : 1, 1 &, 2, 2 &, 3, 3 &, 4. Sous-division dominante : doubles croches. 57 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original).",
+        "analyse_notes": "Tonalité probable du riff : E mineur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : La (A0) — Mi (D2) — Fa# (D4) — Ré (A5) — Do (A3) — Si (A2) — La (E5) — Sol (E3).",
+        "plan": [
+          "Rythme à nu : joue la tablature « rythme seul » (une seule corde à vide) en suivant le décompte, à 60 BPM puis 80 BPM, sans manquer une attaque. La régularité passe avant tout.",
+          "Notes isolées : joue la tablature « notes seules » en noires, en repérant chaque case sur le manche ; reviens en position entre deux notes éloignées.",
+          "Assemblage lent : riff complet à 50 % puis 75 % du tempo réel (boutons ×0,5 et ×0,75 sous la tablature du riff).",
+          "Tempo réel (122 BPM) : boucle 🔁 sur la tablature, ou lance la piste Songsterr (lien ci-dessous) et joue le riff par-dessus, puis accompagne tout le morceau."
+        ],
+        "repetitions": 4,
+        "nb_mesures_riff": 1,
+        "url": "https://www.songsterr.com/a/wsa/daft-punk-around-the-world-bass-tab-s83791"
+      }
+    ]
   },
   "bilan": {
     "mois": 5,

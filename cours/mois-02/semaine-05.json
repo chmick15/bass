@@ -32,7 +32,31 @@
     "riff_bpm": 117,
     "riff_source": "Louis Johnson | Music Man StingRay | Electric Bass",
     "riff_url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586",
-    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Louis Johnson | Music Man StingRay | Electric Bass », répété 96 fois dans le morceau, tempo réel 117 BPM ; notes du riff : F# F# C# E F# F# E C# B C#."
+    "riff_info": "Le riff attaque sur : 1, 1 &, 2, 2 &, 3, 3 &, 4, 4 &. Sous-division dominante : doubles croches. Tonalité probable du riff : F# mineur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Fa# (D4) — Fa# (E2) — Do# (A4) — Mi (D2) — Si (A2).",
+    "ateliers": [
+      {
+        "slug": "billie-jean",
+        "titre": "Billie Jean",
+        "titre_complet": "Michael Jackson — Billie Jean",
+        "bpm": 117,
+        "source": "Louis Johnson | Music Man StingRay | Electric Bass",
+        "riff_tab": "G|                                \nD|4       2   4   2               \nA|    4               4   2   4   \nE|2           2                   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+        "rythme_tab": "G|                                \nD|0       0   0   0               \nA|    0               0   0   0   \nE|0           0                   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+        "rythme_corde": "D",
+        "notes_tab": "G|                |                \nD|4           2   |                \nA|        4       |2               \nE|    2           |                \n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
+        "analyse_rythme": "Le riff attaque sur : 1, 1 &, 2, 2 &, 3, 3 &, 4, 4 &. Sous-division dominante : doubles croches.",
+        "analyse_notes": "Tonalité probable du riff : F# mineur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Fa# (D4) — Fa# (E2) — Do# (A4) — Mi (D2) — Si (A2).",
+        "plan": [
+          "Rythme à nu : joue la tablature « rythme seul » (une seule corde à vide) en suivant le décompte, à 60 BPM puis 80 BPM, sans manquer une attaque. La régularité passe avant tout.",
+          "Notes isolées : joue la tablature « notes seules » en noires, en repérant chaque case sur le manche ; reviens en position entre deux notes éloignées.",
+          "Assemblage lent : riff complet à 50 % puis 75 % du tempo réel (boutons ×0,5 et ×0,75 sous la tablature du riff).",
+          "Tempo réel (117 BPM) : boucle 🔁 sur la tablature, ou lance la piste Songsterr (lien ci-dessous) et joue le riff par-dessus, puis accompagne tout le morceau."
+        ],
+        "repetitions": 96,
+        "nb_mesures_riff": 1,
+        "url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer la pentatonique aller-retour au meilleur tempo et le riff de Billie Jean en noires.",

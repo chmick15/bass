@@ -75,8 +75,24 @@ node tests/check_riffs.js             # round-trip : chaque tab relue par le par
 Notes d'analyse :
 - les positions en triolet (1/6, 1/3 de temps) et les syncopes en 32e sont
   quantifiées au double-croche le plus proche ; l'écart et le nombre de notes
-  concernées sont indiqués dans `riff_info` de chaque semaine ;
+  concernées sont indiqués dans l'atelier de chaque semaine ;
 - les transcriptions écrites sur manche 5-6 cordes (superstition,
   higher-ground, hysteria, sna) sont replacées sur un manche 4 cordes ;
 - Chan Chan n'a pas de snapshot Songsterr exploitable : sa tablature de cours
   provient des sources vérifiées antérieures (non régénérée par ce pipeline).
+
+## Ateliers morceaux (cours orienté musique)
+
+`sync_morceaux.py` écrit `morceau.ateliers[]` dans chaque semaine : un atelier
+par morceau, construit sur l'analyse réelle du riff — rythme attaqué en
+décompte français, tonalité probable du riff (note la plus jouée + meilleur
+gamme), notes avec leur case, et deux tablatures dérivées :
+
+- **rythme à nu** : le rythme exact du riff sur une corde à vide ;
+- **notes isolées** : les hauteurs du riff en noires, au doigté du riff.
+
+Chaque atelier donne un plan en 4 étapes (rythme à nu -> notes isolées ->
+assemblage lent -> tempo réel avec boucle ou piste Songsterr) et le lien
+direct vers la tablature Songsterr. Le site affiche l'atelier dans la page
+semaine et un encadré avec le lien Songsterr dans chaque séance qui mentionne
+le morceau ; les PDF portent les mêmes blocs.

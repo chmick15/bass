@@ -687,3 +687,16 @@ details.strudel-mini p { padding: 0 12px 10px; }
 .tab-rate.active, .tab-loop.active {
   background: var(--accent, #b05c2a); color: #fff; opacity: 1; font-weight: 600;
 }
+
+/* Ateliers morceaux (analyse Songsterr) */
+.atelier {
+  border: 1px solid var(--accent, #b05c2a); border-radius: 10px;
+  padding: 10px 14px; margin: 10px 0; background: var(--accent-soft, #f9f5ec);
+}
+.atelier h4 { margin: 4px 0 8px; }
+.atelier details { margin: 8px 0; }
+.atelier details summary { cursor: pointer; font-weight: 600; }
+.atelier-box {
+  border: 1px dashed var(--accent, #b05c2a); border-radius: 8px;
+  padding: 8px 12px; margin: 10px 0; background: var(--accent-soft, #f9f5ec);
+}

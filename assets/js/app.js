@@ -280,6 +280,46 @@
     return html;
   }
 
+  function morceauKeyword(atelier) {
+    return (atelier.titre || "").toLowerCase().replace(/[^a-z0-9' ]/g, " ").trim();
+  }
+
+  function seanceMentionneMorceau(s, w) {
+    if (!w.morceau || !w.morceau.ateliers) return false;
+    var blob = JSON.stringify(s).toLowerCase();
+    return w.morceau.ateliers.some(function (a) {
+      var kw = morceauKeyword(a).split(/\s+/).filter(function (t) { return t.length > 3; });
+      return kw.some(function (t) { return blob.indexOf(t) >= 0; });
+    });
+  }
+
+  function atelierMorceauHTML(w, compact) {
+    if (!w.morceau || !w.morceau.ateliers || !w.morceau.ateliers.length) return "";
+    var html = "";
+    w.morceau.ateliers.forEach(function (a) {
+      html += '<div class="atelier">';
+      html += "<h4>🎧 " + esc(a.titre) + " — atelier riff <span class='chip accent'>" + a.bpm + " BPM</span></h4>";
+      html += "<p><strong>Riff principal réel</strong> (piste Songsterr : " + esc(a.source) + ") :</p>";
+      html += renderTab(a.riff_tab, a.bpm);
+      if (a.analyse_rythme) html += '<p class="small"><strong>Rythme analysé :</strong> ' + esc(a.analyse_rythme) + "</p>";
+      if (a.analyse_notes) html += '<p class="small"><strong>Notes analysées :</strong> ' + esc(a.analyse_notes) + "</p>";
+      html += "<details><summary>Rythme à nu — " + esc(CORDE_LABELS[a.rythme_corde] || a.rythme_corde) + " à vide</summary>";
+      html += renderTab(a.rythme_tab, a.bpm) + "</details>";
+      html += "<details><summary>Notes isolées — les hauteurs du riff en noires</summary>";
+      html += renderTab(a.notes_tab, 60) + "</details>";
+      if (a.plan && a.plan.length) {
+        html += "<p><strong>Plan de travail en 4 étapes :</strong></p><ol>";
+        a.plan.forEach(function (p) { html += "<li>" + esc(p) + "</li>"; });
+        html += "</ol>";
+      }
+      if (a.url) html += '<p><a class="btn btn-small" href="' + esc(a.url) + '" target="_blank" rel="noopener">🎸 Ouvrir la tablature ' + esc(a.titre) + " sur Songsterr ↗</a></p>";
+      html += "</div>";
+    });
+    return html;
+  }
+
+  var CORDE_LABELS = { G: "corde G (aiguë)", D: "corde D", A: "corde A", E: "corde E (grave)" };
+
   function renderSeance(id) {
     var found = seanceById(id);
     if (!found) return "<p class='empty'>Séance introuvable.</p>";
@@ -305,6 +345,21 @@
         html += chip(k + " : " + s.repartition[k]);
       });
       html += "</div>";
+    }
+    if (seanceMentionneMorceau(s, w)) {
+      var boxHtml = '<div class="atelier-box">🎧 <strong>Atelier morceau de la semaine :</strong> ';
+      boxHtml += w.morceau.ateliers.map(function (a) {
+        return esc(a.titre) + " (" + a.bpm + " BPM)";
+      }).join(" · ");
+      if (w.morceau.ateliers.length === 1 && w.morceau.ateliers[0].url) {
+        boxHtml += ' — <a href="' + esc(w.morceau.ateliers[0].url) + '" target="_blank" rel="noopener">tablature Songsterr ↗</a>';
+      } else {
+        w.morceau.ateliers.forEach(function (a) {
+          if (a.url) boxHtml += ' — <a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.titre) + " ↗</a>";
+        });
+      }
+      boxHtml += ' · <a href="#/semaine/' + w.semaine + '">voir l\'atelier complet (riff, rythme, notes, plan)</a></div>';
+      html += boxHtml;
     }
     html += '<div class="seance-complete-box">';
     html += '<button class="btn ' + (st.done ? "done" : "btn-primary") + '" id="toggleDone">' +
@@ -430,13 +485,7 @@
       html += "<p>" + chip("Catégorie " + w.morceau.categorie, "accent") + chip(w.morceau.type) +
         chip(w.morceau.confiance_tab, "blue") + "</p>";
       if (w.morceau.riff_tab && /[GDAE]\|/.test(w.morceau.riff_tab)) {
-        html += "<p><strong>Riff principal réel</strong> — mesuré sur la transcription Songsterr de la piste basse :</p>";
-        html += renderTab(w.morceau.riff_tab, w.morceau.riff_bpm || 100);
-        if (w.morceau.riff_info) html += '<p class="small">' + esc(w.morceau.riff_info) + "</p>";
-        if (w.morceau.riff_source) {
-          html += '<p class="small">Piste source : <strong>' + esc(w.morceau.riff_source) + "</strong>" +
-            (w.morceau.riff_url ? ' — <a href="' + esc(w.morceau.riff_url) + '" target="_blank" rel="noopener">voir sur Songsterr ↗</a>' : "") + "</p>";
-        }
+        html += atelierMorceauHTML(w);
       }
       if (w.morceau.songsterr && w.morceau.songsterr.length) {
         html += '<p>🎸 <strong>Tablature interactive avec lecture rythmée (Songsterr, vérifiée) :</strong></p><ul>';
