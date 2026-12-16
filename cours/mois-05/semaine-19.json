@@ -19,7 +19,7 @@
     "nom": "Muse — Starlight (simplifié) + Queen — Don't Stop Me Now (simplifié)",
     "categorie": "A",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Starlight : progression réelle vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : Si-Do#m-Sol#m-Mi aux couplets, fondamentales pumpées en croches/doubles croches avec note d'approche en fin de mesure. DSMN : extrait simplifié du couplet. Lignes exactes croisées avec les ressources vérifiées.",
     "songsterr": [
       {
@@ -32,7 +32,12 @@
         "titre": "Don't Stop Me Now Bass Tab by Queen",
         "url": "https://www.songsterr.com/a/wsa/queen-dont-stop-me-now-bass-tab-s41082"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|                                \nA|5   5   5   5   5   5   5       \nE|                            5   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 90,
+    "riff_source": "John Deacon - Bass Guitar",
+    "riff_url": "https://www.songsterr.com/a/wsa/queen-dont-stop-me-now-bass-tab-s41082",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « John Deacon - Bass Guitar », répété 8 fois dans le morceau, tempo réel 90 BPM ; notes du riff : D D D D D D D A."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff de Starlight à 90 BPM et la question-réponse composée.",

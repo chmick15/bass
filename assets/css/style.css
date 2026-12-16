@@ -678,3 +678,12 @@ details.strudel-mini p { padding: 0 12px 10px; }
   background: var(--accent, #b05c2a);
   color: #fff; font-weight: 700;
 }
+
+/* Vitesse de lecture et boucle des tablatures */
+.tab-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.tab-rates { display: inline-flex; gap: 4px; }
+.tab-rate, .tab-loop { cursor: pointer; opacity: 0.75; }
+.tab-rate:hover, .tab-loop:hover { opacity: 1; }
+.tab-rate.active, .tab-loop.active {
+  background: var(--accent, #b05c2a); color: #fff; opacity: 1; font-weight: 600;
+}

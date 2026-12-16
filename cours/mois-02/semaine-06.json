@@ -18,7 +18,7 @@
     "nom": "Michael Jackson — Billie Jean (riff complet, version simplifiée)",
     "categorie": "A",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Riff réel en Fa# mineur (vérifié en ligne) : Fa#-Do#-Mi-Fa#-Mi-Do#-Si-Do#, en boucle. L'objectif du mois est le groove en boucle et le pointé, pas la reprise intégrale.",
     "songsterr": [
       {
@@ -26,7 +26,12 @@
         "titre": "Billie Jean Bass Tab by Michael Jackson",
         "url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|4       2   4   2               \nA|    4               4   2   4   \nE|2           2                   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 117,
+    "riff_source": "Louis Johnson | Music Man StingRay | Electric Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Louis Johnson | Music Man StingRay | Electric Bass », répété 96 fois dans le morceau, tempo réel 117 BPM ; notes du riff : F# F# C# E F# F# E C# B C#."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff de Billie Jean en boucle au meilleur tempo et 3 dictées rythmiques réussies.",

@@ -9,31 +9,85 @@
     "Finaliser et enregistrer la composition n°2 (4 mesures sur 2 accords)",
     "Comparer les bilans M1, M2, M3 et décider des priorités du mois 4"
   ],
-  "competences_semaine": ["Endurance", "Consolidation générale", "Auto-évaluation", "Slap : consolidation"],
+  "competences_semaine": [
+    "Endurance",
+    "Consolidation générale",
+    "Auto-évaluation",
+    "Slap : consolidation"
+  ],
   "morceau": {
     "nom": "Reprises au choix (Is This Love, Otherside, Get Lucky, Billie Jean, ABTD, Under Pressure)",
     "categorie": "A",
     "type": "reprise",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Semaine de bilan : on rejoue le répertoire acquis, aucun nouveau morceau.",
     "songsterr": [
-      { "nom": "Is This Love", "titre": "Is This Love Bass Tab by Bob Marley and The Wailers", "url": "https://www.songsterr.com/a/wsa/bob-marley-is-this-love-bass-tab-s12614" },
-      { "nom": "Otherside", "titre": "Otherside Bass Tab by Red Hot Chili Peppers", "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-otherside-bass-tab-s23785" },
-      { "nom": "Get Lucky", "titre": "Get Lucky Bass Tab by Daft Punk ft. Pharrell Williams & Nile Rodgers", "url": "https://www.songsterr.com/a/wsa/daft-punk-get-lucky-bass-tab-s381654" },
-      { "nom": "Billie Jean", "titre": "Billie Jean Bass Tab by Michael Jackson", "url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586" },
-      { "nom": "Another One Bites the Dust", "titre": "Another One Bites the Dust Bass Tab by Queen", "url": "https://www.songsterr.com/a/wsa/queen-another-one-bites-the-dust-bass-tab-s371" },
-      { "nom": "Under Pressure", "titre": "Under Pressure Bass Tab by Queen, David Bowie", "url": "https://www.songsterr.com/a/wsa/queen-david-bowie-under-pressure-bass-tab-s17042" }
-    ]
+      {
+        "nom": "Is This Love",
+        "titre": "Is This Love Bass Tab by Bob Marley and The Wailers",
+        "url": "https://www.songsterr.com/a/wsa/bob-marley-is-this-love-bass-tab-s12614"
+      },
+      {
+        "nom": "Otherside",
+        "titre": "Otherside Bass Tab by Red Hot Chili Peppers",
+        "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-otherside-bass-tab-s23785"
+      },
+      {
+        "nom": "Get Lucky",
+        "titre": "Get Lucky Bass Tab by Daft Punk ft. Pharrell Williams & Nile Rodgers",
+        "url": "https://www.songsterr.com/a/wsa/daft-punk-get-lucky-bass-tab-s381654"
+      },
+      {
+        "nom": "Billie Jean",
+        "titre": "Billie Jean Bass Tab by Michael Jackson",
+        "url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586"
+      },
+      {
+        "nom": "Another One Bites the Dust",
+        "titre": "Another One Bites the Dust Bass Tab by Queen",
+        "url": "https://www.songsterr.com/a/wsa/queen-another-one-bites-the-dust-bass-tab-s371"
+      },
+      {
+        "nom": "Under Pressure",
+        "titre": "Under Pressure Bass Tab by Queen, David Bowie",
+        "url": "https://www.songsterr.com/a/wsa/queen-david-bowie-under-pressure-bass-tab-s17042"
+      }
+    ],
+    "riff_tab": "G|                2   2           \nD|    2   4                   4   \nA|4                               \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 120,
+    "riff_source": "",
+    "riff_url": "https://www.songsterr.com/a/wsa/bob-marley-is-this-love-bass-tab-s12614",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr «  », répété 16 fois dans le morceau, tempo réel 120 BPM ; 68 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; notes du riff : C# E F# A A F#."
   },
   "bilan": {
     "type": "bilan-mensuel",
     "mois": 3,
     "tests": [
-      { "nom": "Test endurance", "protocole": "10 minutes de croches continues : 4 mesures corde A, 4 mesures corde E, 4 mesures pentatonique, en boucle, à 90 BPM. Filmé.", "objectif": "10 minutes sans dérapage ni tension croissante." },
-      { "nom": "Test rythme mixte", "protocole": "4 mesures mêlant noires, croches, contretemps et pointés (exercice de la séance 2), meilleur tempo propre.", "objectif": "75 BPM." },
-      { "nom": "Test oreille", "protocole": "Dictée mélodique : 3 phrases de 3 notes (cordes E/A, cases 1-7), entendues 2 fois chacune. + 5 accords M/m.", "objectif": "2/3 dictées ; 5/5 accords." },
-      { "nom": "Test slap", "protocole": "8 mesures de thumb avec notes fantômes (ghost) à 65 BPM, filmé : régularité + absence de tension.", "objectif": "65 BPM régulier et relâché." },
-      { "nom": "Test répertoire", "protocole": "Rejouer 2 morceaux au choix de la liste, en boucle, 2 minutes chacun.", "objectif": "Tempos cibles atteints sur les morceaux choisis." }
+      {
+        "nom": "Test endurance",
+        "protocole": "10 minutes de croches continues : 4 mesures corde A, 4 mesures corde E, 4 mesures pentatonique, en boucle, à 90 BPM. Filmé.",
+        "objectif": "10 minutes sans dérapage ni tension croissante."
+      },
+      {
+        "nom": "Test rythme mixte",
+        "protocole": "4 mesures mêlant noires, croches, contretemps et pointés (exercice de la séance 2), meilleur tempo propre.",
+        "objectif": "75 BPM."
+      },
+      {
+        "nom": "Test oreille",
+        "protocole": "Dictée mélodique : 3 phrases de 3 notes (cordes E/A, cases 1-7), entendues 2 fois chacune. + 5 accords M/m.",
+        "objectif": "2/3 dictées ; 5/5 accords."
+      },
+      {
+        "nom": "Test slap",
+        "protocole": "8 mesures de thumb avec notes fantômes (ghost) à 65 BPM, filmé : régularité + absence de tension.",
+        "objectif": "65 BPM régulier et relâché."
+      },
+      {
+        "nom": "Test répertoire",
+        "protocole": "Rejouer 2 morceaux au choix de la liste, en boucle, 2 minutes chacun.",
+        "objectif": "Tempos cibles atteints sur les morceaux choisis."
+      }
     ],
     "regle_progression": "Critère non atteint = priorité de la séance facultative de la semaine 14. Le mois 4 démarre dans tous les cas."
   },
@@ -43,14 +97,27 @@
       "id": "S13-A1",
       "titre": "Test endurance et consolidation technique",
       "duree_min": 50,
-      "repartition": { "echauffement": "10 min", "test_endurance": "15 min", "reprise_ciblee": "20 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "10 min",
+        "test_endurance": "15 min",
+        "reprise_ciblee": "20 min",
+        "notes": "5 min"
+      },
       "objectif": "Mesurer l'endurance réelle (10 min de croches) et consolider le point faible technique du mois.",
       "competence": "Endurance ; auto-évaluation",
       "explication": "L'endurance révèle les défauts cachés : une tension minime au début devient bloquante au bout de 5 minutes. Protocole : 10 minutes de croches en alternant des contextes simples (corde A, corde E, pentatonique). Les pauses sont autorisées (15 s toutes les 4 mesures) mais le chrono court. On filme : la vidéo montre les épaules, la respiration, la main.",
       "position_mains": "Vérification complète avant le test : épaules basses, poignet neutre, respiration libre.",
       "echauffement": [
-        { "nom": "Tour des acquis M3", "contenu": "Pentatonique 3 tonalités + ligatures + reggae, 1 passage chacun.", "duree": "8 min" },
-        { "nom": "Respiration et relâchement", "contenu": "2 minutes : secouer les mains, respirer profondément 5 fois.", "duree": "2 min" }
+        {
+          "nom": "Tour des acquis M3",
+          "contenu": "Pentatonique 3 tonalités + ligatures + reggae, 1 passage chacun.",
+          "duree": "8 min"
+        },
+        {
+          "nom": "Respiration et relâchement",
+          "contenu": "2 minutes : secouer les mains, respirer profondément 5 fois.",
+          "duree": "2 min"
+        }
       ],
       "exercices": [
         {
@@ -59,7 +126,9 @@
           "tablature": "pattern : A(0) ×4 mesures | E(0) ×4 | pentatonique Em aller-retour ×4 — en boucle",
           "diagramme": null,
           "tempo_depart": 90,
-          "paliers": [90],
+          "paliers": [
+            90
+          ],
           "repetitions": "1 prise officielle",
           "critere_reussite": "10 minutes tenues, régularité constante, aucune tension croissante à la vidéo."
         },
@@ -85,10 +154,18 @@
         }
       ],
       "tempo_depart": 90,
-      "paliers_seance": [90],
+      "paliers_seance": [
+        90
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Endurance correcte mais main droite qui se crispe progressivement", "solution": "Réduire le volume de jeu de 20 % : la plupart des fatigues viennent d'attaques trop appuyées." },
-        { "erreur": "Découragement si le test révèle un défaut", "solution": "Un défaut révélé est un défaut à moitié corrigé : c'est exactement le rôle du bilan." }
+        {
+          "erreur": "Endurance correcte mais main droite qui se crispe progressivement",
+          "solution": "Réduire le volume de jeu de 20 % : la plupart des fatigues viennent d'attaques trop appuyées."
+        },
+        {
+          "erreur": "Découragement si le test révèle un défaut",
+          "solution": "Un défaut révélé est un défaut à moitié corrigé : c'est exactement le rôle du bilan."
+        }
       ],
       "criteres_reussite": [
         "Test d'endurance filmé et chiffré",
@@ -106,14 +183,27 @@
       "id": "S13-A2",
       "titre": "Test rythme et répertoire",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "test_rythme": "12 min", "test_repetoire": "20 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "test_rythme": "12 min",
+        "test_repetoire": "20 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Valider le rythme mixte à 75 BPM et rejouer 2 morceaux du répertoire à leurs tempos cibles.",
       "competence": "Rythme mixte ; répertoire",
       "explication": "Le test de rythme mixte combine tout ce que le trimestre a appris : noires, croches, contretemps, pointés, en une seule ligne. Le test de répertoire vérifie la RÉTENTION : un morceau appris puis abandonné se dégrade — le rejouer régulièrement l'entretient. On choisit 2 morceaux et on les joue en boucle 2 minutes chacun.",
       "position_mains": "Selon les morceaux choisis.",
       "echauffement": [
-        { "nom": "Alternances rythmiques", "contenu": "Exercice 1.3 (S9) à 70 BPM.", "duree": "4 min" },
-        { "nom": "Morceaux choisis", "contenu": "1 passage lent de chacun des 2 morceaux.", "duree": "4 min" }
+        {
+          "nom": "Alternances rythmiques",
+          "contenu": "Exercice 1.3 (S9) à 70 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Morceaux choisis",
+          "contenu": "1 passage lent de chacun des 2 morceaux.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -122,7 +212,12 @@
           "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|--------3-3-----|--------5-5-----|------0-----0-0-|----------------|\nE|--3-3-------3-3-|--5-5-------5-5-|--0---------0---|--3-3-3-3-3-3-3-|\n   1 & 2 & 3 & 4 &  ×4  (noires, croches, contretemps et pointés mélangés)",
           "diagramme": "La ligne mêle : croches (m1), noires tenues (m2), contretemps (m3), croches régulières (m4).",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75, 80],
+          "paliers": [
+            65,
+            70,
+            75,
+            80
+          ],
           "repetitions": "Jusqu'au premier échec",
           "critere_reussite": "75 BPM en boucle (objectif M3)."
         },
@@ -148,10 +243,21 @@
         }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75, 80],
+      "paliers_seance": [
+        65,
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Morceau 'oublié' (hésitations, fausses notes)", "solution": "Normal : le rejouer 3 fois lentement puis à tempo ; consigner dans le tableau de bord pour un entretien régulier." },
-        { "erreur": "Rythme mixte : confusion au changement de section", "solution": "Répéter les transitions seules (fin m2 → début m3, fin m3 → début m4)." }
+        {
+          "erreur": "Morceau 'oublié' (hésitations, fausses notes)",
+          "solution": "Normal : le rejouer 3 fois lentement puis à tempo ; consigner dans le tableau de bord pour un entretien régulier."
+        },
+        {
+          "erreur": "Rythme mixte : confusion au changement de section",
+          "solution": "Répéter les transitions seules (fin m2 → début m3, fin m3 → début m4)."
+        }
       ],
       "criteres_reussite": [
         "Rythme mixte à 75 BPM",
@@ -169,14 +275,27 @@
       "id": "S13-A3",
       "titre": "Tests d'oreille et slap de bilan",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "test_oreille": "18 min", "test_slap": "16 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "test_oreille": "18 min",
+        "test_slap": "16 min",
+        "notes": "5 min"
+      },
       "objectif": "Valider dictées (2/3) et accords (5/5) ; valider le slap thumb+ghost à 65 BPM.",
       "competence": "Oreille : dictée mélodique ; slap : consolidation",
       "explication": "La dictée mélodique de 3 notes étend la dictée rythmique : on entend une petite phrase, on la retrouve sur le manche. Méthode : 1) noter la direction (monte/descend) ; 2) noter les écarts (petit/grand) ; 3) chercher sur les cordes E et A. Le test de slap vérifie la consolidation du mois : thumb + ghost notes (notes étouffées sur les temps non joués), sans tension.",
       "position_mains": "Normale pour la dictée ; position slap pour le test.",
       "echauffement": [
-        { "nom": "Octaves et quintes", "contenu": "2 paires de chaque.", "duree": "3 min" },
-        { "nom": "Thumb doux", "contenu": "4 mesures à 55 BPM (échauffement).", "duree": "3 min" }
+        {
+          "nom": "Octaves et quintes",
+          "contenu": "2 paires de chaque.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Thumb doux",
+          "contenu": "4 mesures à 55 BPM (échauffement).",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -205,7 +324,11 @@
           "tablature": "G|----------------|\nD|----------------|\nA|--0-x-0-x-0-x-0-|\nE|----------------|\n   1 & 2 & 3 & 4 &  (notes sonores sur les temps, ghost sur les 'et')",
           "diagramme": "Ghost note (x) : le pouce frappe la corde pendant que la main gauche l'étouffe — on entend le 'clic' percussif, pas la hauteur. Réviser d'abord 4 mesures sans ghost.",
           "tempo_depart": 55,
-          "paliers": [55, 60, 65],
+          "paliers": [
+            55,
+            60,
+            65
+          ],
           "repetitions": "8 mesures × 3 paliers",
           "critere_reussite": "8 mesures à 65 BPM : régularité, ghosts audibles, zéro tension (critère M3)."
         }
@@ -213,9 +336,18 @@
       "tempo_depart": null,
       "paliers_seance": [],
       "erreurs_frequentes": [
-        { "erreur": "Dictées échouées par précipitation", "solution": "Chanter la phrase AVANT de chercher sur le manche : la voix trouve plus vite que les doigts." },
-        { "erreur": "Ghost notes trop fortes (elles couvrent les notes sonores)", "solution": "Les ghosts sont un accompagnement percussif : 30 % du volume des notes sonores." },
-        { "erreur": "Tension au slap en situation de test", "solution": "Le stress de l'enregistrement tend les mains : se filmer, se reposer 1 minute, refaire la prise." }
+        {
+          "erreur": "Dictées échouées par précipitation",
+          "solution": "Chanter la phrase AVANT de chercher sur le manche : la voix trouve plus vite que les doigts."
+        },
+        {
+          "erreur": "Ghost notes trop fortes (elles couvrent les notes sonores)",
+          "solution": "Les ghosts sont un accompagnement percussif : 30 % du volume des notes sonores."
+        },
+        {
+          "erreur": "Tension au slap en situation de test",
+          "solution": "Le stress de l'enregistrement tend les mains : se filmer, se reposer 1 minute, refaire la prise."
+        }
       ],
       "criteres_reussite": [
         "2/3 dictées ; 5/5 accords",
@@ -233,14 +365,27 @@
       "id": "S13-A4",
       "titre": "Composition n°2 : finalisation et bilan écrit M3",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "finalisation": "20 min", "enregistrement": "12 min", "bilan_ecrit": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "finalisation": "20 min",
+        "enregistrement": "12 min",
+        "bilan_ecrit": "10 min"
+      },
       "objectif": "Finaliser et enregistrer la composition n°2 (4 mesures sur 2 accords, notes d'accord uniquement) ; écrire le bilan du mois.",
       "competence": "Composition : forme sur grille ; bilan",
       "explication": "La composition n°2 résume le mois 3 : une grille de 2 accords (au choix : Fa#m-Ré, La-Mi, Em-Am), avec fondamentales aux temps 1 et habillage dans les notes d'accord, structure A-A-B-A, et un élément de style choisi (syncope, ligature ou note d'approche). C'est la première composition 'harmonique' de la formation : chaque note est justifiable par l'accord.",
       "position_mains": "Selon la grille choisie.",
       "echauffement": [
-        { "nom": "Grille choisie", "contenu": "Fondamentales en boucle, 2 tours.", "duree": "4 min" },
-        { "nom": "Arpèges express", "contenu": "Triades des 2 accords, 2 fois chacun.", "duree": "4 min" }
+        {
+          "nom": "Grille choisie",
+          "contenu": "Fondamentales en boucle, 2 tours.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Arpèges express",
+          "contenu": "Triades des 2 accords, 2 fois chacun.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -249,7 +394,11 @@
           "tablature": "G|--------|--------|--------|--------|\nD|--------|--------|--------|--------|\nA|--------|--------|--------|--------|\nE|--------|--------|--------|--------|\n   (composition n°2 : 4 mesures sur 2 accords)",
           "diagramme": "Check-list de finalisation : [ ] fondamentale t.1 chaque mesure ; [ ] notes d'accord uniquement ; [ ] A-A-B-A ; [ ] 1 élément de style ; [ ] fin sur la fondamentale.",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "Forme × 4",
           "critere_reussite": "Forme complète jouée de mémoire 4 fois."
         },
@@ -275,9 +424,16 @@
         }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75],
+      "paliers_seance": [
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Composition trop ambitieuse pour être finalisée", "solution": "Revenir à la version de la semaine 12 et n'ajouter que la mesure B : le bilan finalise, il ne recommence pas." }
+        {
+          "erreur": "Composition trop ambitieuse pour être finalisée",
+          "solution": "Revenir à la version de la semaine 12 et n'ajouter que la mesure B : le bilan finalise, il ne recommence pas."
+        }
       ],
       "criteres_reussite": [
         "Composition n°2 enregistrée",
@@ -296,22 +452,66 @@
       "id": "S13-F",
       "titre": "Séance facultative — Consolidation de bilan",
       "duree_min": 45,
-      "repartition": { "reprise": "30 min", "ecoute": "10 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "30 min",
+        "ecoute": "10 min",
+        "notes": "5 min"
+      },
       "objectif": "Réparer les critères manquants du bilan M3 ; écoute comparative des 3 bilans.",
       "competence": "Consolidation",
       "explication": "30 minutes sur le point faible du bilan, 3 blocs progressifs. Puis écoute des bilans M1, M2, M3 : noter l'évolution de la régularité, du son et de l'aisance.",
       "position_mains": "Selon le point faible.",
-      "echauffement": [ { "nom": "Tour des acquis", "contenu": "1 passage de chaque morceau du trimestre.", "duree": "8 min" } ],
+      "echauffement": [
+        {
+          "nom": "Tour des acquis",
+          "contenu": "1 passage de chaque morceau du trimestre.",
+          "duree": "8 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Point faible (3 blocs)", "description": "Tempo -10, -5, nominal.", "tablature": "selon le point faible", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3 blocs", "critere_reussite": "Propre au nominal." },
-        { "nom": "F.2 — Écoute des 3 bilans", "description": "Écouter M1, M2, M3 d'affilée. Noter 3 évolutions concrètes.", "tablature": null, "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "1 fois", "critere_reussite": "3 évolutions notées." }
+        {
+          "nom": "F.1 — Point faible (3 blocs)",
+          "description": "Tempo -10, -5, nominal.",
+          "tablature": "selon le point faible",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [],
+          "repetitions": "3 blocs",
+          "critere_reussite": "Propre au nominal."
+        },
+        {
+          "nom": "F.2 — Écoute des 3 bilans",
+          "description": "Écouter M1, M2, M3 d'affilée. Noter 3 évolutions concrètes.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "1 fois",
+          "critere_reussite": "3 évolutions notées."
+        }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
-      "erreurs_frequentes": [ { "erreur": "Vouloir tout réparer d'un coup", "solution": "Un point faible par séance ; les autres sont déjà notés pour les semaines suivantes." } ],
-      "criteres_reussite": [ "Point faible M3 réparé", "Écoute comparative commentée" ],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Vouloir tout réparer d'un coup",
+          "solution": "Un point faible par séance ; les autres sont déjà notés pour les semaines suivantes."
+        }
+      ],
+      "criteres_reussite": [
+        "Point faible M3 réparé",
+        "Écoute comparative commentée"
+      ],
       "application": "Le point faible ouvre le mois 4 en échauffement.",
-      "variantes": { "facile": "F.1 à tempo -10.", "normale": "Programme décrit.", "difficile": "Ajouter : rejouer les 3 compositions de mémoire." },
+      "variantes": {
+        "facile": "F.1 à tempo -10.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter : rejouer les 3 compositions de mémoire."
+      },
       "ressource": null
     }
   ],

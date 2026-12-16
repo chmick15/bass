@@ -1,0 +1,225 @@
+[
+ {
+  "slug": "sna",
+  "titre": "The White Stripes — Seven Nation Army (With Bass Guitar)",
+  "songId": 397405,
+  "revisionId": 2708423,
+  "image": "v4-6-0-erHA_QmJybQscEPI",
+  "pistes_basse": [
+   {
+    "partId": 3,
+    "nom": "Jack White (Bass Immitation)"
+   },
+   {
+    "partId": 4,
+    "nom": "Jack White (Bass Immitation Overdrive)"
+   },
+   {
+    "partId": 6,
+    "nom": ""
+   }
+  ]
+ },
+ {
+  "slug": "abtd",
+  "titre": "Queen — Another One Bites the Dust",
+  "songId": 371,
+  "revisionId": 6578079,
+  "image": "v0-3-2-scBAOrHkRqEZRSs_-stage",
+  "pistes_basse": [
+   {
+    "partId": 2,
+    "nom": "John Deacon | Bass"
+   }
+  ]
+ },
+ {
+  "slug": "otherside",
+  "titre": "Red Hot Chili Peppers — Otherside",
+  "songId": 23785,
+  "revisionId": 7961016,
+  "image": "v0-3-2-eghnbSaxWEYzmjM5",
+  "pistes_basse": [
+   {
+    "partId": 4,
+    "nom": "Flea "
+   }
+  ]
+ },
+ {
+  "slug": "is-this-love",
+  "titre": "Bob Marley — Is This Love",
+  "songId": 12614,
+  "revisionId": 2804235,
+  "image": "v4-6-0-zp3JN_fpjjpd6VOL",
+  "pistes_basse": [
+   {
+    "partId": 3,
+    "nom": ""
+   }
+  ]
+ },
+ {
+  "slug": "superstition",
+  "titre": "Stevie Wonder — Superstition",
+  "songId": 29553,
+  "revisionId": 1801264,
+  "image": "v4-3-15-eSZRKwmRY-NS-LjV",
+  "pistes_basse": [
+   {
+    "partId": 1,
+    "nom": "Stevie Wonder - Moog Bass"
+   }
+  ]
+ },
+ {
+  "slug": "higher-ground",
+  "titre": "Stevie Wonder — Higher Ground",
+  "songId": 605456,
+  "revisionId": 1982776,
+  "image": "v4-3-23-0mZHnJmI8pqxLaZ4",
+  "pistes_basse": [
+   {
+    "partId": 0,
+    "nom": "Stevie Wonder | Moog Bass"
+   }
+  ]
+ },
+ {
+  "slug": "cant-stop",
+  "titre": "Red Hot Chili Peppers — Can't Stop",
+  "songId": 12,
+  "revisionId": 6973968,
+  "image": "v6-0-0-asRnil4D0VHodeNH",
+  "pistes_basse": [
+   {
+    "partId": 5,
+    "nom": "Flea | Fender Shell Pink Jazz | Bass"
+   }
+  ]
+ },
+ {
+  "slug": "starlight",
+  "titre": "Muse — Starlight",
+  "songId": 8716,
+  "revisionId": 636491,
+  "image": "v3-0-0-Z8W5gYJLQ46Ds2s3",
+  "pistes_basse": [
+   {
+    "partId": 3,
+    "nom": "Chris Wolstenholme (Bass)"
+   },
+   {
+    "partId": 6,
+    "nom": "Chris Wolstenholme (Bass Effects)"
+   }
+  ]
+ },
+ {
+  "slug": "dont-stop-me-now",
+  "titre": "Queen — Don't Stop Me Now",
+  "songId": 41082,
+  "revisionId": 2392496,
+  "image": "v4-5-8-PzMeB_G5pN34uquD",
+  "pistes_basse": [
+   {
+    "partId": 3,
+    "nom": "John Deacon - Bass Guitar"
+   }
+  ]
+ },
+ {
+  "slug": "lose-yourself-to-dance",
+  "titre": "Daft Punk — Lose Yourself To Dance",
+  "songId": 382153,
+  "revisionId": 2239494,
+  "image": "v4-5-0-5A7PSljMyTS1A55j",
+  "pistes_basse": [
+   {
+    "partId": 2,
+    "nom": ""
+   }
+  ]
+ },
+ {
+  "slug": "lovely-day",
+  "titre": "Bill Withers — Lovely Day",
+  "songId": 498002,
+  "revisionId": 1741807,
+  "image": "v4-3-12-erHUgQAWwUjCu6uq",
+  "pistes_basse": [
+   {
+    "partId": 1,
+    "nom": "John Rousseau"
+   }
+  ]
+ },
+ {
+  "slug": "around-the-world",
+  "titre": "Daft Punk — Around The World",
+  "songId": 83791,
+  "revisionId": 2093115,
+  "image": "v4-4-1-Aker2ElY6q76bWiz",
+  "pistes_basse": [
+   {
+    "partId": 0,
+    "nom": "Track 1"
+   }
+  ]
+ },
+ {
+  "slug": "good-times",
+  "titre": "The Chic — Good Times",
+  "songId": 4942,
+  "revisionId": 6304660,
+  "image": "v0-3-2-U5wGw6yjz9KFib3w",
+  "pistes_basse": [
+   {
+    "partId": 3,
+    "nom": "Bernard Edwards"
+   }
+  ]
+ },
+ {
+  "slug": "hysteria",
+  "titre": "Muse — Hysteria",
+  "songId": 11430,
+  "revisionId": 8474764,
+  "image": "v0-3-2-qWWYijdptlstbwFB",
+  "pistes_basse": [
+   {
+    "partId": 3,
+    "nom": "Chris Wolstenholme | Pedulla Rapture RB4 | Bass"
+   },
+   {
+    "partId": 4,
+    "nom": "Chris Wolstenholme | Pedulla Rapture RB4 | Distorted Bass Effect"
+   },
+   {
+    "partId": 5,
+    "nom": "Chris Wolstenholme | Pedulla Rapture RB4 | Fuzz Bass Effect"
+   },
+   {
+    "partId": 6,
+    "nom": "Chris Wolstenholme | Roland JP-8000 | Sawtooth Bass Effect"
+   },
+   {
+    "partId": 7,
+    "nom": "Chris Wolstenholme | Roland JP-8000 | Sawtooth Bass Effect 2"
+   }
+  ]
+ },
+ {
+  "slug": "virtual-insanity",
+  "titre": "Jamiroquai — Virtual Insanity",
+  "songId": 391454,
+  "revisionId": 996686,
+  "image": "v3-5-23-0baTD_OHaKSUrW1B",
+  "pistes_basse": [
+   {
+    "partId": 3,
+    "nom": "Stuart Zender"
+   }
+  ]
+ }
+]

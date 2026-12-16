@@ -20,7 +20,7 @@
     "nom": "Daft Punk — Lose Yourself to Dance (extrait B)",
     "categorie": "B",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Extrait simplifié avec ghost notes funk, à 4 mesures répétées. Croiser avec les ressources vérifiées pour la ligne exacte.",
     "songsterr": [
       {
@@ -28,7 +28,12 @@
         "titre": "Lose Yourself To Dance Bass Tab by Daft Punk (feat. Pharrell Williams)",
         "url": "https://www.songsterr.com/a/wsa/daft-punk-lose-yourself-to-dance-bass-tab-s382153"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|                                \nA|2     2 2       2   2           \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 100,
+    "riff_source": "",
+    "riff_url": "https://www.songsterr.com/a/wsa/daft-punk-lose-yourself-to-dance-bass-tab-s382153",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr «  », répété 20 fois dans le morceau, tempo réel 100 BPM ; notes du riff : A# A# A# A# A#."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le pattern slap 16es à 80 BPM et l'extrait de Lose Yourself to Dance.",

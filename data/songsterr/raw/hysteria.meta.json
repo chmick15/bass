@@ -1,0 +1,29 @@
+{
+ "slug": "hysteria",
+ "titre": "Muse — Hysteria",
+ "songId": 11430,
+ "revisionId": 8474764,
+ "image": "v0-3-2-qWWYijdptlstbwFB",
+ "pistes_basse": [
+  {
+   "partId": 3,
+   "nom": "Chris Wolstenholme | Pedulla Rapture RB4 | Bass"
+  },
+  {
+   "partId": 4,
+   "nom": "Chris Wolstenholme | Pedulla Rapture RB4 | Distorted Bass Effect"
+  },
+  {
+   "partId": 5,
+   "nom": "Chris Wolstenholme | Pedulla Rapture RB4 | Fuzz Bass Effect"
+  },
+  {
+   "partId": 6,
+   "nom": "Chris Wolstenholme | Roland JP-8000 | Sawtooth Bass Effect"
+  },
+  {
+   "partId": 7,
+   "nom": "Chris Wolstenholme | Roland JP-8000 | Sawtooth Bass Effect 2"
+  }
+ ]
+}

@@ -19,7 +19,7 @@
     "nom": "The Police — Every Breath You Take (riff + couplets simplifiés)",
     "categorie": "A",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Ligne vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : la basse joue les fondamentales en CROCHES régulières sur la progression (à l'origine Lab-Fam-Reb-Mib ; transposé ici en La : La-Fa#m-Ré-Mi). Il n'existe pas de riff d'intro mélodique à la basse : la ligne est un va-et-vient régulier de croches, avec de petites liaisons en fin de phrase.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Every Breath You Take Bass Tab by The Police",
         "url": "https://www.songsterr.com/a/wsa/police-every-breath-you-take-bass-tab-s438"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|                                \nA|                                \nE|5   5   5   5   5   5   5   5   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 117,
+    "riff_source": "Sting | Fretless Fender Precision | Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/police-every-breath-you-take-bass-tab-s438",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Sting | Fretless Fender Precision | Bass », répété 30 fois dans le morceau, tempo réel 117 BPM ; notes du riff : G# G# G# G# G# G# G# G#."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer la ligne personnelle sur grille mineure (de mémoire) et l'extrait d'EBYT.",

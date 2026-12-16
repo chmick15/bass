@@ -19,7 +19,7 @@
     "nom": "Bob Marley — Is This Love (simplifié)",
     "categorie": "A",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Grille réelle du morceau vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : Fa#m-Ré-La aux couplets (C#m et Bm au refrain). Ligne de fondamentales + pattern reggae sur Fa#m-Ré-La.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Is This Love Bass Tab by Bob Marley and The Wailers",
         "url": "https://www.songsterr.com/a/wsa/bob-marley-is-this-love-bass-tab-s12614"
       }
-    ]
+    ],
+    "riff_tab": "G|                2   2           \nD|    2   4                   4   \nA|4                               \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 120,
+    "riff_source": "",
+    "riff_url": "https://www.songsterr.com/a/wsa/bob-marley-is-this-love-bass-tab-s12614",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr «  », répété 16 fois dans le morceau, tempo réel 120 BPM ; 68 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; notes du riff : C# E F# A A F#."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer les ligatures à 70 BPM et la ligne reggae d'Is This Love en boucle.",

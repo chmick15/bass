@@ -19,7 +19,7 @@
     "nom": "Stevie Wonder — Higher Ground (approche, riff slap simplifié)",
     "categorie": "A",
     "type": "approche",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Notes du riff vérifiées en ligne (Ultimate-Guitar, transcription officielle) : Mi-Mi-Mi-Sol-Sol-La-La (corde E, cases 0-0-0-3-3-5-5), joué en triolets à l'origine. Slap : thumb sur toutes les notes, pops optionnels sur les octaves (Sol corde G à vide, La corde A à vide). Objectif : la logique du pattern, pas la reprise exacte.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Higher Ground Bass Tab by Stevie Wonder",
         "url": "https://www.songsterr.com/a/wsa/stevie-wonder-higher-ground-bass-tab-s605456"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|1       1                   6   \nA|            6       9           \nE|                2       4       \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 122,
+    "riff_source": "Stevie Wonder | Moog Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/stevie-wonder-higher-ground-bass-tab-s605456",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Stevie Wonder | Moog Bass », répété 40 fois dans le morceau, tempo réel 122 BPM ; 88 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; 345 note(s) de la transcription Songsterr (manche 5-6 cordes) replacée(s) sur un manche 4 cordes ; notes du riff : D# D# D# F# F# G# G#."
   },
   "bilan": {
     "type": "bilan-mensuel",

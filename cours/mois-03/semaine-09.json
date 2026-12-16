@@ -19,7 +19,7 @@
     "nom": "Queen & David Bowie — Under Pressure (riff)",
     "categorie": "A",
     "type": "riff",
-    "confiance_tab": "exact-simplifie",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Riff vérifié en ligne (Ultimate-Guitar, BigBassTabs) : le motif d'intro n'utilise QUE des Ré (Ré aux temps 1, 2, 3, puis Ré-Ré-Ré serrés sur le temps 4 (doubles croches 4-e-et), corde D) ; la réponse de la basse est la ligne Ré-Do-Si-La en croches (corde A, cases 5-4-2-0). Il n'y a pas de Do# final : les versions antérieures avec 'Ré-Do#' étaient une erreur.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Under Pressure Bass Tab by Queen, David Bowie",
         "url": "https://www.songsterr.com/a/wsa/queen-david-bowie-under-pressure-bass-tab-s17042"
       }
-    ]
+    ],
+    "riff_tab": "G|                                                \nD|12    12    12    12 12 12                      \nA|                              12                \nE|                                                \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a",
+    "riff_bpm": 114,
+    "riff_source": "John Deacon - Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/queen-david-bowie-under-pressure-bass-tab-s17042",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « John Deacon - Bass », répété 29 fois dans le morceau, tempo réel 114 BPM ; notes du riff : D D D D D D A."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff d'Under Pressure à 75 BPM et 3 dictées rythmiques avec contretemps.",

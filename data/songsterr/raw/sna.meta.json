@@ -1,0 +1,21 @@
+{
+ "slug": "sna",
+ "titre": "The White Stripes — Seven Nation Army (With Bass Guitar)",
+ "songId": 397405,
+ "revisionId": 2708423,
+ "image": "v4-6-0-erHA_QmJybQscEPI",
+ "pistes_basse": [
+  {
+   "partId": 3,
+   "nom": "Jack White (Bass Immitation)"
+  },
+  {
+   "partId": 4,
+   "nom": "Jack White (Bass Immitation Overdrive)"
+  },
+  {
+   "partId": 6,
+   "nom": ""
+  }
+ ]
+}

@@ -19,7 +19,7 @@
     "nom": "Jamiroquai — Virtual Insanity (extrait)",
     "categorie": "B",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Riff du refrain vérifié en ligne (Ultimate-Guitar, tab de crono_jd) : Si-Si-Sib ligaturé (corde G, cases 4-3) puis Do#-Ré#, puis marche Fa#-Sol-Fa#-Sol-Sol# finissant sur La# tenu. Le refrain se joue en slap (thumb/pop), les couplets aux doigts. Extrait simplifié, tempo réduit.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Virtual Insanity Bass Tab by Jamiroquai",
         "url": "https://www.songsterr.com/a/wsa/jamiroquai-virtual-insanity-bass-tab-s391454"
       }
-    ]
+    ],
+    "riff_tab": "G|                  4             \nD|  6                             \nA|          1     2               \nE|4                               \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 85,
+    "riff_source": "Stuart Zender",
+    "riff_url": "https://www.songsterr.com/a/wsa/jamiroquai-virtual-insanity-bass-tab-s391454",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Stuart Zender », répété 15 fois dans le morceau, tempo réel 85 BPM ; 64 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; notes du riff : G# G# A# B B."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer la composition finale (8-12 mesures) et Virtual Insanity à 90 BPM.",

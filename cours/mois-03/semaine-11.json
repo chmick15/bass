@@ -19,7 +19,7 @@
     "nom": "Daft Punk — Get Lucky (riff principal)",
     "categorie": "A",
     "type": "riff",
-    "confiance_tab": "exact-simplifie",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Riff vérifié en ligne (Ultimate-Guitar versions officielles + BigBassTabs, tonalité Si mineur) : par mesure, fondamentale au temps 1, reprise au « et de 2 », ghost note (corde étouffée) au « et de 3 », fondamentale au temps 4, note d'approche au « et de 4 » (Do#, Mi, Sol#, Sol#). Le groove est syncopé : ce ne sont pas des croches régulières.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Get Lucky Bass Tab by Daft Punk ft. Pharrell Williams & Nile Rodgers",
         "url": "https://www.songsterr.com/a/wsa/daft-punk-get-lucky-bass-tab-s381654"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|                                \nA|2   2   2   0 2     2       5   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 116,
+    "riff_source": "Nathan East | Yamaha BB 424X | Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/daft-punk-get-lucky-bass-tab-s381654",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Nathan East | Yamaha BB 424X | Bass », répété 9 fois dans le morceau, tempo réel 116 BPM ; 16 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; notes du riff : B B B A B B D."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer 16 mesures de croches à 100 BPM et le riff de Get Lucky au meilleur tempo.",

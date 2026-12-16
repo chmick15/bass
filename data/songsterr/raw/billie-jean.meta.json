@@ -1,0 +1,21 @@
+{
+ "slug": "billie-jean",
+ "titre": "Michael Jackson — Billie Jean",
+ "songId": 10586,
+ "revisionId": 7366174,
+ "image": "v0-3-2-HdOdpdY23eR4O7Wc",
+ "pistes_basse": [
+  {
+   "partId": 4,
+   "nom": "Greg Phillinganes | Minimoog Model D Synthesizer | Moog Bass"
+  },
+  {
+   "partId": 5,
+   "nom": "Greg Phillinganes | Synclavier II Synthesizer | Synth Bass"
+  },
+  {
+   "partId": 6,
+   "nom": "Louis Johnson | Music Man StingRay | Electric Bass"
+  }
+ ]
+}

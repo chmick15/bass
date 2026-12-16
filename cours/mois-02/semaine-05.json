@@ -19,7 +19,7 @@
     "nom": "Michael Jackson — Billie Jean (approche du riff)",
     "categorie": "A",
     "type": "approche",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "L'original est en Fa# mineur. Notes du riff vérifiées en ligne (BigBassTabs 4.3/5, confirmée sur plusieurs tablatures Ultimate-Guitar) : Fa#-Do#-Mi-Fa#-Mi-Do#-Si-Do# (F#-C#-E-F#-E-C#-B-C#) — toutes jouables en position ouverte (corde E cases 2 et 4, corde A case 2, corde D case 2). Le riff est travaillé dans sa tonalité réelle dès cette semaine. Rythme réel : 8 croches régulières continues par mesure, en boucle.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Billie Jean Bass Tab by Michael Jackson",
         "url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|4       2   4   2               \nA|    4               4   2   4   \nE|2           2                   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 117,
+    "riff_source": "Louis Johnson | Music Man StingRay | Electric Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Louis Johnson | Music Man StingRay | Electric Bass », répété 96 fois dans le morceau, tempo réel 117 BPM ; notes du riff : F# F# C# E F# F# E C# B C#."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer la pentatonique aller-retour au meilleur tempo et le riff de Billie Jean en noires.",
