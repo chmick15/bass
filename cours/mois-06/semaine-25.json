@@ -177,7 +177,7 @@
         {
           "nom": "2.2 — AABA : le modèle",
           "description": "Jouer ce modèle AABA (A = 1 mesure ×2, B = contraste, A = retour) à 70 BPM : comprendre le contraste du pont.",
-          "tablature": "A: G|--------0-2-----|  A: G|--------0-2-----|  B: G|----------------|  A: G|--------0-2-----|\n   E|--0-3-----------|--0-3-----------|  E|--5-5-5-5-7-7---|--0-3-----------|\n   1 & 2 & 3 & 4 &   (A thème, A thème, B pont contrasté, A retour)",
+          "tablature": "G|--------0-2-----|--------0-2-----|----------------|--------0-2-----|\nE|--0-3-----------|--0-3-----------|--5-5-5-5-7-7---|--0-3-----------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (A thème, A thème, B pont contrasté, A retour)",
           "diagramme": "AABA : A = thème (familière) | B = pont (contraste : notes différentes, souvent plus aiguës ou plus denses) | A = retour (la récompense).",
           "tempo_depart": 70,
           "paliers": [

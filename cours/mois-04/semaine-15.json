@@ -178,7 +178,7 @@
         {
           "nom": "2.2 — Le riff d'intro (simplifié)",
           "description": "Apprendre le motif d'intro simplifié (mouvement descendant caractéristique) : 8 répétitions, lentement.",
-          "tablature": "G|----------------|\nD|----------------|\nA|--------0-2-----|\nE|--0-3-5-----5-3-|\n   1 & 2 & 3 & 4 &  (motif pédagogique simplifié du riff d'intro)",
+          "tablature": "G|----------------|\nD|----------------|\nA|0---------3-5-7-|5-3-0-----------|\nE|----------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (riff d'intro : La tenu, puis Do-Ré-Mi-Ré-Do-La)",
           "diagramme": "Motif simplifié : mouvement E-G-A-B-A-G (pédagogique). La ligne exacte sera croisée avec la ressource vérifiée.",
           "tempo_depart": 60,
           "paliers": [
