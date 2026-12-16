@@ -20,7 +20,14 @@
     "categorie": "A",
     "type": "approche",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Notes du riff vérifiées en ligne (Ultimate-Guitar, transcription officielle) : Mi-Mi-Mi-Sol-Sol-La-La (corde E, cases 0-0-0-3-3-5-5), joué en triolets à l'origine. Slap : thumb sur toutes les notes, pops optionnels sur les octaves (Sol corde G à vide, La corde A à vide). Objectif : la logique du pattern, pas la reprise exacte."
+    "note": "Notes du riff vérifiées en ligne (Ultimate-Guitar, transcription officielle) : Mi-Mi-Mi-Sol-Sol-La-La (corde E, cases 0-0-0-3-3-5-5), joué en triolets à l'origine. Slap : thumb sur toutes les notes, pops optionnels sur les octaves (Sol corde G à vide, La corde A à vide). Objectif : la logique du pattern, pas la reprise exacte.",
+    "songsterr": [
+      {
+        "nom": "Higher Ground",
+        "titre": "Higher Ground Bass Tab by Stevie Wonder",
+        "url": "https://www.songsterr.com/a/wsa/stevie-wonder-higher-ground-bass-tab-s605456"
+      }
+    ]
   },
   "bilan": {
     "type": "bilan-mensuel",

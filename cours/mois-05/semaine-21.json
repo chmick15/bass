@@ -21,7 +21,14 @@
     "categorie": "B",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Extrait simplifié : ligne de fondamentales + quelques notes d'accords sur la progression soul. Croiser avec les ressources vérifiées."
+    "note": "Extrait simplifié : ligne de fondamentales + quelques notes d'accords sur la progression soul. Croiser avec les ressources vérifiées.",
+    "songsterr": [
+      {
+        "nom": "Lovely Day",
+        "titre": "Lovely Day Bass Tab by Bill Withers",
+        "url": "https://www.songsterr.com/a/wsa/bill-withers-lovely-day-bass-tab-s498002"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le shuffle à 90 BPM, la gamme blues et un chorus d'impro sur 12 mesures.",
@@ -236,7 +243,7 @@
         "auteur": "Songsterr (communauté)",
         "url": "https://www.songsterr.com/a/wsa/bill-withers-lovely-day-bass-tab-s498002",
         "type": "tablature",
-        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+        "verifie": "Page Songsterr ouverte et vérifiée le 2026-12-16 : « Lovely Day Bass Tab by Bill Withers »"
       }
     },
     {

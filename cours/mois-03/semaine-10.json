@@ -20,7 +20,14 @@
     "categorie": "A",
     "type": "riff + extrait",
     "confiance_tab": "exact-simplifie",
-    "note": "Riff d'intro/refrain vérifié en ligne (BigBassTabs) : La-La-La-Sol, Fa-Fa-Fa-Fa (corde E, cases 5-5-5-3-1-1-1-1), puis Do-Do-Do-Do (corde A case 3), puis Mi-Sol-Sol-Sol (corde E, 0-3-3-3). Ligne de couplet : fondamentales sur la progression Fa#m-Ré-La-Mi."
+    "note": "Riff d'intro/refrain vérifié en ligne (BigBassTabs) : La-La-La-Sol, Fa-Fa-Fa-Fa (corde E, cases 5-5-5-3-1-1-1-1), puis Do-Do-Do-Do (corde A case 3), puis Mi-Sol-Sol-Sol (corde E, 0-3-3-3). Ligne de couplet : fondamentales sur la progression Fa#m-Ré-La-Mi.",
+    "songsterr": [
+      {
+        "nom": "Otherside",
+        "titre": "Otherside Bass Tab by Red Hot Chili Peppers",
+        "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-otherside-bass-tab-s23785"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff d'Otherside à 80 BPM et la ligne R-3-5 composée.",
@@ -235,7 +242,7 @@
         "auteur": "Songsterr (communauté)",
         "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-otherside-bass-tab-s23785",
         "type": "tablature",
-        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+        "verifie": "Page Songsterr ouverte et vérifiée le 2026-12-16 : « Otherside Bass Tab by Red Hot Chili Peppers »"
       }
     },
     {

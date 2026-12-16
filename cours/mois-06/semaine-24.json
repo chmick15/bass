@@ -19,7 +19,14 @@
     "categorie": "C",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Riff réel vérifié en ligne (Ultimate-Guitar, version officielle, tonalité La mineur) : La pumpé en doubles croches + Sol-Sol-La-Sol ligaturé (corde D, case 5), puis la marche Mi-Fa-Fa-Mi-Ré-Mi (corde A, cases 7-0-8-8-7-5-7). Tempo réduit ; objectif long terme pour la version complète et rapide."
+    "note": "Riff réel vérifié en ligne (Ultimate-Guitar, version officielle, tonalité La mineur) : La pumpé en doubles croches + Sol-Sol-La-Sol ligaturé (corde D, case 5), puis la marche Mi-Fa-Fa-Mi-Ré-Mi (corde A, cases 7-0-8-8-7-5-7). Tempo réduit ; objectif long terme pour la version complète et rapide.",
+    "songsterr": [
+      {
+        "nom": "Hysteria",
+        "titre": "Hysteria Bass Tab by Muse",
+        "url": "https://www.songsterr.com/a/wsa/muse-hysteria-bass-tab-s11430"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le tumbao à 85 BPM et l'extrait de Hysteria à 100 BPM.",
@@ -233,7 +240,7 @@
         "auteur": "Songsterr (communauté)",
         "url": "https://www.songsterr.com/a/wsa/muse-hysteria-bass-tab-s11430",
         "type": "tablature",
-        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+        "verifie": "Page Songsterr ouverte et vérifiée le 2026-12-16 : « Hysteria Bass Tab by Muse »"
       }
     },
     {

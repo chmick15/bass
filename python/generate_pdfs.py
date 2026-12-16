@@ -270,9 +270,14 @@ def cover_section(w):
 
     m = w.get("morceau") or {}
     story.append(Paragraph("Repertoire de la semaine", S["h2"]))
+    morceau_inner = [P(m.get("note", "")), P("Fiabilite de la tablature : %s" % m.get("confiance_tab", "-"), "small")]
+    for st in m.get("songsterr") or []:
+        morceau_inner.append(P(
+            "Tablature interactive avec lecture rythmee (Songsterr, verifiee) : %s — %s" % (st.get("nom", ""), st.get("url", "")),
+            "small"))
     story.append(boxed(
         "%s (categorie %s, %s)" % (clean(esc(m.get("nom", "-"))), m.get("categorie", "?"), m.get("type", "?")),
-        [P(m.get("note", "")), P("Fiabilite de la tablature : %s" % m.get("confiance_tab", "-"), "small")],
+        morceau_inner,
         bg=ACCENT_SOFT, border=ACCENT))
 
     if w.get("competences_semaine"):

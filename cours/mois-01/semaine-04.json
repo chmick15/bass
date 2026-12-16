@@ -19,7 +19,14 @@
     "categorie": "A",
     "type": "reprise",
     "confiance_tab": "exact-simplifie",
-    "note": "Semaine de consolidation : aucun nouveau morceau. On repasse SNA et ses propres compositions."
+    "note": "Semaine de consolidation : aucun nouveau morceau. On repasse SNA et ses propres compositions.",
+    "songsterr": [
+      {
+        "nom": "Seven Nation Army",
+        "titre": "Seven Nation Army (With Bass Guitar) Bass Tab by The White Stripes",
+        "url": "https://www.songsterr.com/a/wsa/white-stripes-seven-nation-army-with-bass-guitar-bass-tab-s397405"
+      }
+    ]
   },
   "bilan": {
     "type": "bilan-mensuel",

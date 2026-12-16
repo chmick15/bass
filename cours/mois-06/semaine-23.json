@@ -20,7 +20,19 @@
     "categorie": "B (Good Times) / A (Chan Chan)",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Good Times : ligne vérifiée en ligne (Ultimate-Guitar, tab de Tonus) — tonalité Mi DORIEN, la ligne ne quitte jamais Mi : Mi-Mi-Mi (note étouffée) Mi-Fa#-Sol puis La-Si-Do# et La-La-La-Si en ligature. Chan Chan : ligne de basse réelle vérifiée (Ultimate-Guitar, tab de lily.b.stevenson) : boucle Ré-Fa puis Si-Do#-La (corde D cases 0-3, corde G cases 0-2, corde A à vide). Un des morceaux les plus accessibles du répertoire."
+    "note": "Good Times : ligne vérifiée en ligne (Ultimate-Guitar, tab de Tonus) — tonalité Mi DORIEN, la ligne ne quitte jamais Mi : Mi-Mi-Mi (note étouffée) Mi-Fa#-Sol puis La-Si-Do# et La-La-La-Si en ligature. Chan Chan : ligne de basse réelle vérifiée (Ultimate-Guitar, tab de lily.b.stevenson) : boucle Ré-Fa puis Si-Do#-La (corde D cases 0-3, corde G cases 0-2, corde A à vide). Un des morceaux les plus accessibles du répertoire.",
+    "songsterr": [
+      {
+        "nom": "Good Times",
+        "titre": "Good Times Bass Tab by Chic",
+        "url": "https://www.songsterr.com/a/wsa/chic-good-times-bass-tab-s4942"
+      },
+      {
+        "nom": "Chan Chan",
+        "titre": "Chan Chan Bass Tab by Buena Vista Social Club",
+        "url": "https://www.songsterr.com/a/wsa/buena-vista-social-club-chan-chan-bass-tab-s446852"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer Good Times à 105 BPM et Chan Chan à 90 BPM.",
@@ -136,7 +148,7 @@
         "auteur": "Songsterr (communauté)",
         "url": "https://www.songsterr.com/a/wsa/chic-good-times-bass-tab-s4942",
         "type": "tablature",
-        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+        "verifie": "Page Songsterr ouverte et vérifiée le 2026-12-16 : « Good Times Bass Tab by Chic »"
       }
     },
     {
