@@ -15,8 +15,10 @@ Formation complète de basse électrique pour débutant : 26 semaines, 130 séan
    import de la progression en JSON, recherche instantanée dans la barre du
    haut (+ page de recherche avec filtres), métronome dépliable dans chaque
    exercice (boutons ▶ sur les paliers de BPM), lecture audio hors ligne des
-   tablatures (bouton ▶ Écouter), motif Strudel généré depuis chaque
-   tablature pour s'accompagner en ligne, enregistreur audio par exercice et
+   tablatures (bouton ▶ Écouter) avec la note jouée surlignée en temps réel et
+   une barre de progression, motif Strudel généré depuis chaque tablature
+   (rythme exact en tenues et contretemps, à coller dans strudel.cc pour
+   s'accompagner en ligne), enregistreur audio par exercice et
    par séance (stocké dans le navigateur, téléchargeable en fichier),
    accordeur chromatique au micro + sons de référence E-A-D-G, et manche
    interactif où chaque note se joue au clic.

@@ -54,7 +54,7 @@
         {
           "nom": "1.1 — Le rythme du riff, sur une note",
           "description": "Avant d'ajouter les notes : jouer SEULEMENT la rythmique du riff sur la corde E à vide (notes fantômes). Compter à voix haute.",
-          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|----------------|\nE|--0-----0-0-----|--0-----0-0-----|\n   1 2 3 4 1 2 3 4  |1 2 3 4 1 2 3 4  (rythme simplifié : tenue, tenue, 2 croches, silence)",
+          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|0-----0-0-0-0---|\n   1 & 2 & 3 & 4 &",
           "diagramme": null,
           "tempo_depart": 60,
           "paliers": [
@@ -69,7 +69,7 @@
         {
           "nom": "1.2 — Le riff complet avec son rythme",
           "description": "Appliquer la rythmique aux vraies notes : E (tenue), puis B-D-E en croches, C-B en tenues, silence, A-B. Jouer en boucle.",
-          "tablature": "G|----------------|----------------|\nD|--------0-0-----|--------0-0-----|\nA|------2-----2---|------2-----2---|\nE|--0-------------|--0-------------|\n   1 2 3 4 1 2 3 4  |1 2 3 4 1 2 3 4  (version pédagogique simplifiée du riff)",
+          "tablature": "G|----------------|----------------|\nD|--------0---0---|--------0---0---|\nA|------2---2---2-|------2---2---2-|\nE|0---------------|0---------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
           "diagramme": "Notes : E (E0) — B (A2) — D (D0) — E (E0) — C (A3) — B (A2) — silence — A (A0) — B (A2).",
           "tempo_depart": 60,
           "paliers": [
@@ -168,7 +168,7 @@
         {
           "nom": "2.1 — La noire pointée, isolée",
           "description": "Jouer : noire pointée (1 temps et demi) + croche, répété. Compter '1 (2) et 3 (4) et'. Puis l'inverse : croche + noire pointée.",
-          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--0---0-|\n   1 (2) et 3 (4) et  (noire pointée + croche, alternée)",
+          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|0-----0-0-----0-|\n   1 & 2 & 3 & 4 &",
           "diagramme": "Durées : ronde = 4 temps ; blanche = 2 ; noire = 1 ; noire pointée = 1,5 ; croche = 0,5.",
           "tempo_depart": 60,
           "paliers": [
@@ -183,7 +183,7 @@
         {
           "nom": "2.2 — Ligne pointée originale",
           "description": "Lire et jouer cette ligne originale mêlant noires pointées, croches et silences.",
-          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|------3---3-----|----------------|\nE|--3-------3---3-|--3-3-----------|\n   1 (2) et 3 (4) et | 1 & 2 & (3) (4)",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|------3---3-----|----------------|\nE|3-------------3-|3-3-------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
           "diagramme": null,
           "tempo_depart": 60,
           "paliers": [
@@ -197,7 +197,7 @@
         {
           "nom": "2.3 — Billie Jean avec pointés",
           "description": "Modifier légèrement le riff de Billie Jean : la 2e note (B) devient pointée. Écouter comment le groove change : plus lourd, plus 'en avant'.",
-          "tablature": "G|----------------|\nD|--------0-------|\nA|------2-----2---|\nE|--0-------------|\n   1 (2) 3 4 1 2  (B tenue 1,5 temps)",
+          "tablature": "G|----------------|\nD|--------0---0---|\nA|------2---2---2-|\nE|0---------------|\n   1 & 2 & 3 & 4 &",
           "diagramme": null,
           "tempo_depart": 65,
           "paliers": [
@@ -284,7 +284,7 @@
         {
           "nom": "3.2 — Théorie : écrire le riff de Billie Jean",
           "description": "Écrire la rythmique du riff de Billie Jean (version pédagogique) avec le schéma O/—/· sur 2 mesures, puis vérifier en le jouant.",
-          "tablature": "G|----------------|\nD|--------0-0-----|\nA|------2-----2---|\nE|--0-------------|\n   1 2 3 4 1 2 3 4",
+          "tablature": "G|----------------|----------------|\nD|--------0---0---|--------0---0---|\nA|------2---2---2-|------2---2---2-|\nE|0---------------|0---------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
           "diagramme": "Réponse attendue (version pédagogique) : mesure 1 = O(tenue) O O(tenue) | mesure 2 = O O(tenue) . . — à comparer avec sa propre écriture.",
           "tempo_depart": null,
           "paliers": [],
@@ -365,7 +365,7 @@
         {
           "nom": "4.1 — Recette 1 : tenir plus",
           "description": "Transformer la croche double du riff en une note tenue 2 temps. Jouer la variation en boucle 4 fois : reconnaissable ?",
-          "tablature": "G|----------------|----------------|\nD|--------0-------|--------0-------|\nA|------2---------|------2---------|\nE|--0-------------|--0-------------|\n   1 2 3 4 1 2 3 4  |1 2 3 4 1 2 3 4  (D tenue au lieu de D-D en croches)",
+          "tablature": "G|----------------|----------------|\nD|--------0-------|--------0-------|\nA|------2---------|------2---------|\nE|0---------------|0---------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
           "diagramme": null,
           "tempo_depart": 70,
           "paliers": [
@@ -378,7 +378,7 @@
         {
           "nom": "4.2 — Recettes 2 et 3",
           "description": "Recette 2 : doubler la note C en croches. Recette 3 : ajouter un silence avant le A final. Jouer chaque variation 4 fois.",
-          "tablature": "Recette 2 :\nG|----------------|\nD|--------0-------|\nA|------2---3-3---|\nE|--0-------------|\n   1 2 3 4 1 2 3 4\nRecette 3 :\nG|----------------|\nD|--------0-0-----|\nA|------2-----2---|\nE|--0-------------|\n   1 2 3 4 1 2 3 4  (silence ajouté avant A-B)",
+          "tablature": "Recette 2 :\nG|----------------|\nD|--------0-------|\nA|------2---3-3---|\nE|0---------------|\n   1 & 2 & 3 & 4 &\nRecette 3 :\nG|----------------|\nD|--------0---0---|\nA|------2---2---2-|\nE|0---------------|\n   1 & 2 & 3 & 4 &",
           "diagramme": null,
           "tempo_depart": 70,
           "paliers": [
