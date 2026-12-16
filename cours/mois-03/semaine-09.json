@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "riff",
     "confiance_tab": "exact-simplifie",
-    "note": "Riff vérifié en ligne (Ultimate-Guitar, BigBassTabs) : le motif d'intro n'utilise QUE des Ré (Ré-Ré-Ré puis Ré-Ré-Ré-Ré, corde D) ; la réponse de la basse est la ligne Ré-Do-Si-La en croches (corde A, cases 5-4-2-0). Il n'y a pas de Do# final : les versions antérieures avec 'Ré-Do#' étaient une erreur.",
+    "note": "Riff vérifié en ligne (Ultimate-Guitar, BigBassTabs) : le motif d'intro n'utilise QUE des Ré (Ré aux temps 1, 2, 3, puis Ré-Ré-Ré serrés sur le temps 4 (doubles croches 4-e-et), corde D) ; la réponse de la basse est la ligne Ré-Do-Si-La en croches (corde A, cases 5-4-2-0). Il n'y a pas de Do# final : les versions antérieures avec 'Ré-Do#' étaient une erreur.",
     "songsterr": [
       {
         "nom": "Under Pressure",
@@ -175,8 +175,8 @@
       "exercices": [
         {
           "nom": "2.1 — Le motif isolé",
-          "description": "Jouer le motif d'1 mesure 8 fois : Ré (tenue), Ré, Ré, Ré-Do# (croches serrées), puis reprendre. D'abord à 60 BPM.",
-          "tablature": "G|----------------|\nD|--0---0---0-0-0-|\nA|----------------|\nE|----------------|\n   1   2   3   4 e & a  (Ré-Ré-Ré puis Ré-Ré-Ré-Ré : le motif d'intro, uniquement des Ré)",
+          "description": "Jouer le motif d'1 mesure 8 fois : Ré aux temps 1, 2, 3, puis trois Ré serrés (doubles croches) sur le temps 4 (4-e-et), silence sur le « a ». D'abord à 60 BPM.",
+          "tablature": "G|--------------------\nD|-0---0---0---0-0-0--\nA|--------------------\nE|--------------------\n   1   2   3   4 e &  (Ré aux temps 1, 2, 3, puis Ré-Ré-Ré serrés sur 4-e-et : le motif d'intro réel — l'original se joue case 12 corde D, une octave au-dessus)",
           "diagramme": "Positions : Ré = corde D à vide ; Do# = corde A case 4 (index). Alternative : tout sur la corde A (Ré = case 5, Do# = case 4).",
           "tempo_depart": 60,
           "paliers": [

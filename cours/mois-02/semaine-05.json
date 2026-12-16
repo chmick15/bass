@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "approche",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "L'original est en Fa# mineur. Notes du riff vérifiées en ligne (Ultimate-Guitar, tab 'Billie Jean Bass' de Bruno Frenchy) : Fa#-Do#-Mi-Fa#-Mi-Do#-Si-Do# (F#-C#-E-F#-E-C#-B-C#) — toutes jouables en position ouverte (corde E cases 2 et 4, corde A case 2, corde D case 2). Le riff est travaillé dans sa tonalité réelle dès cette semaine.",
+    "note": "L'original est en Fa# mineur. Notes du riff vérifiées en ligne (BigBassTabs 4.3/5, confirmée sur plusieurs tablatures Ultimate-Guitar) : Fa#-Do#-Mi-Fa#-Mi-Do#-Si-Do# (F#-C#-E-F#-E-C#-B-C#) — toutes jouables en position ouverte (corde E cases 2 et 4, corde A case 2, corde D case 2). Le riff est travaillé dans sa tonalité réelle dès cette semaine. Rythme réel : 8 croches régulières continues par mesure, en boucle.",
     "songsterr": [
       {
         "nom": "Billie Jean",
@@ -149,7 +149,7 @@
     },
     {
       "id": "S05-A2",
-      "titre": "Billie Jean (1/2) : le riff en noires",
+      "titre": "Billie Jean (1/2) : le riff en croches",
       "duree_min": 45,
       "repartition": {
         "echauffement": "8 min",
@@ -158,10 +158,10 @@
         "morceau": "7 min",
         "enregistrement": "3 min"
       },
-      "objectif": "Apprendre le squelette du riff de Billie Jean (transposé en Mi) en noires régulières, à 70 BPM.",
+      "objectif": "Apprendre le riff réel de Billie Jean (Fa# mineur, position ouverte) et le jouer en croches régulières legato, à 70 BPM.",
       "competence": "Riff : précision, déplacements minimes, notes tenues",
-      "explication": "Billie Jean est un morceau de grooves tenus : la basse joue peu de notes mais chaque note est exacte et tenue à sa durée. Le riff (transposé en Mi pour ce niveau) : E - B - D - E - C - B - A - B. Le secret du riff : la main gauche bouge le moins possible — B (case 7 corde E ou 2 corde A), D (corde D à vide), C (case 3 corde A)… on choisit les positions qui minimisent les déplacements. Version facile : utiliser les cordes à vide D et A autant que possible.",
-      "position_mains": "Version facile : E à vide, B = corde A case 2, D à vide, C = corde A case 3. Main gauche : index sur case 2 de la corde A, majeur case 3, tout le reste à vide. Main droite : alternance i-m, notes tenues (étouffées seulement à la fin de leur durée).",
+      "explication": "Le riff réel de Billie Jean tient en une mesure : 8 croches régulières, Fa#-Do#-Mi-Fa#-Mi-Do#-Si-Do#, répétées en boucle d'un bout à l'autre du morceau. C'est une ligne de « machine à groove » : toutes les notes durées égales, aucune précipitation. Cette semaine, on joue le riff legato (chaque note tient jusqu'à la suivante) pour installer les notes et le mouvement minimal de la main gauche ; la semaine 6 ajoutera l'articulation détachée qui fait le caractère du morceau. Les 4 notes se jouent sans déplacer la main : index sur Fa# (corde E case 2) et Mi (corde D case 2) et Si (corde A case 2), annulaire sur Do# (corde A case 4).",
+      "position_mains": "Main gauche : index ancré sur la case 2 (corde E, A et D), annulaire sur la case 4 de la corde A pour Do#. La main ne se déplace JAMAIS pendant le riff : seuls les doigts se lèvent et se posent. Main droite : alternance i-m stricte, une attaque par croche, près du chevalet pour un son rond.",
       "echauffement": [
         {
           "nom": "Pentatonique",
@@ -191,9 +191,9 @@
           "critere_reussite": "4 passages sans fausse note, en nommant les notes."
         },
         {
-          "nom": "2.2 — Le riff en noires, en boucle",
-          "description": "Jouer le riff complet en boucle (4 fois de suite) en noires, sans s'arrêter. Les notes se tiennent jusqu'à la suivante (pas de coupure sèche cette semaine).",
-          "tablature": "G|----------------|----------------|\nD|----2---2-------|----2---2-------|\nA|------------2---|------------2---|\nE|2-4---2---4---4-|2-4---2---4---4-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Fa# Do# Mi Fa# | Mi Do# Si Do#, en boucle)",
+          "nom": "2.2 — Le riff en croches, en boucle",
+          "description": "Jouer le riff complet en boucle (4 fois de suite) en croches régulières, sans s'arrêter. Cette semaine, chaque note tient jusqu'à la suivante (legato) : on installe les notes et le mouvement ; l'articulation détachée du groove réel arrive en semaine 6.",
+          "tablature": "G|----------------|----------------|\nD|----2-----2-----|----2-----2-----|\nA|--4-------4-2-4-|--4-------4-2-4-|\nE|2-----2---------|2-----2---------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Fa# Do# Mi Fa# Mi Do# Si Do# : le riff réel, 8 croches régulières par mesure)",
           "diagramme": null,
           "tempo_depart": 60,
           "paliers": [
@@ -240,9 +240,9 @@
         "8 notes du riff nommées et jouées sans faute",
         "Boucle de 4 tours à 70 BPM"
       ],
-      "application": "Ce riff en noires est la version ' squelette ' : la semaine 6 y ajoutera le rythme réel et les silences.",
+      "application": "Ce riff en croches legato est la version « squelette » : la semaine 6 y ajoutera l'articulation détachée et les silences du groove réel.",
       "variantes": {
-        "facile": "Riff en noires à 55-60 BPM, version cordes à vide.",
+        "facile": "Riff en noires (Fa#-Do#-Mi-Si, une note par temps) à 60 BPM.",
         "normale": "Programme décrit.",
         "difficile": "Version position 'originale' : B = corde E case 7, avec déplacements, à 65 BPM."
       }
