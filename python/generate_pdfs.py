@@ -271,6 +271,18 @@ def cover_section(w):
     m = w.get("morceau") or {}
     story.append(Paragraph("Repertoire de la semaine", S["h2"]))
     morceau_inner = [P(m.get("note", "")), P("Fiabilite de la tablature : %s" % m.get("confiance_tab", "-"), "small")]
+    if m.get("riff_tab") and "G|" in m.get("riff_tab", ""):
+        morceau_inner.append(P("Riff principal reel (mesure sur la transcription Songsterr de la piste basse) :", "small"))
+        morceau_inner.append(tab_block(m["riff_tab"]))
+        if m.get("riff_bpm"):
+            morceau_inner.append(P("Tempo reel : %d BPM" % m["riff_bpm"], "small"))
+        if m.get("riff_info"):
+            morceau_inner.append(P(m["riff_info"], "small"))
+        if m.get("riff_source"):
+            src = "Piste source : %s" % m["riff_source"]
+            if m.get("riff_url"):
+                src += " — %s" % m["riff_url"]
+            morceau_inner.append(P(src, "small"))
     for st in m.get("songsterr") or []:
         morceau_inner.append(P(
             "Tablature interactive avec lecture rythmee (Songsterr, verifiee) : %s — %s" % (st.get("nom", ""), st.get("url", "")),

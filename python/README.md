@@ -57,3 +57,26 @@ pédagogique, seulement la mise en page.
 - Les commentaires longs contenus dans les chaînes de tablature sont rendus en
   légende sous le bloc monospace pour garantir l'absence de débordement
   (vérifié sur les 26 fichiers).
+
+## Pipeline Songsterr (riffs réels)
+
+Les riffs des morceaux du répertoire sont extraits des transcriptions
+Songsterr réelles (piste basse identifiée : bassiste et instrument), via le
+CDN public de Songsterr et les snapshots Wayback des pages. Trois scripts,
+dans l'ordre :
+
+```bash
+python3 python/analyze_songsterr.py   # data/songsterr/raw/*.json -> analyse.json
+python3 python/build_riffs.py         # analyse.json -> data/songsterr/riffs.json (tabs ASCII + événements)
+python3 python/sync_morceaux.py       # injecte riff_tab / riff_bpm / riff_info dans cours/mois-*/semaine-*.json
+node tests/check_riffs.js             # round-trip : chaque tab relue par le parseur du site redonne les temps exacts
+```
+
+Notes d'analyse :
+- les positions en triolet (1/6, 1/3 de temps) et les syncopes en 32e sont
+  quantifiées au double-croche le plus proche ; l'écart et le nombre de notes
+  concernées sont indiqués dans `riff_info` de chaque semaine ;
+- les transcriptions écrites sur manche 5-6 cordes (superstition,
+  higher-ground, hysteria, sna) sont replacées sur un manche 4 cordes ;
+- Chan Chan n'a pas de snapshot Songsterr exploitable : sa tablature de cours
+  provient des sources vérifiées antérieures (non régénérée par ce pipeline).

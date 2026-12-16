@@ -19,7 +19,7 @@
     "nom": "Queen — Another One Bites the Dust (riff)",
     "categorie": "A",
     "type": "riff",
-    "confiance_tab": "exact-simplifie",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Riff vérifié en ligne (Ultimate-Guitar, version officielle 2,1 M vues) : mesure 1 = Mi aux temps 1, 2, 3 et au « et de 4 » ; mesure 2 = Mi (1), Mi (« et de 1 »), Sol (2), Mi (« et de 2 »), La (3), puis La (4) et Sol (« et de 4 ») qui rebouclent. Tout sur la corde E (cases 0, 3, 5).",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Another One Bites the Dust Bass Tab by Queen",
         "url": "https://www.songsterr.com/a/wsa/queen-another-one-bites-the-dust-bass-tab-s371"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|                                \nA|                                \nE|0       0       0             0 \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 110,
+    "riff_source": "John Deacon | Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/queen-another-one-bites-the-dust-bass-tab-s371",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « John Deacon | Bass », répété 26 fois dans le morceau, tempo réel 110 BPM ; notes du riff : E E E E."
   },
   "bilan": {
     "type": "bilan-mensuel",

@@ -20,7 +20,7 @@
     "nom": "Bill Withers — Lovely Day (extrait B)",
     "categorie": "B",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Extrait simplifié : ligne de fondamentales + quelques notes d'accords sur la progression soul. Croiser avec les ressources vérifiées.",
     "songsterr": [
       {
@@ -28,7 +28,12 @@
         "titre": "Lovely Day Bass Tab by Bill Withers",
         "url": "https://www.songsterr.com/a/wsa/bill-withers-lovely-day-bass-tab-s498002"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|2   2     2     2           2 1 \nA|              2           2     \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 98,
+    "riff_source": "John Rousseau",
+    "riff_url": "https://www.songsterr.com/a/wsa/bill-withers-lovely-day-bass-tab-s498002",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « John Rousseau », répété 19 fois dans le morceau, tempo réel 98 BPM ; notes du riff : E E E B E B E D#."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le shuffle à 90 BPM, la gamme blues et un chorus d'impro sur 12 mesures.",

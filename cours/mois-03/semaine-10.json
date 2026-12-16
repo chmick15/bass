@@ -19,7 +19,7 @@
     "nom": "Red Hot Chili Peppers — Otherside",
     "categorie": "A",
     "type": "riff + extrait",
-    "confiance_tab": "exact-simplifie",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Riff d'intro/refrain vérifié en ligne (BigBassTabs) : La-La-La-Sol, Fa-Fa-Fa-Fa (corde E, cases 5-5-5-3-1-1-1-1), puis Do-Do-Do-Do (corde A case 3), puis Mi-Sol-Sol-Sol (corde E, 0-3-3-3). Ligne de couplet : fondamentales sur la progression Fa#m-Ré-La-Mi.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Otherside Bass Tab by Red Hot Chili Peppers",
         "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-otherside-bass-tab-s23785"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|                                \nA|0       0   0   0   0   0   0   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 117,
+    "riff_source": "Flea",
+    "riff_url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-otherside-bass-tab-s23785",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Flea », répété 12 fois dans le morceau, tempo réel 117 BPM ; notes du riff : A A A A A A A."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff d'Otherside à 80 BPM et la ligne R-3-5 composée.",

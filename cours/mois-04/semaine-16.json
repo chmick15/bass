@@ -19,7 +19,7 @@
     "nom": "Stevie Wonder — Superstition (extrait, doubles croches)",
     "categorie": "B",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Riff vérifié en ligne (Ultimate-Guitar, tab de Michael Yetton) : l'original est en Mi bémol mineur (accordage un demi-ton plus bas). Motif caractéristique : pédale Mi bémol + ligature chromatique Réb-Ré-Mib, puis La bémol. Transposé ici en Mi : pédale Mi + ligature Ré-Ré#-Mi, puis La.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Superstition Bass Tab by Stevie Wonder",
         "url": "https://www.songsterr.com/a/wsa/stevie-wonder-superstition-bass-tab-s29553"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|1       1       1       1       \nA|                                \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 100,
+    "riff_source": "Stevie Wonder - Moog Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/stevie-wonder-superstition-bass-tab-s29553",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Stevie Wonder - Moog Bass », répété 17 fois dans le morceau, tempo réel 100 BPM ; 36 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; 296 note(s) de la transcription Songsterr (manche 5-6 cordes) replacée(s) sur un manche 4 cordes ; notes du riff : D# D# D# D#."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le motif de doubles croches à 60 BPM, le motif octave slap, et la transcription du riff.",

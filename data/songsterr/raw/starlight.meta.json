@@ -1,0 +1,17 @@
+{
+ "slug": "starlight",
+ "titre": "Muse — Starlight",
+ "songId": 8716,
+ "revisionId": 636491,
+ "image": "v3-0-0-Z8W5gYJLQ46Ds2s3",
+ "pistes_basse": [
+  {
+   "partId": 3,
+   "nom": "Chris Wolstenholme (Bass)"
+  },
+  {
+   "partId": 6,
+   "nom": "Chris Wolstenholme (Bass Effects)"
+  }
+ ]
+}

@@ -19,7 +19,7 @@
     "nom": "Red Hot Chili Peppers — Californication (intro + couplets simplifiés)",
     "categorie": "A",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Intro : motif mélodique pédagogique inspiré du riff ; couplets : ligne de fondamentales sur la progression. La ligne exacte sera croisée avec les ressources vérifiées en Phase 5.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Californication Bass Tab by Red Hot Chili Peppers",
         "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-californication-bass-tab-s439"
       }
-    ]
+    ],
+    "riff_tab": "G|                  9     9     9     7  7        \nD|7           7                             10    \nA|                                                \nE|                                                \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a",
+    "riff_bpm": 96,
+    "riff_source": "Michael \"Flea\" Balzary | Modulus Flea | Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-californication-bass-tab-s439",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Michael \"Flea\" Balzary | Modulus Flea | Bass », répété 22 fois dans le morceau, tempo réel 96 BPM ; 46 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; notes du riff : A A E E E D E D C."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer la ligne I-IV-V dans 2 tonalités et l'extrait de Californication.",

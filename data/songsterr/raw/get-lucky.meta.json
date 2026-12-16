@@ -1,0 +1,17 @@
+{
+ "slug": "get-lucky",
+ "titre": "Daft Punk — Get Lucky",
+ "songId": 381654,
+ "revisionId": 7996561,
+ "image": "v0-3-2-DeSS-BqVyvP0ppZQ",
+ "pistes_basse": [
+  {
+   "partId": 4,
+   "nom": "Nathan East | Yamaha BB 424X | Bass "
+  },
+  {
+   "partId": 5,
+   "nom": "Nathan East | Yamaha BBNE2 5 String | Bass"
+  }
+ ]
+}

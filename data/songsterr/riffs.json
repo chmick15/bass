@@ -1,0 +1,1859 @@
+{
+ "abtd": {
+  "titre": "Queen — Another One Bites the Dust",
+  "bpm": 110,
+  "piste": 2,
+  "piste_nom": "John Deacon | Bass",
+  "song_id": 371,
+  "source_url": "https://www.songsterr.com/a/wsa/abtd-bass-tab-s371",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 26,
+  "riff_notes": "E E E E",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "E1",
+   "aigu": "G2"
+  },
+  "techniques": {
+   "staccato": 142
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 1.0,
+    "c": 3,
+    "f": 0,
+    "m": 28,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 1.0,
+    "c": 3,
+    "f": 0,
+    "m": 28,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 1.75,
+    "c": 3,
+    "f": 0,
+    "m": 28,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 3.75,
+    "d": 0.25,
+    "c": 3,
+    "f": 0,
+    "m": 28,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|                                \nA|                                \nE|0       0       0             0 \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "around-the-world": {
+  "titre": "Daft Punk — Around The World",
+  "bpm": 122,
+  "piste": 0,
+  "piste_nom": "Track 1",
+  "song_id": 83791,
+  "source_url": "https://www.songsterr.com/a/wsa/around-the-world-bass-tab-s83791",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 4,
+  "riff_notes": "A E F# E D C B A G",
+  "notes_replacees": 0,
+  "quantise_16es": 57,
+  "registre": {
+   "grave": "G1",
+   "aigu": "E3"
+  },
+  "techniques": {
+   "staccato": 74,
+   "slide": 2
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.25,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.0,
+    "d": 0.25,
+    "c": 1,
+    "f": 2,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.0,
+    "d": 0.5,
+    "c": 1,
+    "f": 4,
+    "m": 42,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.5,
+    "c": 1,
+    "f": 2,
+    "m": 40,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 5,
+    "m": 38,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 3,
+    "m": 36,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 2,
+    "m": 35,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.5,
+    "c": 3,
+    "f": 5,
+    "m": 33,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 1.0,
+    "c": 3,
+    "f": 3,
+    "m": 31,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|4   2                           \nA|0       5   3   2               \nE|                    5   3       \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "billie-jean": {
+  "titre": "Michael Jackson — Billie Jean",
+  "bpm": 117,
+  "piste": 6,
+  "piste_nom": "Louis Johnson | Music Man StingRay | Electric Bass",
+  "song_id": 10586,
+  "source_url": "https://www.songsterr.com/a/wsa/billie-jean-bass-tab-s10586",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 96,
+  "riff_notes": "F# F# C# E F# F# E C# B C#",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "F#1",
+   "aigu": "B2"
+  },
+  "techniques": {
+   "staccato": 883
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.25,
+    "c": 1,
+    "f": 4,
+    "m": 42,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.0,
+    "d": 0.5,
+    "c": 3,
+    "f": 2,
+    "m": 30,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 4,
+    "m": 37,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 1,
+    "f": 2,
+    "m": 40,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.25,
+    "c": 1,
+    "f": 4,
+    "m": 42,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.5,
+    "c": 3,
+    "f": 2,
+    "m": 30,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 1,
+    "f": 2,
+    "m": 40,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 4,
+    "m": 37,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 2,
+    "m": 35,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 4,
+    "m": 37,
+    "staccato": true,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|4       2   4   2               \nA|    4               4   2   4   \nE|2           2                   \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "californication": {
+  "titre": "Red Hot Chili Peppers — Californication",
+  "bpm": 96,
+  "piste": 5,
+  "piste_nom": "Michael \"Flea\" Balzary | Modulus Flea | Bass",
+  "song_id": 439,
+  "source_url": "https://www.songsterr.com/a/wsa/californication-bass-tab-s439",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 22,
+  "riff_notes": "A A E E E D E D C",
+  "notes_replacees": 0,
+  "quantise_16es": 46,
+  "registre": {
+   "grave": "E1",
+   "aigu": "A3"
+  },
+  "techniques": {
+   "staccato": 2,
+   "slide": 28
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 1.0,
+    "c": 1,
+    "f": 7,
+    "m": 45,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 1,
+    "f": 7,
+    "m": 45,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.5,
+    "c": 0,
+    "f": 9,
+    "m": 52,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 0,
+    "f": 9,
+    "m": 52,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.5,
+    "c": 0,
+    "f": 9,
+    "m": 52,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 0.25,
+    "c": 0,
+    "f": 7,
+    "m": 50,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.25,
+    "d": 0.25,
+    "c": 0,
+    "f": 9,
+    "m": 52,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.25,
+    "d": 0.25,
+    "c": 0,
+    "f": 7,
+    "m": 50,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 1,
+    "f": 10,
+    "m": 48,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                  9     9     9     7  7        \nD|7           7                             10    \nA|                                                \nE|                                                \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a"
+ },
+ "cant-stop": {
+  "titre": "Red Hot Chili Peppers — Can't Stop",
+  "bpm": 92,
+  "piste": 5,
+  "piste_nom": "Flea | Fender Shell Pink Jazz | Bass",
+  "song_id": 12,
+  "source_url": "https://www.songsterr.com/a/wsa/cant-stop-bass-tab-s12",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 13,
+  "riff_notes": "E D E E D E D E E E E E",
+  "notes_replacees": 0,
+  "quantise_16es": 10,
+  "registre": {
+   "grave": "E1",
+   "aigu": "A3"
+  },
+  "techniques": {
+   "staccato": 238,
+   "slide": 1
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 7,
+    "m": 40,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.5,
+    "c": 0,
+    "f": 7,
+    "m": 50,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 0,
+    "f": 9,
+    "m": 52,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.25,
+    "c": 2,
+    "f": 7,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.75,
+    "d": 0.25,
+    "c": 0,
+    "f": 7,
+    "m": 50,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.25,
+    "c": 2,
+    "f": 7,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.25,
+    "d": 0.25,
+    "c": 0,
+    "f": 7,
+    "m": 50,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.25,
+    "c": 2,
+    "f": 7,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.75,
+    "d": 0.25,
+    "c": 0,
+    "f": 9,
+    "m": 52,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 0.25,
+    "c": 2,
+    "f": 7,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.25,
+    "d": 0.25,
+    "c": 0,
+    "f": 9,
+    "m": 52,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 7,
+    "m": 40,
+    "staccato": true,
+    "ghost": false
+   }
+  ],
+  "tab": "G|    7   9     7   7   9   9     \nD|                                \nA|7           7   7   7   7   7   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "dont-stop-me-now": {
+  "titre": "Queen — Don't Stop Me Now",
+  "bpm": 90,
+  "piste": 3,
+  "piste_nom": "John Deacon - Bass Guitar",
+  "song_id": 41082,
+  "source_url": "https://www.songsterr.com/a/wsa/dont-stop-me-now-bass-tab-s41082",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 8,
+  "riff_notes": "D D D D D D D A",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "E1",
+   "aigu": "A#3"
+  },
+  "techniques": {
+   "slide": 12
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 5,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 5,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 5,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 5,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 5,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 5,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 5,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 3,
+    "f": 5,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|                                \nA|5   5   5   5   5   5   5       \nE|                            5   \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "every-breath-you-take": {
+  "titre": "The Police — Every Breath You Take",
+  "bpm": 117,
+  "piste": 3,
+  "piste_nom": "Sting | Fretless Fender Precision | Bass",
+  "song_id": 438,
+  "source_url": "https://www.songsterr.com/a/wsa/every-breath-you-take-bass-tab-s438",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 30,
+  "riff_notes": "G# G# G# G# G# G# G# G#",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "E1",
+   "aigu": "G#2"
+  },
+  "techniques": {
+   "staccato": 847
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.5,
+    "c": 3,
+    "f": 5,
+    "m": 32,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.5,
+    "c": 3,
+    "f": 5,
+    "m": 32,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 3,
+    "f": 5,
+    "m": 32,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.5,
+    "c": 3,
+    "f": 5,
+    "m": 32,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 3,
+    "f": 5,
+    "m": 32,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.5,
+    "c": 3,
+    "f": 5,
+    "m": 32,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 0.5,
+    "c": 3,
+    "f": 5,
+    "m": 32,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 3,
+    "f": 5,
+    "m": 32,
+    "staccato": true,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|                                \nA|                                \nE|5   5   5   5   5   5   5   5   \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "get-lucky": {
+  "titre": "Daft Punk — Get Lucky",
+  "bpm": 116,
+  "piste": 4,
+  "piste_nom": "Nathan East | Yamaha BB 424X | Bass ",
+  "song_id": 381654,
+  "source_url": "https://www.songsterr.com/a/wsa/get-lucky-bass-tab-s381654",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 9,
+  "riff_notes": "B B B A B B D",
+  "notes_replacees": 0,
+  "quantise_16es": 16,
+  "registre": {
+   "grave": "E1",
+   "aigu": "B2"
+  },
+  "techniques": {
+   "staccato": 199
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 2,
+    "m": 35,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 2,
+    "m": 35,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 2,
+    "m": 35,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.25,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.75,
+    "d": 0.75,
+    "c": 2,
+    "f": 2,
+    "m": 35,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 1.0,
+    "c": 2,
+    "f": 2,
+    "m": 35,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 5,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|                                \nA|2   2   2   0 2     2       5   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "good-times": {
+  "titre": "The Chic — Good Times",
+  "bpm": 112,
+  "piste": 3,
+  "piste_nom": "Bernard Edwards",
+  "song_id": 4942,
+  "source_url": "https://www.songsterr.com/a/wsa/good-times-bass-tab-s4942",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 10,
+  "riff_notes": "A A A A A",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "E1",
+   "aigu": "G2"
+  },
+  "techniques": {
+   "staccato": 276,
+   "slide": 3
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 1.0,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 1.0,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.25,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.75,
+    "d": 0.5,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|                                \nA|0       0       0   0 0         \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "higher-ground": {
+  "titre": "Stevie Wonder — Higher Ground",
+  "bpm": 122,
+  "piste": 0,
+  "piste_nom": "Stevie Wonder | Moog Bass",
+  "song_id": 605456,
+  "source_url": "https://www.songsterr.com/a/wsa/higher-ground-bass-tab-s605456",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 40,
+  "riff_notes": "D# D# D# F# F# G# G#",
+  "notes_replacees": 345,
+  "quantise_16es": 88,
+  "registre": {
+   "grave": "D#1",
+   "aigu": "G#4"
+  },
+  "techniques": {
+   "staccato": 50,
+   "slide": 1,
+   "vibrato": 1
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 1.0,
+    "c": 1,
+    "f": 1,
+    "m": 39,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 1,
+    "f": 1,
+    "m": 39,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 6,
+    "m": 39,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 3,
+    "f": 2,
+    "m": 30,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 9,
+    "m": 42,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 0.5,
+    "c": 3,
+    "f": 4,
+    "m": 32,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 1,
+    "f": 6,
+    "m": 44,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|1       1                   6   \nA|            6       9           \nE|                2       4       \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "hysteria": {
+  "titre": "Muse — Hysteria",
+  "bpm": 93,
+  "piste": 3,
+  "piste_nom": "Chris Wolstenholme | Pedulla Rapture RB4 | Bass",
+  "song_id": 11430,
+  "source_url": "https://www.songsterr.com/a/wsa/hysteria-bass-tab-s11430",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 12,
+  "riff_notes": "E E D E D E E G E E E G G E G A",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "E1",
+   "aigu": "D3"
+  },
+  "techniques": {
+   "slide": 2
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.25,
+    "c": 3,
+    "f": 0,
+    "m": 28,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.25,
+    "d": 0.25,
+    "c": 3,
+    "f": 0,
+    "m": 28,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.25,
+    "c": 3,
+    "f": 10,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.75,
+    "d": 0.25,
+    "c": 3,
+    "f": 0,
+    "m": 28,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.25,
+    "c": 3,
+    "f": 10,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.25,
+    "d": 0.25,
+    "c": 3,
+    "f": 12,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.25,
+    "c": 3,
+    "f": 0,
+    "m": 28,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.75,
+    "d": 0.25,
+    "c": 2,
+    "f": 10,
+    "m": 43,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.25,
+    "c": 3,
+    "f": 0,
+    "m": 28,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.25,
+    "d": 0.25,
+    "c": 3,
+    "f": 12,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.25,
+    "c": 3,
+    "f": 0,
+    "m": 28,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.75,
+    "d": 0.25,
+    "c": 2,
+    "f": 10,
+    "m": 43,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 0.25,
+    "c": 2,
+    "f": 10,
+    "m": 43,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.25,
+    "d": 0.25,
+    "c": 3,
+    "f": 12,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.25,
+    "c": 2,
+    "f": 10,
+    "m": 43,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.75,
+    "d": 0.25,
+    "c": 2,
+    "f": 12,
+    "m": 45,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                                \nD|                                                \nA|                     10          10 10    10 12 \nE|0  0  10 0  10 12 0     0  12 0        12       \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a"
+ },
+ "is-this-love": {
+  "titre": "Bob Marley — Is This Love",
+  "bpm": 120,
+  "piste": 3,
+  "piste_nom": "",
+  "song_id": 12614,
+  "source_url": "https://www.songsterr.com/a/wsa/is-this-love-bass-tab-s12614",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 16,
+  "riff_notes": "C# E F# A A F#",
+  "notes_replacees": 0,
+  "quantise_16es": 68,
+  "registre": {
+   "grave": "F#1",
+   "aigu": "A3"
+  },
+  "techniques": {},
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 4,
+    "m": 37,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.5,
+    "c": 1,
+    "f": 2,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 1.0,
+    "c": 1,
+    "f": 4,
+    "m": 42,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 0,
+    "f": 2,
+    "m": 45,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 1.0,
+    "c": 0,
+    "f": 2,
+    "m": 45,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 1,
+    "f": 4,
+    "m": 42,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                2   2           \nD|    2   4                   4   \nA|4                               \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "lose-yourself-to-dance": {
+  "titre": "Daft Punk — Lose Yourself To Dance",
+  "bpm": 100,
+  "piste": 2,
+  "piste_nom": "",
+  "song_id": 382153,
+  "source_url": "https://www.songsterr.com/a/wsa/lose-yourself-to-dance-bass-tab-s382153",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 20,
+  "riff_notes": "A# A# A# A# A#",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "D#1",
+   "aigu": "F3"
+  },
+  "techniques": {
+   "slide": 1
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.75,
+    "c": 2,
+    "f": 2,
+    "m": 34,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.75,
+    "d": 0.25,
+    "c": 2,
+    "f": 2,
+    "m": 34,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 1.0,
+    "c": 2,
+    "f": 2,
+    "m": 34,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 2,
+    "m": 34,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 1.5,
+    "c": 2,
+    "f": 2,
+    "m": 34,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|                                \nA|2     2 2       2   2           \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "lovely-day": {
+  "titre": "Bill Withers — Lovely Day",
+  "bpm": 98,
+  "piste": 1,
+  "piste_nom": "John Rousseau",
+  "song_id": 498002,
+  "source_url": "https://www.songsterr.com/a/wsa/lovely-day-bass-tab-s498002",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 19,
+  "riff_notes": "E E E B E B E D#",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "E1",
+   "aigu": "E3"
+  },
+  "techniques": {
+   "staccato": 808
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.5,
+    "c": 1,
+    "f": 2,
+    "m": 40,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.75,
+    "c": 1,
+    "f": 2,
+    "m": 40,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.25,
+    "d": 0.5,
+    "c": 1,
+    "f": 2,
+    "m": 40,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.75,
+    "d": 0.25,
+    "c": 2,
+    "f": 2,
+    "m": 35,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 1.25,
+    "c": 1,
+    "f": 2,
+    "m": 40,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 3.25,
+    "d": 0.25,
+    "c": 2,
+    "f": 2,
+    "m": 35,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.25,
+    "c": 1,
+    "f": 2,
+    "m": 40,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 3.75,
+    "d": 0.25,
+    "c": 1,
+    "f": 1,
+    "m": 39,
+    "staccato": true,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|2   2     2     2           2 1 \nA|              2           2     \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "otherside": {
+  "titre": "Red Hot Chili Peppers — Otherside",
+  "bpm": 117,
+  "piste": 4,
+  "piste_nom": "Flea ",
+  "song_id": 23785,
+  "source_url": "https://www.songsterr.com/a/wsa/otherside-bass-tab-s23785",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 12,
+  "riff_notes": "A A A A A A A",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "E1",
+   "aigu": "E3"
+  },
+  "techniques": {
+   "staccato": 20,
+   "slide": 25
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 1.0,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 0,
+    "m": 33,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|                                \nA|0       0   0   0   0   0   0   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "sna": {
+  "titre": "The White Stripes — Seven Nation Army (With Bass Guitar)",
+  "bpm": 124,
+  "piste": 6,
+  "piste_nom": "",
+  "song_id": 397405,
+  "source_url": "https://www.songsterr.com/a/wsa/sna-bass-tab-s397405",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 52,
+  "riff_notes": "E E G E D",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "G1",
+   "aigu": "G2"
+  },
+  "techniques": {},
+  "events": [
+   {
+    "t": 0.0,
+    "d": 1.5,
+    "c": 2,
+    "f": 7,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 7,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.75,
+    "c": 1,
+    "f": 5,
+    "m": 43,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.75,
+    "d": 0.75,
+    "c": 2,
+    "f": 7,
+    "m": 40,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 5,
+    "m": 38,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|                5               \nA|7           7         7     5   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "starlight": {
+  "titre": "Muse — Starlight",
+  "bpm": 122,
+  "piste": 3,
+  "piste_nom": "Chris Wolstenholme (Bass)",
+  "song_id": 8716,
+  "source_url": "https://www.songsterr.com/a/wsa/starlight-bass-tab-s8716",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 16,
+  "riff_notes": "B B B B B B B C#",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "E1",
+   "aigu": "G#3"
+  },
+  "techniques": {
+   "slide": 20
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 14,
+    "m": 47,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 14,
+    "m": 47,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 14,
+    "m": 47,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 14,
+    "m": 47,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 14,
+    "m": 47,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 14,
+    "m": 47,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 0.5,
+    "c": 2,
+    "f": 14,
+    "m": 47,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 3.5,
+    "d": 0.5,
+    "c": 2,
+    "f": 16,
+    "m": 49,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                        \nD|                        \nA|14 14 14 14 14 14 14 16 \nE|                        \n   1  &  2  &  3  &  4  &"
+ },
+ "superstition": {
+  "titre": "Stevie Wonder — Superstition",
+  "bpm": 100,
+  "piste": 1,
+  "piste_nom": "Stevie Wonder - Moog Bass",
+  "song_id": 29553,
+  "source_url": "https://www.songsterr.com/a/wsa/superstition-bass-tab-s29553",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 17,
+  "riff_notes": "D# D# D# D#",
+  "notes_replacees": 296,
+  "quantise_16es": 36,
+  "registre": {
+   "grave": "C1",
+   "aigu": "D#3"
+  },
+  "techniques": {
+   "staccato": 218,
+   "slide": 53
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 1.0,
+    "c": 1,
+    "f": 1,
+    "m": 39,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 1.0,
+    "c": 1,
+    "f": 1,
+    "m": 39,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 1.0,
+    "c": 1,
+    "f": 1,
+    "m": 39,
+    "staccato": true,
+    "ghost": false
+   },
+   {
+    "t": 3.0,
+    "d": 1.0,
+    "c": 1,
+    "f": 1,
+    "m": 39,
+    "staccato": true,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                \nD|1       1       1       1       \nA|                                \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ },
+ "under-pressure": {
+  "titre": "Queen — Under Pressure",
+  "bpm": 114,
+  "piste": 4,
+  "piste_nom": "John Deacon - Bass",
+  "song_id": 17042,
+  "source_url": "https://www.songsterr.com/a/wsa/under-pressure-bass-tab-s17042",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 29,
+  "riff_notes": "D D D D D D A",
+  "notes_replacees": 0,
+  "quantise_16es": 0,
+  "registre": {
+   "grave": "E1",
+   "aigu": "G3"
+  },
+  "techniques": {
+   "staccato": 37,
+   "slide": 18
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.5,
+    "c": 1,
+    "f": 12,
+    "m": 50,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.5,
+    "d": 0.5,
+    "c": 1,
+    "f": 12,
+    "m": 50,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.0,
+    "d": 0.5,
+    "c": 1,
+    "f": 12,
+    "m": 50,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.5,
+    "d": 0.25,
+    "c": 1,
+    "f": 12,
+    "m": 50,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.75,
+    "d": 0.25,
+    "c": 1,
+    "f": 12,
+    "m": 50,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.5,
+    "c": 1,
+    "f": 12,
+    "m": 50,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.5,
+    "d": 1.5,
+    "c": 2,
+    "f": 12,
+    "m": 45,
+    "staccato": true,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                                                \nD|12    12    12    12 12 12                      \nA|                              12                \nE|                                                \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a"
+ },
+ "virtual-insanity": {
+  "titre": "Jamiroquai — Virtual Insanity",
+  "bpm": 85,
+  "piste": 3,
+  "piste_nom": "Stuart Zender",
+  "song_id": 391454,
+  "source_url": "https://www.songsterr.com/a/wsa/virtual-insanity-bass-tab-s391454",
+  "verifie": "Piste basse téléchargée du CDN Songsterr et analysée le 2026-12-16",
+  "sous_division": "doubles croches",
+  "nb_mesures_riff": 1,
+  "repetitions": 15,
+  "riff_notes": "G# G# A# B B",
+  "notes_replacees": 0,
+  "quantise_16es": 64,
+  "registre": {
+   "grave": "E1",
+   "aigu": "C#4"
+  },
+  "techniques": {
+   "staccato": 74,
+   "slide": 23,
+   "vibrato": 10
+  },
+  "events": [
+   {
+    "t": 0.0,
+    "d": 0.25,
+    "c": 3,
+    "f": 4,
+    "m": 32,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 0.25,
+    "d": 1.0,
+    "c": 1,
+    "f": 6,
+    "m": 44,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 1.25,
+    "d": 0.75,
+    "c": 2,
+    "f": 1,
+    "m": 34,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.0,
+    "d": 0.25,
+    "c": 2,
+    "f": 2,
+    "m": 35,
+    "staccato": false,
+    "ghost": false
+   },
+   {
+    "t": 2.25,
+    "d": 1.75,
+    "c": 0,
+    "f": 4,
+    "m": 47,
+    "staccato": false,
+    "ghost": false
+   }
+  ],
+  "tab": "G|                  4             \nD|  6                             \nA|          1     2               \nE|4                               \n   1 e & a 2 e & a 3 e & a 4 e & a"
+ }
+}

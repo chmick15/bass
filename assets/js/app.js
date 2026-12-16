@@ -163,7 +163,11 @@
     html += "</div></div>";
     html += '<div class="tab-tools">' +
       '<button type="button" class="btn btn-small btn-primary tab-play" data-tab="' + tabId + '">▶ Écouter</button>' +
-      '<span class="res-verifie">Lecture hors ligne au tempo de ' + (bpm || 60) + " BPM — la note jouée est surlignée</span></div>";
+      '<span class="tab-rates">' + [0.5, 0.75, 1].map(function (r) {
+        return '<button type="button" class="chip tab-rate" data-tab="' + tabId + '" data-rate="' + r + '" title="Vitesse de lecture">' + (r === 1 ? "1×" : String(r).replace(".", ",") + "×") + "</button>";
+      }).join("") + "</span>" +
+      '<button type="button" class="chip tab-loop" data-tab="' + tabId + '" title="Répéter la tablature en boucle">🔁 Boucle</button>' +
+      '<span class="res-verifie">Lecture hors ligne à ' + (bpm || 60) + " BPM — la note jouée est surlignée</span></div>";
     html += '<details class="strudel-mini"><summary>🎧 Accompagnement Strudel (en ligne, optionnel)</summary>' +
       '<pre class="strudel-code">' + esc(strudelCodeFromTab(parsed, bpm || 60)) + "</pre>" +
       '<p><button type="button" class="btn btn-small strudel-copy">📋 Copier le motif</button> ' +
@@ -425,6 +429,15 @@
       html += '<div class="card"><h3>🎵 ' + esc(w.morceau.nom) + "</h3>";
       html += "<p>" + chip("Catégorie " + w.morceau.categorie, "accent") + chip(w.morceau.type) +
         chip(w.morceau.confiance_tab, "blue") + "</p>";
+      if (w.morceau.riff_tab && /[GDAE]\|/.test(w.morceau.riff_tab)) {
+        html += "<p><strong>Riff principal réel</strong> — mesuré sur la transcription Songsterr de la piste basse :</p>";
+        html += renderTab(w.morceau.riff_tab, w.morceau.riff_bpm || 100);
+        if (w.morceau.riff_info) html += '<p class="small">' + esc(w.morceau.riff_info) + "</p>";
+        if (w.morceau.riff_source) {
+          html += '<p class="small">Piste source : <strong>' + esc(w.morceau.riff_source) + "</strong>" +
+            (w.morceau.riff_url ? ' — <a href="' + esc(w.morceau.riff_url) + '" target="_blank" rel="noopener">voir sur Songsterr ↗</a>' : "") + "</p>";
+        }
+      }
       if (w.morceau.songsterr && w.morceau.songsterr.length) {
         html += '<p>🎸 <strong>Tablature interactive avec lecture rythmée (Songsterr, vérifiée) :</strong></p><ul>';
         w.morceau.songsterr.forEach(function (st) {
@@ -766,6 +779,7 @@
 
   var audio = {
     ctx: null,
+    _bus: null,
     ensure: function () {
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) throw new Error("Web Audio non disponible dans ce navigateur");
@@ -773,31 +787,97 @@
       if (this.ctx.state === "suspended") this.ctx.resume();
       return this.ctx;
     },
-    freqFromMidi: function (midi) { return 440 * Math.pow(2, (midi - 69) / 12); },
-    pluck: function (freq, when, dur, vol, dest) {
+    /* Chaîne maître : compression douce + gain, un seul bus pour tout le site */
+    bus: function () {
+      if (this._bus) return this._bus;
       var ctx = this.ensure();
-      var o = ctx.createOscillator(), f = ctx.createBiquadFilter(), g = ctx.createGain();
-      o.type = "sawtooth";
-      o.frequency.value = freq;
-      var o2 = ctx.createOscillator(), g2 = ctx.createGain();
-      o2.type = "sine";
-      o2.frequency.value = freq;
-      g2.gain.value = 0.6;
-      f.type = "lowpass";
-      f.Q.value = 1;
-      f.frequency.setValueAtTime(1400, when);
-      f.frequency.exponentialRampToValueAtTime(320, when + Math.max(dur, 0.15));
-      var v = vol || 0.32;
-      g.gain.setValueAtTime(0.0001, when);
-      g.gain.exponentialRampToValueAtTime(v, when + 0.01);
-      g.gain.setTargetAtTime(v * 0.45, when + 0.03, 0.14);
-      g.gain.setTargetAtTime(0.0001, when + dur * 0.9, 0.06);
-      o.connect(f); f.connect(g); g2.connect(g); g.connect(dest || ctx.destination);
-      o.start(when); o.stop(when + dur + 0.4);
-      o2.start(when); o2.stop(when + dur + 0.4);
+      var comp = ctx.createDynamicsCompressor();
+      comp.threshold.value = -16;
+      comp.knee.value = 14;
+      comp.ratio.value = 3;
+      comp.attack.value = 0.004;
+      comp.release.value = 0.16;
+      var g = ctx.createGain();
+      g.gain.value = 0.9;
+      comp.connect(g);
+      g.connect(ctx.destination);
+      this._bus = comp;
+      return comp;
     },
-    note: function (midi, when, dur, vol, dest) {
-      this.pluck(this.freqFromMidi(midi), when, dur || 0.5, vol, dest);
+    freqFromMidi: function (midi) { return 440 * Math.pow(2, (midi - 69) / 12); },
+    /* Note de basse au doigt : saw (mordant) + sine (corps) + bruit d'attaque,
+       filtre passe-bas avec enveloppe descendante, release proportionnel. */
+    pluck: function (freq, when, dur, vol, opts) {
+      opts = opts || {};
+      var ctx = this.ensure();
+      var dest = (playSession && playSession.master) || this.bus();
+      var ghost = !!opts.ghost;
+      var staccato = !!opts.staccato;
+      var v = (vol || 0.34) * (ghost ? 0.3 : 1);
+      var effDur = staccato ? Math.max(dur * 0.45, 0.09) : dur;
+
+      var g = ctx.createGain();
+      var f = ctx.createBiquadFilter();
+      f.type = "lowpass";
+      f.Q.value = ghost ? 2.5 : 0.9;
+      var fHi = Math.min(Math.max(freq * (ghost ? 4 : 9), 500), 3800);
+      var fLow = Math.min(Math.max(freq * 2.2, 180), 1200);
+      f.frequency.setValueAtTime(fHi, when);
+      f.frequency.exponentialRampToValueAtTime(fLow, when + Math.max(effDur * 0.85, 0.12));
+
+      g.gain.setValueAtTime(0.0001, when);
+      g.gain.exponentialRampToValueAtTime(v, when + (ghost ? 0.004 : 0.009));
+      g.gain.setTargetAtTime(v * 0.6, when + 0.03, 0.12);
+      g.gain.setTargetAtTime(0.0001, when + Math.max(effDur * 0.9, 0.05), 0.05);
+
+      var oscs = [];
+      var saw = ctx.createOscillator();
+      saw.type = "sawtooth";
+      saw.frequency.value = freq;
+      var sawG = ctx.createGain(); sawG.gain.value = 0.55;
+      saw.connect(sawG); sawG.connect(f);
+      oscs.push(saw);
+
+      var sine = ctx.createOscillator();
+      sine.type = "sine";
+      sine.frequency.value = freq;
+      var sineG = ctx.createGain(); sineG.gain.value = 0.85;
+      sine.connect(sineG); sineG.connect(f);
+      oscs.push(sine);
+
+      if (!ghost) {
+        var tri = ctx.createOscillator();
+        tri.type = "triangle";
+        tri.frequency.value = freq * 2;
+        var triG = ctx.createGain(); triG.gain.value = 0.18;
+        tri.connect(triG); triG.connect(f);
+        oscs.push(tri);
+
+        var n = ctx.createBufferSource();
+        var buf = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * 0.03), ctx.sampleRate);
+        var data = buf.getChannelData(0);
+        for (var i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / data.length);
+        n.buffer = buf;
+        var nf = ctx.createBiquadFilter();
+        nf.type = "bandpass";
+        nf.frequency.value = Math.min(freq * 14, 2600);
+        nf.Q.value = 1.2;
+        var ng = ctx.createGain(); ng.gain.value = 0.12;
+        n.connect(nf); nf.connect(ng); ng.connect(g);
+        n.start(when);
+        if (playSession) playSession.sources.push(n);
+      }
+
+      f.connect(g);
+      g.connect(dest);
+      oscs.forEach(function (o) { o.start(when); o.stop(when + effDur + 0.35); });
+      if (playSession) {
+        playSession.sources.push(saw, sine);
+        if (tri) playSession.sources.push(tri);
+      }
+    },
+    note: function (midi, when, dur, vol, opts) {
+      this.pluck(this.freqFromMidi(midi), when, dur || 0.5, vol, opts);
     },
     openString: function (sn) {
       var when = this.ensure().currentTime + 0.05;
@@ -805,6 +885,7 @@
       return OPEN_MIDI[sn];
     }
   };
+
 
   /* ---------------- Lecture des tablatures (hors ligne) ---------------- */
 
@@ -987,37 +1068,73 @@
     return { events: events, endBeat: endBeat };
   }
 
-  function playTab(tabId) {
+  function playTab(tabId, opts) {
+    opts = opts || {};
     var c = TAB_CACHE[tabId];
     if (!c || !c.parsed.events.length) { toast("Aucune note à jouer dans cette tablature"); return; }
     stopPlayback();
     var ctx = audio.ensure();
     var master = ctx.createGain();
     master.gain.value = 1;
-    master.connect(ctx.destination);
-    var bps = 60 / c.bpm;
+    master.connect(audio.bus());
+    var rate = opts.rate || c.rate || 1;
+    c.rate = rate;
+    var bps = 60 / (c.bpm * rate);
     var t0 = ctx.currentTime + 0.15;
     var last = c.parsed.events[c.parsed.events.length - 1];
     var totalSec = (last.time + last.dur) * bps;
     c.parsed.events.forEach(function (ev) {
       var when = t0 + ev.time * bps;
       var dur = Math.max(ev.dur * bps * 0.92, 0.08);
-      ev.midis.forEach(function (midi) { audio.note(midi, when, dur, 0.34, master); });
+      ev.midis.forEach(function (midi) { audio.note(midi, when, dur, 0.34); });
     });
-    playSession = { tabId: tabId, master: master };
+    playSession = {
+      tabId: tabId, master: master, sources: [], rate: rate,
+      loop: !!opts.loop, t0: t0, totalSec: totalSec, timer: null
+    };
+    if (playSession.loop) {
+      playSession.timer = setTimeout(function () {
+        if (playSession && playSession.tabId === tabId && playSession.loop) {
+          playTab(tabId, { loop: true, rate: rate });
+        }
+      }, totalSec * 1000);
+    }
     startTabViz(tabId, t0, totalSec);
+    updateTabTools(tabId);
   }
 
   function stopPlayback() {
     if (!playSession) return;
     var s = playSession;
     playSession = null;
+    if (s.timer) clearTimeout(s.timer);
+    var now = audio.ctx ? audio.ctx.currentTime : 0;
     try {
-      s.master.gain.cancelScheduledValues(0);
-      s.master.gain.setValueAtTime(0.0001, audio.ctx.currentTime);
+      s.master.gain.cancelScheduledValues(now);
+      s.master.gain.setValueAtTime(s.master.gain.value, now);
+      s.master.gain.linearRampToValueAtTime(0.0001, now + 0.05);
     } catch (e) {}
-    setTimeout(function () { try { s.master.disconnect(); } catch (e) {} }, 120);
+    s.sources.forEach(function (src) {
+      try { src.stop(now + 0.06); } catch (e) {}
+    });
+    setTimeout(function () { try { s.master.disconnect(); } catch (e) {} }, 150);
     stopTabViz(s.tabId);
+    updateTabTools(s.tabId);
+  }
+
+  function updateTabTools(tabId) {
+    var wrap = document.querySelector('[data-tabwrap="' + tabId + '"]');
+    if (!wrap) return;
+    var c = TAB_CACHE[tabId];
+    var playing = !!(playSession && playSession.tabId === tabId);
+    var btn = wrap.querySelector(".tab-play");
+    if (btn) btn.textContent = playing ? "\u23f9 Arr\u00eater" : "\u25b6 \u00c9couter";
+    wrap.querySelectorAll(".tab-rate").forEach(function (b) {
+      var r = parseFloat(b.getAttribute("data-rate"));
+      b.classList.toggle("active", playing && r === (playSession ? playSession.rate : (c && c.rate) || 1));
+    });
+    var lb = wrap.querySelector(".tab-loop");
+    if (lb) lb.classList.toggle("active", playing && !!(playSession && playSession.loop));
   }
 
   function stopAllTabViz() {
@@ -1051,7 +1168,8 @@
       var k = sp.getAttribute("data-midi") + "@" + sp.getAttribute("data-col");
       (spans[k] = spans[k] || []).push(sp);
     });
-    var bps = 60 / c.bpm;
+    var rate = playSession ? playSession.rate : 1;
+    var bps = 60 / (c.bpm * rate);
     var timeouts = [];
     c.parsed.events.forEach(function (ev) {
       var delay = Math.max(0, (t0 - audio.ctx.currentTime + ev.time * bps) * 1000);
@@ -1068,7 +1186,12 @@
     var iv = setInterval(function () {
       var frac = (audio.ctx.currentTime - t0) / totalSec;
       if (fill) fill.style.width = Math.min(100, Math.max(0, frac * 100)) + "%";
-      if (frac >= 1) { clearInterval(iv); stopTabViz(tabId); }
+      if (frac >= 1) {
+        clearInterval(iv);
+        if (playSession && playSession.tabId === tabId && !playSession.loop) playSession = null;
+        stopTabViz(tabId);
+        updateTabTools(tabId);
+      }
     }, 40);
     tabViz[tabId] = { timeouts: timeouts, interval: iv, wrap: wrap };
   }
@@ -1098,13 +1221,13 @@
       "// (1 cycle Strudel = 1 temps ; @n = tenue en temps)\n" +
       "setcpm(" + bpm + ")\n" +
       'note("' + pat + '")\n' +
-      '  .s("sawtooth")\n' +
-      "  .cutoff(600)\n" +
-      "  .attack(0.01)\n" +
-      "  .release(0.15)\n" +
-      "  .gain(0.9)\n" +
-      '$: s("bd ~ bd ~").gain(0.35)\n' +
-      '$: s("hh*2").gain(0.12)\n' +
+      "  .s(\"sawtooth\")\n" +
+      "  .cutoff(520)\n" +
+      "  .attack(0.006)\n" +
+      "  .release(0.12)\n" +
+      "  .gain(0.75)\n" +
+      "$: s(\"bd ~ bd ~\").bank(\"RolandTR909\").gain(0.3)\n" +
+      '$: s("~ hh*2 ~ hh").bank("RolandTR909").gain(0.12)\n' +
       "// Lancez la lecture dans strudel.cc, puis jouez la tablature par-dessus.";
   }
 
@@ -1679,6 +1802,7 @@
     var html = "";
     var m;
 
+    stopPlayback();
     if (!/^#\/seance\//.test(hash) && metronome.running) metronome.stop();
     if (hash !== "#/reference" && tuner.on) tuner.stop();
 
@@ -1723,6 +1847,35 @@
         if (playSession && playSession.tabId === id) { stopPlayback(); return; }
         try { playTab(id); }
         catch (e) { toast("Lecture impossible : " + e.message); }
+      });
+    });
+    $all(".tab-rate").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var id = b.getAttribute("data-tab");
+        var rate = parseFloat(b.getAttribute("data-rate"));
+        try { playTab(id, { rate: rate, loop: !!(playSession && playSession.tabId === id && playSession.loop) }); }
+        catch (e) { toast("Lecture impossible : " + e.message); }
+      });
+    });
+    $all(".tab-loop").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var id = b.getAttribute("data-tab");
+        if (playSession && playSession.tabId === id) {
+          playSession.loop = !playSession.loop;
+          if (playSession.loop) {
+            var s = playSession;
+            s.timer = setTimeout(function () {
+              if (playSession && playSession.tabId === id && playSession.loop) {
+                playTab(id, { loop: true, rate: playSession ? playSession.rate : s.rate });
+              }
+            }, Math.max(0, (s.t0 + s.totalSec - audio.ctx.currentTime) * 1000));
+          } else if (s.timer) clearTimeout(s.timer);
+          updateTabTools(id);
+          toast(playSession && playSession.loop ? "Boucle activée" : "Boucle désactivée");
+        } else {
+          try { playTab(id, { loop: true }); }
+          catch (e) { toast("Lecture impossible : " + e.message); }
+        }
       });
     });
     var idMatch = location.hash.match(/^#\/seance\/([A-Z0-9-]+)$/i);

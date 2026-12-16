@@ -18,7 +18,7 @@
     "nom": "Muse — Hysteria (extrait B)",
     "categorie": "C",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Riff réel vérifié en ligne (Ultimate-Guitar, version officielle, tonalité La mineur) : La pumpé en doubles croches + Sol-Sol-La-Sol ligaturé (corde D, case 5), puis la marche Mi-Fa-Fa-Mi-Ré-Mi (corde A, cases 7-0-8-8-7-5-7). Tempo réduit ; objectif long terme pour la version complète et rapide.",
     "songsterr": [
       {
@@ -26,7 +26,12 @@
         "titre": "Hysteria Bass Tab by Muse",
         "url": "https://www.songsterr.com/a/wsa/muse-hysteria-bass-tab-s11430"
       }
-    ]
+    ],
+    "riff_tab": "G|                                                \nD|                                                \nA|                     10          10 10    10 12 \nE|0  0  10 0  10 12 0     0  12 0        12       \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a",
+    "riff_bpm": 93,
+    "riff_source": "Chris Wolstenholme | Pedulla Rapture RB4 | Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/muse-hysteria-bass-tab-s11430",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Chris Wolstenholme | Pedulla Rapture RB4 | Bass », répété 12 fois dans le morceau, tempo réel 93 BPM ; notes du riff : E E D E D E E G E E E G G E G A."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le tumbao à 85 BPM et l'extrait de Hysteria à 100 BPM.",

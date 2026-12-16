@@ -19,7 +19,7 @@
     "nom": "Red Hot Chili Peppers — Can't Stop (riff simplifié)",
     "categorie": "A",
     "type": "riff",
-    "confiance_tab": "exact-simplifie",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Riff moteur simplifié : motif répété en doubles croches sur la corde A (inspiré du riff original), simplifié en logique 'moteur'. La ligne exacte sera croisée avec les ressources vérifiées.",
     "songsterr": [
       {
@@ -27,7 +27,12 @@
         "titre": "Can't Stop Bass Tab by Red Hot Chili Peppers",
         "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-cant-stop-bass-tab-s12"
       }
-    ]
+    ],
+    "riff_tab": "G|    7   9     7   7   9   9     \nD|                                \nA|7           7   7   7   7   7   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 92,
+    "riff_source": "Flea | Fender Shell Pink Jazz | Bass",
+    "riff_url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-cant-stop-bass-tab-s12",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Flea | Fender Shell Pink Jazz | Bass », répété 13 fois dans le morceau, tempo réel 92 BPM ; 10 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; notes du riff : E D E E D E D E E E E E."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer les doubles croches à 80 BPM et le riff de Can't Stop au meilleur tempo.",

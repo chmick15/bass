@@ -19,7 +19,7 @@
     "nom": "Chic — Good Times (extrait) + Buena Vista Social Club — Chan Chan (extrait)",
     "categorie": "B (Good Times) / A (Chan Chan)",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Good Times : ligne vérifiée en ligne (Ultimate-Guitar, tab de Tonus) — tonalité Mi DORIEN, la ligne ne quitte jamais Mi : Mi-Mi-Mi (note étouffée) Mi-Fa#-Sol puis La-Si-Do# et La-La-La-Si en ligature. Chan Chan : ligne de basse réelle vérifiée (Ultimate-Guitar, tab de lily.b.stevenson) : boucle Ré-Fa puis Si-Do#-La (corde D cases 0-3, corde G cases 0-2, corde A à vide). Un des morceaux les plus accessibles du répertoire.",
     "songsterr": [
       {
@@ -32,7 +32,12 @@
         "titre": "Chan Chan Bass Tab by Buena Vista Social Club",
         "url": "https://www.songsterr.com/a/wsa/buena-vista-social-club-chan-chan-bass-tab-s446852"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|                                \nA|0       0       0   0 0         \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 112,
+    "riff_source": "Bernard Edwards",
+    "riff_url": "https://www.songsterr.com/a/wsa/chic-good-times-bass-tab-s4942",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Bernard Edwards », répété 10 fois dans le morceau, tempo réel 112 BPM ; notes du riff : A A A A A."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer Good Times à 105 BPM et Chan Chan à 90 BPM.",

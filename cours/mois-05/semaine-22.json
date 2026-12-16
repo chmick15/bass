@@ -17,7 +17,7 @@
     "nom": "Daft Punk — Around the World (riff à 100 BPM)",
     "categorie": "A",
     "type": "extrait",
-    "confiance_tab": "arrangement-pedagogique",
+    "confiance_tab": "riff-exact-songsterr",
     "note": "Riff réel vérifié en ligne (Ultimate-Guitar, tab de Simon Skipper, tonalité Mi mineur) : La-La-La-La en noires, puis Si-Do-Do-Do-Do et Ré, puis Mi-Mi-Mi-Mi sur la corde D avec le tour Mi-Fa#-Mi, la descente Ré-Do-Si puis La-Sol. Endurance du groove à 100 BPM.",
     "songsterr": [
       {
@@ -25,7 +25,12 @@
         "titre": "Around The World (Radio Edit) Bass Tab by Daft Punk",
         "url": "https://www.songsterr.com/a/wsa/daft-punk-around-the-world-bass-tab-s83791"
       }
-    ]
+    ],
+    "riff_tab": "G|                                \nD|4   2                           \nA|0       5   3   2               \nE|                    5   3       \n   1 e & a 2 e & a 3 e & a 4 e & a",
+    "riff_bpm": 122,
+    "riff_source": "Track 1",
+    "riff_url": "https://www.songsterr.com/a/wsa/daft-punk-around-the-world-bass-tab-s83791",
+    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « Track 1 », répété 4 fois dans le morceau, tempo réel 122 BPM ; 57 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original) ; notes du riff : A E F# E D C B A G."
   },
   "bilan": {
     "mois": 5,
