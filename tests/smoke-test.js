@@ -19,6 +19,8 @@ function makeElement(key) {
     value: "",
     files: null,
     style: {},
+    children: [],
+    get outerHTML() { return this.textContent; },
     _classes: new Set(),
     _handlers: {},
     classList: {
@@ -34,6 +36,8 @@ function makeElement(key) {
     click() {},
     appendChild() {},
     removeChild() {},
+    querySelector() { return null; },
+    querySelectorAll() { return []; },
   };
   return el;
 }
@@ -132,11 +136,63 @@ F.semaines.forEach((w) => {
       html.includes("Exercices") &&
       html.includes("Critères de réussite") &&
       html.includes("Variantes") &&
-      html.includes("Mes notes personnelles");
+      html.includes("Mes notes personnelles") &&
+      html.includes("Métronome intégré") &&
+      html.includes("Enregistreur") &&
+      html.includes("Strudel");
     if (!ok) { seanceFail++; failures.push(`séance ${s.id} : rendu incomplet`); }
   });
 });
 check(seanceFail === 0, `${seanceFail} séances incomplètes`);
+
+/* Métronome : boutons de palier cliquables sur les séances qui en ont */
+const palierIds = [];
+F.semaines.forEach((w) => w.seances.forEach((s) => {
+  const has = (s.exercices || []).some((ex) => (ex.paliers || []).length) || (s.paliers_seance || []).length;
+  if (has) palierIds.push(s.id);
+}));
+check(palierIds.length >= 100, `seulement ${palierIds.length} séances avec paliers cliquables`);
+const palierHtml = renderHash("#/seance/" + palierIds[0]);
+check(palierHtml.includes("bpm-play"), "aucun bouton bpm-play rendu");
+check(palierHtml.includes('data-bpm="'), "aucun data-bpm sur les paliers");
+renderHash("#/seance/S01-A1");
+check(getEl("#main").innerHTML.includes("metroPlay"), "métronome absent de la séance");
+check(getEl("#main").innerHTML.includes("recorderBox"), "enregistreur absent de la séance");
+check(getEl("#main").innerHTML.includes("strudelCopy"), "bloc Strudel absent de la séance");
+
+/* Ressources : précises, typées et datées */
+let resFail = 0;
+F.semaines.forEach((w) => w.seances.forEach((s) => {
+  if (!s.ressource) return;
+  const r = s.ressource;
+  if (!r.url || !r.titre || !r.verifie || !r.type) { resFail++; failures.push(`ressource ${s.id} incomplète`); }
+  if (r.type === "video" && !r.video_id) { resFail++; failures.push(`vidéo ${s.id} sans video_id`); }
+  if (r.url.replace(/\/$/, "") === "https://www.songsterr.com") {
+    resFail++; failures.push(`ressource générique ${s.id} : ${r.url}`);
+  }
+}));
+check(resFail === 0, `${resFail} ressources non conformes`);
+const videoSeance = F.semaines.flatMap((w) => w.seances).find((s) => s.ressource && s.ressource.type === "video");
+const videoHtml = renderHash("#/seance/" + videoSeance.id);
+check(videoHtml.includes("video-thumb"), "miniature vidéo absente");
+check(videoHtml.includes("youtube-nocookie"), "lecteur au clic youtube-nocookie absent");
+
+/* Recherche : page, filtres et résultats */
+const searchHtml = renderHash("#/recherche");
+check(searchHtml.includes("Recherche dans la formation"), "page recherche non rendue");
+getEl("#q").value = "slap";
+getEl("#q")._handlers.input();
+const results = getEl("#qResults").innerHTML;
+check(results.includes("#/seance/S08-A1"), "recherche 'slap' ne trouve pas S08-A1");
+renderHash("#/recherche");
+getEl("#qMois").value = "1";
+getEl("#qEtat").value = "faites";
+getEl("#qType").value = "obligatoire";
+getEl("#qMois")._handlers.change();
+check(getEl("#qResults").innerHTML.includes("trouvée"), "résultat de recherche filtrée absent");
+renderHash("#/recherche");
+getEl("#qReset")._handlers.click();
+check(getEl("#qResults").innerHTML.includes("trouvée"), "réinitialisation de recherche cassée");
 
 /* Tablatures : présence de blocs dans le rendu */
 renderHash("#/seance/S01-A1");
@@ -184,5 +240,5 @@ if (failures.length) {
   failures.forEach((f) => console.error("  - " + f));
   process.exit(1);
 } else {
-  console.log("OK : 5 pages, 26 semaines, 130 séances rendues ; sauvegarde, note et tempo persistés ; aucun problème d'échappement.");
+  console.log("OK : 6 pages (dont recherche), 26 semaines, 130 séances rendues ; métronome, enregistreur, Strudel, lecteurs vidéo au clic et recherche présents ; ressources précises et datées ; sauvegarde, note et tempo persistés ; aucun problème d'échappement.");
 }
