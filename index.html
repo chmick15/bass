@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formation Basse — 6 mois</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎸</text></svg>">
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+    <a class="brand" href="#/">🎸 Formation Basse</a>
+    <nav class="topnav">
+      <a href="#/" data-nav="accueil">Accueil</a>
+      <a href="#/programme" data-nav="programme">Programme</a>
+      <a href="#/tableau-de-bord" data-nav="tableau-de-bord">Tableau de bord</a>
+      <a href="#/ressources" data-nav="ressources">Ressources</a>
+      <a href="#/reference" data-nav="reference">Manche</a>
+    </nav>
+    <div class="topbar-progress" id="topbarProgress" title="Progression globale"></div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-section">
+        <div class="sidebar-actions">
+          <button id="exportBtn" class="btn btn-small">⬇ Exporter</button>
+          <button id="importBtn" class="btn btn-small">⬆ Importer</button>
+          <input type="file" id="importFile" accept=".json" hidden>
+        </div>
+      </div>
+      <nav class="sidebar-nav" id="sidebarNav" aria-label="Navigation du programme"></nav>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <main class="content" id="main"></main>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

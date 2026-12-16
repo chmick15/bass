@@ -1,0 +1,249 @@
+{
+  "formation": "Basse électrique — 6 mois",
+  "mois": [
+    {
+      "mois": 1,
+      "titre": "Fondations : sons, notes et rythme",
+      "semaines": [
+        {
+          "semaine": 1,
+          "titre": "Premiers sons",
+          "theme": "Prise en main : posture, accordage, alternance index-majeur sur cordes à vide, noires au métronome",
+          "morceau": "Riff original R1 (notes à vide)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 2,
+          "titre": "Le manche et les notes",
+          "theme": "Notes des cordes E et A (cases 1 à 5), doigtés 1-2-3-4, noires + silences, mouvement mélodique",
+          "morceau": "Riff original R2 (cordes E et A)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 3,
+          "titre": "Croches et octave",
+          "theme": "Toutes les cordes (cases 1-7), croches régulières, l'octave sur le manche, lecture (tablature + clé de fa), premier riff connu : Seven Nation Army",
+          "morceau": "The White Stripes — Seven Nation Army (riff principal)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 4,
+          "titre": "Consolidation 1 et bilan du mois 1",
+          "theme": "Reprise ciblée, tests mesurables (métronome, oreille, morceau), enregistrement comparé, finalisation de la composition n°1",
+          "morceau": "Seven Nation Army (reprise) + R1/R3 (compositions)",
+          "categorie_morceau": "A",
+          "bilan": true
+        }
+      ]
+    },
+    {
+      "mois": 2,
+      "titre": "Pentatonique, groove et premiers slap",
+      "semaines": [
+        {
+          "semaine": 5,
+          "titre": "Pentatonique et fondamentale",
+          "theme": "Gamme pentatonique mineure de Mi (position 1), muting de la paume, repérer la fondamentale à l'oreille, approche de Billie Jean",
+          "morceau": "Michael Jackson — Billie Jean (approche du riff)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 6,
+          "titre": "Billie Jean et tenues",
+          "theme": "Riff complet de Billie Jean (transposé) avec silences synchronisés, durées pointées, dictée rythmique n°1, variation rythmique",
+          "morceau": "Michael Jackson — Billie Jean (riff complet, version simplifiée)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 7,
+          "titre": "Quinte et déplacements",
+          "theme": "La quinte juste (2 positions), intervalles R-5, changements de position économiques, croches sur 2 cordes, ligne sur pédale",
+          "morceau": "Riff original R4 (pédale + quinte)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 8,
+          "titre": "Premier slap + Consolidation 2",
+          "theme": "Introduction du slap (thumb isolé sur cordes à vide), consolidation du mois 2, bilan M2, riff de Another One Bites the Dust",
+          "morceau": "Queen — Another One Bites the Dust (riff)",
+          "categorie_morceau": "A",
+          "bilan": true
+        }
+      ]
+    },
+    {
+      "mois": 3,
+      "titre": "Rythmes, accords et styles",
+      "semaines": [
+        {
+          "semaine": 9,
+          "titre": "Contretemps",
+          "theme": "Les contretemps et la noire pointée en contexte, synchronisation des mains, dictée rythmique n°2, riff d'Under Pressure, révision thumb",
+          "morceau": "Queen & David Bowie — Under Pressure (riff)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 10,
+          "titre": "Tierces et Otherside",
+          "theme": "Tierces majeure/mineure sur le manche, accords majeurs et mineurs (R-3-5), riff et couplets d'Otherside, oreille : distinguer M/m",
+          "morceau": "Red Hot Chili Peppers — Otherside",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 11,
+          "titre": "Disco et transposition",
+          "theme": "Croches constantes (moteur disco), muting inter-cordes, pentatonique positions 1-2, transposition de formes, riff de Get Lucky",
+          "morceau": "Daft Punk — Get Lucky (riff principal)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 12,
+          "titre": "Ligatures et reggae",
+          "theme": "Hammer-on et pull-off, contretemps reggae, triades appliquées à Is This Love, oreille : accord M/m entendu",
+          "morceau": "Bob Marley — Is This Love (simplifié)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 13,
+          "titre": "Consolidation 3 et bilan du mois 3",
+          "theme": "Endurance de croches, rythme mixte, dictée mélodique 3 notes, slap thumb+ghost, composition n°2 finalisée, bilan M3",
+          "morceau": "Reprises au choix (Is This Love, Otherside, Get Lucky, Billie Jean, ABTD, Under Pressure)",
+          "categorie_morceau": "A",
+          "bilan": true
+        }
+      ]
+    },
+    {
+      "mois": 4,
+      "titre": "Harmonie et répertoire",
+      "semaines": [
+        {
+          "semaine": 14,
+          "titre": "Triades et grille I-IV-V",
+          "theme": "Triades majeures en 2 positions, grille I-IV-V, rôle harmonique de la basse, Californication (intro/couplets), oreille : fondamentale et quarte",
+          "morceau": "Red Hot Chili Peppers — Californication (intro + couplets simplifiés)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 15,
+          "titre": "Ligne sur progression mineure",
+          "theme": "Progressions mineures (i-VII-IV), degrés, déplacements fluides, Every Breath You Take (riff + couplets), reconnaissance i-VII-IV à l'oreille",
+          "morceau": "The Police — Every Breath You Take (riff + couplets simplifiés)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 16,
+          "titre": "Chromatisme et pop (slap)",
+          "theme": "Notes d'approche chromatiques, pop isolée sur D/G, motif octave slap, doubles croches découvertes, Superstition (extrait), transcription d'un riff de 4 notes",
+          "morceau": "Stevie Wonder — Superstition (extrait, doubles croches)",
+          "categorie_morceau": "B",
+          "bilan": false
+        },
+        {
+          "semaine": 17,
+          "titre": "Consolidation 4 et bilan du mois 4",
+          "theme": "Endurance et propreté combinées, rythme mixte 16es, test de transcription, révision harmonie, Higher Ground (approche slap), impro libre, bilan M4",
+          "morceau": "Stevie Wonder — Higher Ground (approche, riff slap simplifié)",
+          "categorie_morceau": "A",
+          "bilan": true
+        }
+      ]
+    },
+    {
+      "mois": 5,
+      "titre": "Slap funk, blues et tonalité",
+      "semaines": [
+        {
+          "semaine": 18,
+          "titre": "Doubles croches moteur",
+          "theme": "Doubles croches régulières en endurance, alternance motrice, sous-divisions à l'oreille, Can't Stop (riff simplifié), notation des doubles croches",
+          "morceau": "Red Hot Chili Peppers — Can't Stop (riff simplifié)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 19,
+          "titre": "Tonalité et question-réponse",
+          "theme": "Identifier la tonalité d'un backing track, phrasé 2+2 mesures, composition question-réponse, Starlight et Don't Stop Me Now (simplifiés), bases du vibrato",
+          "morceau": "Muse — Starlight (simplifié) + Queen — Don't Stop Me Now (simplifié)",
+          "categorie_morceau": "A",
+          "bilan": false
+        },
+        {
+          "semaine": 20,
+          "titre": "Slap et doubles croches : moteur funk",
+          "theme": "Double slapping (thumb + pop en doubles croches), ghost notes, Lose Yourself to Dance (extrait B), dictée rythmique funk, tension/détente",
+          "morceau": "Daft Punk — Lose Yourself to Dance (extrait B)",
+          "categorie_morceau": "B",
+          "bilan": false
+        },
+        {
+          "semaine": 21,
+          "titre": "Blues et soul : la gamme blues, Lovely Day",
+          "theme": "Shuffle et triplet, gamme blues sur 12 mesures, Lovely Day (extrait B), impro 2 chorus, glissandos",
+          "morceau": "Bill Withers — Lovely Day (extrait B)",
+          "categorie_morceau": "B",
+          "bilan": false
+        },
+        {
+          "semaine": 22,
+          "titre": "Consolidation 5 + bilan du mois 5",
+          "theme": "Récapitulatif du mois 5 : slap 16es, blues, tension-détente, répertoire Daft Punk/Bill Withers ; bilan mesurable",
+          "morceau": "Daft Punk — Around the World (riff à 100 BPM)",
+          "categorie_morceau": "A",
+          "bilan": true
+        }
+      ]
+    },
+    {
+      "mois": 6,
+      "titre": "Latin, composition et bilan final",
+      "semaines": [
+        {
+          "semaine": 23,
+          "titre": "Disco complet et latines : mode dorian, clave",
+          "theme": "Good Times (extrait), Chan Chan (extrait), mode dorian, rythme clave, montée finale du tempo",
+          "morceau": "Chic — Good Times (extrait) + Buena Vista Social Club — Chan Chan (extrait)",
+          "categorie_morceau": "B (Good Times) / A (Chan Chan)",
+          "bilan": false
+        },
+        {
+          "semaine": 24,
+          "titre": "Tumbao et rock avancé : Hysteria",
+          "theme": "Tumbao simplifié (anticipation du temps 4), Hysteria (extrait B), slap sur tumbao (option), composition libre guidée",
+          "morceau": "Muse — Hysteria (extrait B)",
+          "categorie_morceau": "C",
+          "bilan": false
+        },
+        {
+          "semaine": 25,
+          "titre": "Composition finale et Virtual Insanity",
+          "theme": "Composition libre de 8-12 mesures enregistrée, Virtual Insanity (extrait), dynamiques p-f, forme AABA",
+          "morceau": "Jamiroquai — Virtual Insanity (extrait)",
+          "categorie_morceau": "B",
+          "bilan": false
+        },
+        {
+          "semaine": 26,
+          "titre": "Bilan final et feuille de route",
+          "theme": "Bilan final comparable au bilan initial, tests complets (rythme, oreille, lecture, répertoire, création), démonstration slap libre, feuille de route long terme (catégorie C)",
+          "morceau": "Démonstration finale : 3 extraits au choix parmi le répertoire travaillé",
+          "categorie_morceau": "A/B",
+          "bilan": true
+        }
+      ]
+    }
+  ]
+}
