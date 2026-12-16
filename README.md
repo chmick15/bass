@@ -12,18 +12,21 @@ Formation complète de basse électrique pour débutant : 26 semaines, 130 séan
 3. Fonctionnalités : navigation par mois/semaine/séance, leçons complètes,
    tablatures, diagrammes du manche, suivi des séances réalisées, tempos
    atteints, notes personnelles, bilans mensuels, tableau de bord, export et
-   import de la progression en JSON, recherche avec filtres (mois, état, type),
-   métronome intégré (boutons ▶ sur les paliers de BPM), enregistreur audio
-   de séance (stocké dans le navigateur, avec téléchargement en fichier),
-   motif Strudel à copier pour s'accompagner en ligne, et lecteurs vidéo
-   YouTube chargés uniquement au clic (aperçu + aucune requête hors ligne).
+   import de la progression en JSON, recherche instantanée dans la barre du
+   haut (+ page de recherche avec filtres), métronome dépliable dans chaque
+   exercice (boutons ▶ sur les paliers de BPM), lecture audio hors ligne des
+   tablatures (bouton ▶ Écouter), motif Strudel généré depuis chaque
+   tablature pour s'accompagner en ligne, enregistreur audio par exercice et
+   par séance (stocké dans le navigateur, téléchargeable en fichier),
+   accordeur chromatique au micro + sons de référence E-A-D-G, et manche
+   interactif où chaque note se joue au clic.
 
 La progression est enregistrée dans le navigateur (localStorage) et les
 enregistrements audio dans IndexedDB. Exporte ta progression régulièrement
-(bouton ⬇ Exporter) pour la garder en sécurité. Le métronome, l'enregistreur,
-la recherche et tout le contenu pédagogique fonctionnent hors ligne ; seules
-les vidéos et les ressources externes nécessitent une connexion, et jamais
-obligatoirement.
+(bouton ⬇ Exporter) pour la garder en sécurité. Tout fonctionne hors ligne
+(métronome, écoute des tablatures, accordeur, enregistreur, recherche,
+contenu pédagogique) ; seules les vidéos, les ressources externes et Strudel
+nécessitent une connexion, et jamais obligatoirement.
 
 ## Structure
 

@@ -77,7 +77,10 @@ if (!F || !F.semaines || F.semaines.length !== 26) {
   console.error("ÉCHEC : data.js ne définit pas 26 semaines.");
   process.exit(1);
 }
-eval(fs.readFileSync(path.join(ROOT, "assets", "js", "app.js"), "utf8"));
+const appCode = fs.readFileSync(path.join(ROOT, "assets", "js", "app.js"), "utf8");
+const lastClose = appCode.lastIndexOf("})();");
+eval(appCode.slice(0, lastClose) + "global.__APP={parseTab:parseTab,midiName:midiName};" + appCode.slice(lastClose));
+const APP = global.__APP;
 
 if (typeof global._onReady !== "function") {
   console.error("ÉCHEC : app.js n'a pas enregistré DOMContentLoaded.");
@@ -137,9 +140,9 @@ F.semaines.forEach((w) => {
       html.includes("Critères de réussite") &&
       html.includes("Variantes") &&
       html.includes("Mes notes personnelles") &&
-      html.includes("Métronome intégré") &&
-      html.includes("Enregistreur") &&
-      html.includes("Strudel");
+      html.includes("Accorder ma basse") &&
+      html.includes("Enregistreur de la séance") &&
+      html.includes("Métronome");
     if (!ok) { seanceFail++; failures.push(`séance ${s.id} : rendu incomplet`); }
   });
 });
@@ -156,9 +159,25 @@ const palierHtml = renderHash("#/seance/" + palierIds[0]);
 check(palierHtml.includes("bpm-play"), "aucun bouton bpm-play rendu");
 check(palierHtml.includes('data-bpm="'), "aucun data-bpm sur les paliers");
 renderHash("#/seance/S01-A1");
-check(getEl("#main").innerHTML.includes("metroPlay"), "métronome absent de la séance");
-check(getEl("#main").innerHTML.includes("recorderBox"), "enregistreur absent de la séance");
-check(getEl("#main").innerHTML.includes("strudelCopy"), "bloc Strudel absent de la séance");
+const s01 = getEl("#main").innerHTML;
+check(s01.includes("data-metro"), "métronome dépliable absent de la séance");
+check(s01.includes("data-rec-tag"), "enregistreur absent de la séance");
+check(s01.includes("tab-play"), "bouton d'écoute de tablature absent");
+check(s01.includes("strudel-mini"), "accompagnement Strudel par exercice absent");
+check(s01.includes("setcpm"), "code Strudel généré absent");
+
+/* Lecture de tablature : le parseur extrait les bonnes notes */
+const E_OPEN = "G|--------|\nD|--------|\nA|--------|\nE|--0-0-0-|\n   1 2 3 4";
+const evE = APP.parseTab(E_OPEN).events;
+check(evE.length === 3 && evE.every((e) => e.midis[0] === 28), "parseur S01-A1 : attendu E1 ×3, obtenu " + JSON.stringify(evE));
+const SCALE = "G|----------------|\nD|----------------|\nA|--------0-2-3---|\nE|--0-1-3---------|\n   1 & 2 & 3 & 4 &";
+const evS = APP.parseTab(SCALE).events;
+check(evS.length === 6, "parseur gamme : attendu 6 événements, obtenu " + evS.length);
+check(evS[0].midis[0] === 28 && evS[1].midis[0] === 29 && evS[3].midis[0] === 33 && evS[5].midis[0] === 36,
+  "parseur gamme : notes incorrectes " + JSON.stringify(evS.map((e) => e.midis[0])));
+check(APP.midiName(33) === "A1" && APP.midiName(50) === "D3", "noms de notes incorrects");
+const FRET12 = "G|--------|\nD|--------|\nA|--------|\nE|--12----|\n   1";
+check(APP.parseTab(FRET12).events[0].midis[0] === 40, "frette 12 sur E : attendu E2 (40)");
 
 /* Ressources : précises, typées et datées */
 let resFail = 0;
@@ -176,6 +195,14 @@ const videoSeance = F.semaines.flatMap((w) => w.seances).find((s) => s.ressource
 const videoHtml = renderHash("#/seance/" + videoSeance.id);
 check(videoHtml.includes("video-thumb"), "miniature vidéo absente");
 check(videoHtml.includes("youtube-nocookie"), "lecteur au clic youtube-nocookie absent");
+
+/* Page Manche : accordeur, sons de référence, manche cliquable */
+const refHtml = renderHash("#/reference");
+check(refHtml.includes("Accordeur chromatique"), "accordeur absent de la page Manche");
+check(refHtml.includes("tunerStart"), "bouton micro de l'accordeur absent");
+check(refHtml.includes("Sons de référence"), "sons de référence absents");
+check(refHtml.includes("fret-note"), "notes cliquables du manche absentes");
+renderHash("#/"); /* quitter la page Manche doit couper l'accordeur sans erreur */
 
 /* Recherche : page, filtres et résultats */
 const searchHtml = renderHash("#/recherche");
@@ -240,5 +267,5 @@ if (failures.length) {
   failures.forEach((f) => console.error("  - " + f));
   process.exit(1);
 } else {
-  console.log("OK : 6 pages (dont recherche), 26 semaines, 130 séances rendues ; métronome, enregistreur, Strudel, lecteurs vidéo au clic et recherche présents ; ressources précises et datées ; sauvegarde, note et tempo persistés ; aucun problème d'échappement.");
+  console.log("OK : pages, 26 semaines, 130 séances rendues ; tabs jouables (parseur vérifié), métronome par exercice, enregistreurs, Strudel par tablature, accordeur, manche cliquable, recherche ; ressources précises ; sauvegarde persistée ; aucun problème d'échappement.");
 }
