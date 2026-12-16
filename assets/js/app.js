@@ -767,7 +767,7 @@
       return this.ctx;
     },
     freqFromMidi: function (midi) { return 440 * Math.pow(2, (midi - 69) / 12); },
-    pluck: function (freq, when, dur, vol) {
+    pluck: function (freq, when, dur, vol, dest) {
       var ctx = this.ensure();
       var o = ctx.createOscillator(), f = ctx.createBiquadFilter(), g = ctx.createGain();
       o.type = "sawtooth";
@@ -785,12 +785,12 @@
       g.gain.exponentialRampToValueAtTime(v, when + 0.01);
       g.gain.setTargetAtTime(v * 0.45, when + 0.03, 0.14);
       g.gain.setTargetAtTime(0.0001, when + dur * 0.9, 0.06);
-      o.connect(f); f.connect(g); g2.connect(g); g.connect(ctx.destination);
+      o.connect(f); f.connect(g); g2.connect(g); g.connect(dest || ctx.destination);
       o.start(when); o.stop(when + dur + 0.4);
       o2.start(when); o2.stop(when + dur + 0.4);
     },
-    note: function (midi, when, dur, vol) {
-      this.pluck(this.freqFromMidi(midi), when, dur || 0.5, vol);
+    note: function (midi, when, dur, vol, dest) {
+      this.pluck(this.freqFromMidi(midi), when, dur || 0.5, vol, dest);
     },
     openString: function (sn) {
       var when = this.ensure().currentTime + 0.05;
@@ -803,6 +803,7 @@
 
   var TAB_CACHE = {}, tabSeq = 0;
   var tabViz = {};
+  var playSession = null;
 
   function midiName(midi) {
     return NOTES_SHARP[midi % 12] + (Math.floor(midi / 12) - 1);
@@ -836,37 +837,61 @@
     return out;
   }
 
-  /* Temps d'un bloc : chaque marqueur du décompte reçoit son temps en beats
-     directement (chiffre d -> beat d-1, "&" -> croche suivante, "(2)" -> tenue),
-     puis chaque note est alignée sur le marqueur le plus proche (décalage
-     constant décompte↔notes, choisi par vote). */
+  /* Temps d'un bloc : les marqueurs du décompte reçoivent leur temps en beats
+     (chiffre d → case d du décompte, « & » = croche suivante, « e »/« a » =
+     doubles croches, « (2) » = tenue, décomptes au-delà de 4 = sous-division
+     régulière). Chaque note rejoint d'abord le marqueur le plus proche dans
+     l'espace global ; si le décompte ne couvre pas sa mesure (tabs « ×N »),
+     le motif de la mesure 1 est recyclé mesure par mesure. */
   function parseBlock(block, blockIdx, offset) {
     var bodies = block.bodies;
     var count = block.count || "";
     var first = bodies[0].body;
     var barcols = first.indexOf("|") >= 0 ? first.indexOf("|") : first.length;
+    var barStep = barcols + 1;
 
-    var markers = [];
-    var re = /\(([^)]*)\)|([1-4])|(&)|(et)/g, m;
+    var toks = [];
+    var re = /\(([^)]*)\)|([1-9])|(&)|(et)|(e)|(a)|(\|)|[\u00d7x]/g, m;
     while ((m = re.exec(count))) {
       if (m[1] !== undefined) {
-        if (/^[1-4]$/.test(m[1].trim())) markers.push({ col: m.index, digit: parseInt(m[1], 10) });
+        if (/^[1-9]$/.test(m[1].trim())) toks.push({ col: m.index, kind: "digit", d: parseInt(m[1], 10) });
         else break;
-      } else if (m[2] !== undefined) markers.push({ col: m.index, digit: parseInt(m[2], 10) });
-      else if (m[3] !== undefined) markers.push({ col: m.index, amp: true });
-      else if (m[4] !== undefined) markers.push({ col: m.index, amp: true });
+      } else if (m[2] !== undefined) toks.push({ col: m.index, kind: "digit", d: parseInt(m[2], 10) });
+      else if (m[3] !== undefined) toks.push({ col: m.index, kind: "amp" });
+      else if (m[4] !== undefined) toks.push({ col: m.index, kind: "amp" });
+      else if (m[5] !== undefined) toks.push({ col: m.index, kind: "e" });
+      else if (m[6] !== undefined) toks.push({ col: m.index, kind: "a" });
+      else if (m[7] !== undefined) toks.push({ col: m.index, kind: "pipe", time: null });
+      else break;
     }
 
-    var barOffset = 0, lastDigit = 0, sawOne = false;
-    markers.forEach(function (mk) {
-      if (mk.amp) {
-        mk.time = lastDigit ? barOffset + (lastDigit - 1) + 0.5 : null;
-      } else {
-        if (mk.digit === 1 && sawOne) barOffset += 4;
-        if (mk.digit === 1) sawOne = true;
-        lastDigit = mk.digit;
-        mk.time = barOffset + (mk.digit - 1);
-      }
+    var segs = [[]];
+    toks.forEach(function (t) {
+      if (t.kind === "pipe") { if (segs[segs.length - 1].length) segs.push([]); }
+      else segs[segs.length - 1].push(t);
+    });
+    segs = segs.filter(function (s) { return s.length; });
+    segs.forEach(function (seg, si) {
+      var maxD = 0;
+      seg.forEach(function (t) { if (t.kind === "digit" && t.d > maxD) maxD = t.d; });
+      var slot = maxD > 4 ? 4 / maxD : 1;
+      var barOff = 0, lastD = 0, lastT = 0, sawOne = false;
+      seg.forEach(function (t) {
+        if (t.kind === "digit") {
+          if (t.d === 1 && sawOne) barOff += 4;
+          if (t.d === 1) sawOne = true;
+          lastD = t.d;
+          lastT = barOff + (t.d - 1) * slot;
+          t.time = lastT;
+        } else if (t.kind === "amp") {
+          t.time = lastD ? lastT + slot / 2 : null;
+        } else if (t.kind === "e") {
+          t.time = lastD ? lastT + slot / 4 : null;
+        } else {
+          t.time = lastD ? lastT + (3 * slot) / 4 : null;
+        }
+      });
+      seg.forEach(function (t) { if (t.time !== null) t.time += si * 4; });
     });
 
     var byCol = {};
@@ -874,42 +899,78 @@
       for (var i = 0; i < b.body.length; i++) {
         if (b.body[i] >= "0" && b.body[i] <= "9") {
           var fretStr = b.body[i];
+          var colStart = i;
           if (b.body[i] === "1" && b.body[i + 1] >= "0" && b.body[i + 1] <= "9") {
             fretStr += b.body[i + 1]; i++;
           }
           var midi = OPEN_MIDI[b.str] + parseInt(fretStr, 10);
-          if (!byCol[i]) byCol[i] = [];
-          byCol[i].push(midi);
+          if (!byCol[colStart]) byCol[colStart] = [];
+          byCol[colStart].push(midi);
         }
       }
     });
     var cols = Object.keys(byCol).map(Number).sort(function (a, b) { return a - b; });
     if (!cols.length) return null;
 
-    var withTime = markers.filter(function (mk) { return mk.time !== null; });
-    var markerCols = {};
-    markers.forEach(function (mk) { markerCols[mk.col] = true; });
-    var scores = {};
-    for (var o = -3; o <= 3; o++) {
-      scores[o] = cols.filter(function (c) { return markerCols[c + o]; }).length;
-    }
-    var offset1 = 0;
-    [-3, -2, -1, 0, 1, 2, 3].sort(function (a, b) {
-      return (scores[b] - scores[a]) || (Math.abs(a) - Math.abs(b)) || (a - b);
-    }).some(function (d) { offset1 = d; return true; });
+    /* Motif de la mesure 1 : du premier « 1 » au suivant (pour le recyclage) */
+    var firstOne = -1, nextOne = -1;
+    toks.forEach(function (t, i) {
+      if (t.kind !== "digit" || t.d !== 1) return;
+      if (firstOne < 0) firstOne = i; else if (nextOne < 0) nextOne = i;
+    });
+    var patToks = toks.slice(firstOne >= 0 ? firstOne : 0, nextOne >= 0 ? nextOne : toks.length)
+      .filter(function (t) { return t.kind !== "pipe" && t.time !== null; });
+    var patStart = patToks.length ? patToks[0].col : 0;
 
-    var events = cols.map(function (c) {
-      var target = c + offset1;
-      var time = null, bestD = 2;
-      withTime.forEach(function (mk) {
-        var d = Math.abs(mk.col - target);
-        if (d < bestD) { bestD = d; time = mk.time; }
+    /* Décalage global décompte↔notes : on teste chaque décalage, on garde
+       celui qui aligne le plus de notes exactement, puis qui produit le
+       rythme le plus varié (évite les temps dupliqués), puis le plus proche. */
+    function mapTimes(off) {
+      return cols.map(function (c) {
+        var target = c + off;
+        var time = null, bestD = 2, bestCol = -99;
+        toks.forEach(function (t) {
+          if (t.kind === "pipe" || t.time === null) return;
+          var d = Math.abs(t.col - target);
+          if (d < bestD || (d === bestD && time !== null &&
+              ((off > 0 && t.col > bestCol) || (off < 0 && t.col < bestCol)))) {
+            bestD = d; time = t.time; bestCol = t.col;
+          }
+        });
+        var bar = Math.floor(c / barStep);
+        if (time === null) {
+          var local = c - bar * barStep;
+          var v = local + off - patStart;
+          var pbest = 2, pCol = -99;
+          patToks.forEach(function (t) {
+            var d = Math.abs(t.col - patStart - v);
+            if (d < pbest || (d === pbest && time !== null &&
+                ((off > 0 && t.col > pCol) || (off < 0 && t.col < pCol)))) {
+              pbest = d; time = t.time; pCol = t.col;
+            }
+          });
+          if (time === null) time = (local / barcols) * 4;
+          time += bar * 4;
+        }
+        return time;
       });
-      if (time === null) {
-        var bar = Math.floor(target / barcols);
-        time = bar * 4 + ((target % barcols) / barcols) * 4;
+    }
+    var offset1 = 0, bestTimes = null, bestKey = null;
+    for (var o = -3; o <= 3; o++) {
+      var exact = cols.filter(function (c) {
+        return toks.some(function (t) { return t.kind !== "pipe" && t.time !== null && t.col === c + o; });
+      }).length;
+      var times = mapTimes(o);
+      var distinct = {};
+      times.forEach(function (t) { if (t !== null && isFinite(t)) distinct[t] = true; });
+      var key = ((exact * 100 + Object.keys(distinct).length) * 10 + (3 - Math.abs(o))) * 10 + (3 - o);
+      if (bestKey === null || key > bestKey) {
+        bestKey = key; offset1 = o; bestTimes = times;
       }
-      return { col: c, midis: byCol[c], time: time + offset, dur: 1, block: blockIdx };
+    }
+
+    var events = cols.map(function (c, i) {
+      return { col: c, midis: byCol[c], time: bestTimes[i] + offset, dur: 1, block: blockIdx };
     });
     for (var i = 0; i < events.length - 1; i++) {
       events[i].dur = Math.min(Math.max(events[i + 1].time - events[i].time, 0.25), 4);
@@ -922,7 +983,11 @@
   function playTab(tabId) {
     var c = TAB_CACHE[tabId];
     if (!c || !c.parsed.events.length) { toast("Aucune note à jouer dans cette tablature"); return; }
+    stopPlayback();
     var ctx = audio.ensure();
+    var master = ctx.createGain();
+    master.gain.value = 1;
+    master.connect(ctx.destination);
     var bps = 60 / c.bpm;
     var t0 = ctx.currentTime + 0.15;
     var last = c.parsed.events[c.parsed.events.length - 1];
@@ -930,9 +995,22 @@
     c.parsed.events.forEach(function (ev) {
       var when = t0 + ev.time * bps;
       var dur = Math.max(ev.dur * bps * 0.92, 0.08);
-      ev.midis.forEach(function (midi) { audio.note(midi, when, dur, 0.34); });
+      ev.midis.forEach(function (midi) { audio.note(midi, when, dur, 0.34, master); });
     });
+    playSession = { tabId: tabId, master: master };
     startTabViz(tabId, t0, totalSec);
+  }
+
+  function stopPlayback() {
+    if (!playSession) return;
+    var s = playSession;
+    playSession = null;
+    try {
+      s.master.gain.cancelScheduledValues(0);
+      s.master.gain.setValueAtTime(0.0001, audio.ctx.currentTime);
+    } catch (e) {}
+    setTimeout(function () { try { s.master.disconnect(); } catch (e) {} }, 120);
+    stopTabViz(s.tabId);
   }
 
   function stopAllTabViz() {
@@ -948,6 +1026,8 @@
       v.wrap.querySelectorAll(".tab-note.playing").forEach(function (sp) { sp.classList.remove("playing"); });
       var f = v.wrap.querySelector(".tab-progress-fill");
       if (f) f.style.width = "0%";
+      var btn = v.wrap.querySelector(".tab-play");
+      if (btn) btn.textContent = "\u25b6 \u00c9couter";
     }
     delete tabViz[tabId];
   }
@@ -957,6 +1037,8 @@
     var wrap = document.querySelector('[data-tabwrap="' + tabId + '"]');
     if (!wrap) return;
     var c = TAB_CACHE[tabId];
+    var pbtn = wrap.querySelector(".tab-play");
+    if (pbtn) pbtn.textContent = "\u23f9 Arr\u00eater";
     var spans = {};
     wrap.querySelectorAll(".tab-note").forEach(function (sp) {
       var k = sp.getAttribute("data-midi") + "@" + sp.getAttribute("data-col");
@@ -1630,7 +1712,9 @@
     wireVideoEmbeds($("#main"));
     $all(".tab-play").forEach(function (b) {
       b.addEventListener("click", function () {
-        try { playTab(b.getAttribute("data-tab")); }
+        var id = b.getAttribute("data-tab");
+        if (playSession && playSession.tabId === id) { stopPlayback(); return; }
+        try { playTab(id); }
         catch (e) { toast("Lecture impossible : " + e.message); }
       });
     });

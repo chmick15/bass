@@ -162,7 +162,8 @@ renderHash("#/seance/S01-A1");
 const s01 = getEl("#main").innerHTML;
 check(s01.includes("data-metro"), "métronome dépliable absent de la séance");
 check(s01.includes("data-rec-tag"), "enregistreur absent de la séance");
-check(s01.includes("tab-play"), "bouton d'écoute de tablature absent");
+check(s01.includes("tab-play"), "bouton d\u2019\u00e9coute de tablature absent");
+check(s01.includes("\u25b6 \u00c9couter"), "libell\u00e9 \u25b6 \u00c9couter absent");
 check(s01.includes("strudel-mini"), "accompagnement Strudel par exercice absent");
 check(s01.includes("setcpm"), "code Strudel généré absent");
 
@@ -178,6 +179,18 @@ check(evS[0].midis[0] === 28 && evS[1].midis[0] === 29 && evS[3].midis[0] === 33
 check(APP.midiName(33) === "A1" && APP.midiName(50) === "D3", "noms de notes incorrects");
 const FRET12 = "G|--------|\nD|--------|\nA|--------|\nE|--12----|\n   1";
 check(APP.parseTab(FRET12).events[0].midis[0] === 40, "frette 12 sur E : attendu E2 (40)");
+
+/* Parseur v3 : recyclage du décompte (« ×N »), doubles croches, stop */
+const XN = "G|----------------|----------------|\nD|----------------|----------------|\nA|--0-0-0-0-------|--------0-0-0-0-|\nE|----------------|----------------|\n   1 & 2 & 3 & 4 &";
+const evX = APP.parseTab(XN).events;
+check(JSON.stringify(evX.map((e) => e.time)) === "[0,0.5,1,1.5,5.5,6,6.5,7]",
+  "parseur ×N : mesure 2 recyclée (+4), obtenus " + JSON.stringify(evX.map((e) => e.time)));
+const S16 = "G|----------------|\nD|----------------|\nA|----------------|\nE|--0-0-3-5-3-0---|\n   1 e & a 2 e & a";
+const ev16 = APP.parseTab(S16).events;
+check(JSON.stringify(ev16.map((e) => e.time)) === "[0,0.25,0.5,0.75,1,1.25]",
+  "parseur doubles croches : attendus [0,0.25,...], obtenus " + JSON.stringify(ev16.map((e) => e.time)));
+check(ev16.map((e) => e.midis[0]).join(",") === "28,28,31,33,31,28",
+  "Can\u2019t Stop : riff E-E-G-A-G-E, obtenu " + ev16.map((e) => e.midis[0]).join(","));
 
 /* Ressources : précises, typées et datées */
 let resFail = 0;
