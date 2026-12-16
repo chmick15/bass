@@ -20,7 +20,7 @@
     "categorie": "B",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Extrait simplifié du riff principal (groove mineur syncopé). Croiser avec les ressources vérifiées."
+    "note": "Riff du refrain vérifié en ligne (Ultimate-Guitar, tab de crono_jd) : Si-Si-Sib ligaturé (corde G, cases 4-3) puis Do#-Ré#, puis marche Fa#-Sol-Fa#-Sol-Sol# finissant sur La# tenu. Le refrain se joue en slap (thumb/pop), les couplets aux doigts. Extrait simplifié, tempo réduit."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer la composition finale (8-12 mesures) et Virtual Insanity à 90 BPM.",
@@ -60,7 +60,7 @@
         {
           "nom": "1.1 — Le motif",
           "description": "Jouer le motif principal simplifié (2 mesures) à 75 BPM : fondamentale + syncope signature.",
-          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|--------7-5-----|\nE|--0---0---0-0---|----------------|\n   1 & 2 & 3 & 4 &  (motif syncopé type, à caler sur la ressource)",
+          "tablature": "G|--------4-4h3---|----------------|\nD|----------------|----------------|\nA|2-----4-6-------|------------1---|\nE|----------------|2-3-2-3-4-------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Si, Do#, Ré# avec Sib ligaturé | Fa#, Sol, Fa#, Sol, Sol#, La# tenu : riff slap du refrain, simplifié ; au début, jouer tout au pouce)",
           "diagramme": "Syncope signature : la note arrive sur un contretemps inattendu et tient. Le silence qui suit fait partie du motif.",
           "tempo_depart": 70,
           "paliers": [

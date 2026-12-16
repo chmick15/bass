@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "riff",
     "confiance_tab": "exact-simplifie",
-    "note": "Riff d'introduction simplifié : motif répété en Ré avec chromatinisme final (Ré... Do#), l'un des riffs les plus célèbres de la basse. Rythme pédagogique simplifié."
+    "note": "Riff vérifié en ligne (Ultimate-Guitar, BigBassTabs) : le motif d'intro n'utilise QUE des Ré (Ré-Ré-Ré puis Ré-Ré-Ré-Ré, corde D) ; la réponse de la basse est la ligne Ré-Do-Si-La en croches (corde A, cases 5-4-2-0). Il n'y a pas de Do# final : les versions antérieures avec 'Ré-Do#' étaient une erreur."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff d'Under Pressure à 75 BPM et 3 dictées rythmiques avec contretemps.",
@@ -169,7 +169,7 @@
         {
           "nom": "2.1 — Le motif isolé",
           "description": "Jouer le motif d'1 mesure 8 fois : Ré (tenue), Ré, Ré, Ré-Do# (croches serrées), puis reprendre. D'abord à 60 BPM.",
-          "tablature": "G|----------------|\nD|--0---0---0-0---|\nA|------------4-4-|\nE|----------------|\n   1 2 3 4 1 2 3 4  (version pédagogique : Ré... Ré... Ré... Ré-Do#)",
+          "tablature": "G|----------------|\nD|--0---0---0-0-0-|\nA|----------------|\nE|----------------|\n   1   2   3   4 e & a  (Ré-Ré-Ré puis Ré-Ré-Ré-Ré : le motif d'intro, uniquement des Ré)",
           "diagramme": "Positions : Ré = corde D à vide ; Do# = corde A case 4 (index). Alternative : tout sur la corde A (Ré = case 5, Do# = case 4).",
           "tempo_depart": 60,
           "paliers": [
@@ -184,7 +184,7 @@
         {
           "nom": "2.2 — Le riff en boucle",
           "description": "Boucler le motif 4 fois de suite, sans perdre la place du temps 1. Le riff doit 'rouler' tout seul.",
-          "tablature": "G|----------------|----------------|----------------|----------------|\nD|--0---0---0-0---|--0---0---0-0---|--0---0---0-0---|--0---0---0-0---|\nA|------------4-4-|------------4-4-|------------4-4-|------------4-4-|\nE|----------------|----------------|----------------|----------------|\n   1 2 3 4 1 2 3 4  ×4",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|--5-5-5-5-5-5-0-|--4-4-4-4-4-4-0-|--2-2-2-2-2-2-0-|--0-0-0-0-2-0-4-|\nE|----------------|----------------|----------------|----------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 2 3 4 (Ré | Do | Si | La : la vraie ligne de basse des couplets, en boucle)",
           "diagramme": null,
           "tempo_depart": 60,
           "paliers": [
@@ -367,7 +367,7 @@
         {
           "nom": "4.1 — Syncope 1 : déplacer la fin",
           "description": "La dernière note du motif passe sur le 'et' de 4. Jouer la variation en boucle 4 fois.",
-          "tablature": "G|----------------|\nD|--0---0---0-----|\nA|------------4-4-|\nE|----------------|\n   1 2 3 4 1 2 3 4  (dernière attaque sur 'et4' au lieu du temps 4)",
+          "tablature": "G|----------------|\nD|--0---0---0-----|\nA|------------0-0-|\nE|----------------|\n   1 2 3 4 1 2 3 4  (dernière attaque sur 'et4' au lieu du temps 4 : Ré puis La-La)",
           "diagramme": null,
           "tempo_depart": 65,
           "paliers": [
@@ -381,7 +381,7 @@
         {
           "nom": "4.2 — Syncope 2 : avancer la 2e note",
           "description": "La 2e note du motif passe sur le 'et' de 2. Jouer en boucle 4 fois. Comparer les 2 syncopes : laquelle 'pousse' le plus ?",
-          "tablature": "G|----------------|\nD|--0-----0-0-----|\nA|------------4-4-|\nE|----------------|\n   1 2 3 4 1 2 3 4  (2e attaque sur 'et2')",
+          "tablature": "G|----------------|\nD|--0-----0-0-----|\nA|------------0-0-|\nE|----------------|\n   1 2 3 4 1 2 3 4  (2e attaque sur 'et2' : Ré puis La-La)",
           "diagramme": null,
           "tempo_depart": 65,
           "paliers": [

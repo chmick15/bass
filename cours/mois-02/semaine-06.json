@@ -19,7 +19,7 @@
     "categorie": "A",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Version pédagogique transposée en Mi avec rythme simplifié ; l'objectif du mois est le riff en boucle, pas la reprise intégrale du morceau."
+    "note": "Riff réel en Fa# mineur (vérifié en ligne) : Fa#-Do#-Mi-Fa#-Mi-Do#-Si-Do#, en boucle. L'objectif du mois est le groove en boucle et le pointé, pas la reprise intégrale."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff de Billie Jean en boucle au meilleur tempo et 3 dictées rythmiques réussies.",
@@ -54,7 +54,7 @@
         {
           "nom": "1.1 — Le rythme du riff, sur une note",
           "description": "Avant d'ajouter les notes : jouer SEULEMENT la rythmique du riff sur la corde E à vide (notes fantômes). Compter à voix haute.",
-          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|0-----0-0-0-0---|\n   1 & 2 & 3 & 4 &",
+          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|2-----2-2-2-2---|\n   1 & 2 & 3 & 4 &  (Fa# : le rythme du riff, sur la fondamentale)",
           "diagramme": null,
           "tempo_depart": 60,
           "paliers": [
@@ -69,7 +69,7 @@
         {
           "nom": "1.2 — Le riff complet avec son rythme",
           "description": "Appliquer la rythmique aux vraies notes : E (tenue), puis B-D-E en croches, C-B en tenues, silence, A-B. Jouer en boucle.",
-          "tablature": "G|----------------|----------------|\nD|--------0---0---|--------0---0---|\nA|------2---2---2-|------2---2---2-|\nE|0---------------|0---------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
+          "tablature": "G|----------------|----------------|\nD|----2---2-------|----2---2-------|\nA|------------2---|------------2---|\nE|2-4---2---4---4-|2-4---2---4---4-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Fa# Do# Mi Fa# | Mi Do# Si Do#, en boucle)",
           "diagramme": "Notes : E (E0) — B (A2) — D (D0) — E (E0) — C (A3) — B (A2) — silence — A (A0) — B (A2).",
           "tempo_depart": 60,
           "paliers": [
@@ -168,7 +168,7 @@
         {
           "nom": "2.1 — La noire pointée, isolée",
           "description": "Jouer : noire pointée (1 temps et demi) + croche, répété. Compter '1 (2) et 3 (4) et'. Puis l'inverse : croche + noire pointée.",
-          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|0-----0-0-----0-|\n   1 & 2 & 3 & 4 &",
+          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|2-----2-2-----2-|\n   1 & 2 & 3 & 4 &  (Fa# pointé : tenu, puis deux coups courts)",
           "diagramme": "Durées : ronde = 4 temps ; blanche = 2 ; noire = 1 ; noire pointée = 1,5 ; croche = 0,5.",
           "tempo_depart": 60,
           "paliers": [
@@ -183,7 +183,7 @@
         {
           "nom": "2.2 — Ligne pointée originale",
           "description": "Lire et jouer cette ligne originale mêlant noires pointées, croches et silences.",
-          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|------3---3-----|----------------|\nE|3-------------3-|3-3-------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|----------------|\nE|2-----2-2-----2-|2-2-------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (motif pointé original sur Fa#)",
           "diagramme": null,
           "tempo_depart": 60,
           "paliers": [
@@ -197,7 +197,7 @@
         {
           "nom": "2.3 — Billie Jean avec pointés",
           "description": "Modifier légèrement le riff de Billie Jean : la 2e note (B) devient pointée. Écouter comment le groove change : plus lourd, plus 'en avant'.",
-          "tablature": "G|----------------|\nD|--------0---0---|\nA|------2---2---2-|\nE|0---------------|\n   1 & 2 & 3 & 4 &",
+          "tablature": "G|----------------|\nD|----2---2-------|\nA|------------2---|\nE|2-4---2---4---4-|\n   1 & 2 & 3 & 4 &  (riff complet, chaque note coupée : pointé)",
           "diagramme": null,
           "tempo_depart": 65,
           "paliers": [
@@ -365,7 +365,7 @@
         {
           "nom": "4.1 — Recette 1 : tenir plus",
           "description": "Transformer la croche double du riff en une note tenue 2 temps. Jouer la variation en boucle 4 fois : reconnaissable ?",
-          "tablature": "G|----------------|----------------|\nD|--------0-------|--------0-------|\nA|------2---------|------2---------|\nE|0---------------|0---------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
+          "tablature": "G|----------------|----------------|\nD|----2---2-------|----2---2-------|\nA|------------2---|------------2---|\nE|2-4---2---4-----|2-4---2---4-----|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (recette 1 : laisser sonner au lieu de couper)",
           "diagramme": null,
           "tempo_depart": 70,
           "paliers": [
@@ -377,8 +377,8 @@
         },
         {
           "nom": "4.2 — Recettes 2 et 3",
-          "description": "Recette 2 : doubler la note C en croches. Recette 3 : ajouter un silence avant le A final. Jouer chaque variation 4 fois.",
-          "tablature": "Recette 2 :\nG|----------------|\nD|--------0-------|\nA|------2---3-3---|\nE|0---------------|\n   1 & 2 & 3 & 4 &\nRecette 3 :\nG|----------------|\nD|--------0---0---|\nA|------2---2---2-|\nE|0---------------|\n   1 & 2 & 3 & 4 &",
+          "description": "Recette 2 : un Fa# supplémentaire sur le 'et3'. Recette 3 : un Mi supplémentaire sur le 'et4'. Jouer chaque variation 4 fois, en gardant le pointé.",
+          "tablature": "Recette 2 :\nG|----------------|\nD|----2---2-------|\nA|------------2---|\nE|2-4---2-2-4---4-|\n   1 & 2 & 3 & 4 &\nRecette 3 :\nG|----------------|\nD|----2---2---2---|\nA|------------2---|\nE|2-4---2---4-4-4-|\n   1 & 2 & 3 & 4 &  (riff réel en Fa# mineur : Fa#-Do#-Mi-Fa#-Mi-Do#-Si-Do#, en boucle)",
           "diagramme": null,
           "tempo_depart": 70,
           "paliers": [

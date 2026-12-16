@@ -18,7 +18,7 @@
     "categorie": "A",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Riff répétitif de fondamentales/octaves déjà travaillé, monté à 100 BPM cette semaine."
+    "note": "Riff réel vérifié en ligne (Ultimate-Guitar, tab de Simon Skipper, tonalité Mi mineur) : La-La-La-La en noires, puis Si-Do-Do-Do-Do et Ré, puis Mi-Mi-Mi-Mi sur la corde D avec le tour Mi-Fa#-Mi, la descente Ré-Do-Si puis La-Sol. Endurance du groove à 100 BPM."
   },
   "bilan": {
     "mois": 5,
@@ -264,7 +264,7 @@
         {
           "nom": "3.1 — Around the World à 100",
           "description": "Riff à 100 BPM, 4 tours de suite (endurance du groove).",
-          "tablature": "riff de S18 (déjà travaillé)",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|2---2---2---2---|2-4-2-----------|\nA|----------------|2-3-3-3-3-3-5---|----------------|------5-3-2-----|\nE|5---5---5---5---|----------------|----------------|------------5-3-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (La-La-La-La | Si-Do-Do-Do-Do, Ré | Mi-Mi-Mi-Mi | Mi-Fa#-Mi, Ré-Do-Si, La-Sol : riff réel en boucle)",
           "diagramme": null,
           "tempo_depart": 100,
           "paliers": [

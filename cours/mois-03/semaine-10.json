@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "riff + extrait",
     "confiance_tab": "exact-simplifie",
-    "note": "Riff principal simplifié + ligne de fondamentales sur la progression du couplet (Fa#m-Ré-La-Mi). La ligne de couplet, basée sur les fondamentales, est l'application directe de la théorie de la semaine."
+    "note": "Riff d'intro/refrain vérifié en ligne (BigBassTabs) : La-La-La-Sol, Fa-Fa-Fa-Fa (corde E, cases 5-5-5-3-1-1-1-1), puis Do-Do-Do-Do (corde A case 3), puis Mi-Sol-Sol-Sol (corde E, 0-3-3-3). Ligne de couplet : fondamentales sur la progression Fa#m-Ré-La-Mi."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff d'Otherside à 80 BPM et la ligne R-3-5 composée.",
@@ -178,7 +178,7 @@
         {
           "nom": "2.2 — Le riff d'Otherside",
           "description": "Apprendre le riff principal (simplifié) sur la corde A, en noires et croches, 8 répétitions.",
-          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--0-0-3-0-2-0---|--0-0-3-0-2-0---|\nE|----------------|----------------|\n   1 & 2 & 3 & 4 & |1 & 2 & 3 & 4 &  (riff simplifié, motif répété)",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|--3-3-3-3-------|\nE|--5-5-5-3-1-1-1-|--------0-3-3-3-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (La-La-La-Sol, Fa-Fa-Fa-Fa | Do-Do-Do-Do, Mi-Sol-Sol-Sol : riff réel)",
           "diagramme": "Riff simplifié (motif répété) : A-A-C-A-B-A. Doigté : index case 0, majeur case 2, annulaire case 3.",
           "tempo_depart": 60,
           "paliers": [
