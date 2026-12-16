@@ -396,7 +396,7 @@
         {
           "nom": "4.2 — Transformer Billie Jean en motif personnel",
           "description": "Modifier 2 notes max (dans la pentatonique !) + 1 élément de rythme + une variation de fin de boucle. Écrire, répéter, enregistrer.",
-          "tablature": "G|----------------|----------------|\nD|--------0-------|--------0-------|\nA|------2-----2---|------2-----2---|\nE|--0-------------|--0-------------|\n   1 2 3 4 1 2 3 4  |1 2 3 4 1 2 3 4  (base BJ : à transformer)",
+          "tablature": "G|----------------|----------------|\nD|--------0---0---|--------0---0---|\nA|------2---2---2-|------2---2---2-|\nE|0---------------|0---------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &",
           "diagramme": "Contraintes : notes de la pentatonique Em uniquement (E-G-A-B-D) ; riff toujours reconnaissable ; variation audible en fin de boucle.",
           "tempo_depart": 70,
           "paliers": [

@@ -129,23 +129,43 @@
   function renderTab(tab, bpm) {
     if (!tab) return "";
     var tabId = "tab-" + (tabSeq++);
-    TAB_CACHE[tabId] = { tab: tab, bpm: bpm || 60 };
+    var parsed = parseTab(tab);
+    TAB_CACHE[tabId] = { parsed: parsed, bpm: bpm || 60 };
     var lines = tab.split("\n");
-    var html = '<div class="tab-block">';
+    var html = '<div class="tab-playable" data-tabwrap="' + tabId + '">';
+    html += '<div class="tab-progress"><div class="tab-progress-fill"></div></div>';
+    html += '<div class="tab-block">';
+    var blockIdx = 0, blockSeen = false;
     lines.forEach(function (line) {
       var m = line.match(/^\s*([GDAE])\|(.*)$/);
       if (m) {
-        html += '<span class="' + STRING_CLASS[m[1]] + '">' + esc(m[1]) + "|</span>" + esc(m[2]) + "\n";
+        blockSeen = true;
+        html += '<span class="' + STRING_CLASS[m[1]] + '">' + esc(m[1]) + "|</span>";
+        var body = m[2];
+        for (var i = 0; i < body.length; i++) {
+          if (body[i] >= "0" && body[i] <= "9") {
+            var fret = body[i];
+            if (body[i] === "1" && body[i + 1] >= "0" && body[i + 1] <= "9") {
+              fret += body[i + 1]; i++;
+            }
+            var midi = OPEN_MIDI[m[1]] + parseInt(fret, 10);
+            html += '<span class="tab-note" data-midi="' + midi + '" data-col="' + i + '" data-block="' + blockIdx + '" title="' + esc(m[1]) + fret + '">' + fret + "</span>";
+          } else {
+            html += esc(body[i]);
+          }
+        }
+        html += "\n";
       } else if (line.trim()) {
+        if (blockSeen && !/^\s+[1-4]/.test(line)) blockIdx++;
         html += esc(line) + "\n";
       }
     });
-    html += "</div>";
+    html += "</div></div>";
     html += '<div class="tab-tools">' +
       '<button type="button" class="btn btn-small btn-primary tab-play" data-tab="' + tabId + '">▶ Écouter</button>' +
-      '<span class="res-verifie">Lecture hors ligne au tempo de ' + (bpm || 60) + " BPM</span></div>";
+      '<span class="res-verifie">Lecture hors ligne au tempo de ' + (bpm || 60) + " BPM — la note jouée est surlignée</span></div>";
     html += '<details class="strudel-mini"><summary>🎧 Accompagnement Strudel (en ligne, optionnel)</summary>' +
-      '<pre class="strudel-code">' + esc(strudelCodeFromTab(tab, bpm)) + "</pre>" +
+      '<pre class="strudel-code">' + esc(strudelCodeFromTab(parsed, bpm || 60)) + "</pre>" +
       '<p><button type="button" class="btn btn-small strudel-copy">📋 Copier le motif</button> ' +
       "<a class='btn btn-small' href='https://strudel.cc/' target='_blank' rel='noopener'>Ouvrir strudel.cc ↗</a></p></details>";
     return html;
@@ -752,6 +772,10 @@
       var o = ctx.createOscillator(), f = ctx.createBiquadFilter(), g = ctx.createGain();
       o.type = "sawtooth";
       o.frequency.value = freq;
+      var o2 = ctx.createOscillator(), g2 = ctx.createGain();
+      o2.type = "sine";
+      o2.frequency.value = freq;
+      g2.gain.value = 0.6;
       f.type = "lowpass";
       f.Q.value = 1;
       f.frequency.setValueAtTime(1400, when);
@@ -761,8 +785,9 @@
       g.gain.exponentialRampToValueAtTime(v, when + 0.01);
       g.gain.setTargetAtTime(v * 0.45, when + 0.03, 0.14);
       g.gain.setTargetAtTime(0.0001, when + dur * 0.9, 0.06);
-      o.connect(f); f.connect(g); g.connect(ctx.destination);
+      o.connect(f); f.connect(g); g2.connect(g); g.connect(ctx.destination);
       o.start(when); o.stop(when + dur + 0.4);
+      o2.start(when); o2.stop(when + dur + 0.4);
     },
     note: function (midi, when, dur, vol) {
       this.pluck(this.freqFromMidi(midi), when, dur || 0.5, vol);
@@ -777,18 +802,73 @@
   /* ---------------- Lecture des tablatures (hors ligne) ---------------- */
 
   var TAB_CACHE = {}, tabSeq = 0;
+  var tabViz = {};
 
   function midiName(midi) {
     return NOTES_SHARP[midi % 12] + (Math.floor(midi / 12) - 1);
   }
 
+  /* Découpe la tablature en blocs (groupes de lignes de cordes + décompte),
+     puis convertit chaque attaque en temps (en temps musicaux, 1 = noire). */
   function parseTab(tab) {
     var lines = tab.split("\n");
-    var bodies = [];
+    var blocks = [], cur = null;
     lines.forEach(function (line) {
       var m = line.match(/^\s*([GDAE])\|(.*)$/);
-      if (m) bodies.push({ str: m[1], body: m[2] });
+      if (m) {
+        if (!cur) cur = { bodies: [], count: null };
+        cur.bodies.push({ str: m[1], body: m[2] });
+        return;
+      }
+      if (cur && !cur.count && /^\s+[1-4]/.test(line)) { cur.count = line; return; }
+      if (cur && line.trim()) { blocks.push(cur); cur = null; }
     });
+    if (cur) blocks.push(cur);
+
+    var out = { events: [], ppb: 4 };
+    var offset = 0;
+    blocks.forEach(function (b, bi) {
+      var r = parseBlock(b, bi, offset);
+      if (!r) return;
+      Array.prototype.push.apply(out.events, r.events);
+      offset = Math.ceil((r.endBeat + 0.01) / 4) * 4;
+    });
+    return out;
+  }
+
+  /* Temps d'un bloc : chaque marqueur du décompte reçoit son temps en beats
+     directement (chiffre d -> beat d-1, "&" -> croche suivante, "(2)" -> tenue),
+     puis chaque note est alignée sur le marqueur le plus proche (décalage
+     constant décompte↔notes, choisi par vote). */
+  function parseBlock(block, blockIdx, offset) {
+    var bodies = block.bodies;
+    var count = block.count || "";
+    var first = bodies[0].body;
+    var barcols = first.indexOf("|") >= 0 ? first.indexOf("|") : first.length;
+
+    var markers = [];
+    var re = /\(([^)]*)\)|([1-4])|(&)|(et)/g, m;
+    while ((m = re.exec(count))) {
+      if (m[1] !== undefined) {
+        if (/^[1-4]$/.test(m[1].trim())) markers.push({ col: m.index, digit: parseInt(m[1], 10) });
+        else break;
+      } else if (m[2] !== undefined) markers.push({ col: m.index, digit: parseInt(m[2], 10) });
+      else if (m[3] !== undefined) markers.push({ col: m.index, amp: true });
+      else if (m[4] !== undefined) markers.push({ col: m.index, amp: true });
+    }
+
+    var barOffset = 0, lastDigit = 0, sawOne = false;
+    markers.forEach(function (mk) {
+      if (mk.amp) {
+        mk.time = lastDigit ? barOffset + (lastDigit - 1) + 0.5 : null;
+      } else {
+        if (mk.digit === 1 && sawOne) barOffset += 4;
+        if (mk.digit === 1) sawOne = true;
+        lastDigit = mk.digit;
+        mk.time = barOffset + (mk.digit - 1);
+      }
+    });
+
     var byCol = {};
     bodies.forEach(function (b) {
       for (var i = 0; i < b.body.length; i++) {
@@ -804,40 +884,138 @@
       }
     });
     var cols = Object.keys(byCol).map(Number).sort(function (a, b) { return a - b; });
-    var events = cols.map(function (c, idx) {
-      var next = idx + 1 < cols.length ? cols[idx + 1] : c + 2;
-      return { col: c, durCols: Math.min(next - c, 4), midis: byCol[c] };
+    if (!cols.length) return null;
+
+    var withTime = markers.filter(function (mk) { return mk.time !== null; });
+    var markerCols = {};
+    markers.forEach(function (mk) { markerCols[mk.col] = true; });
+    var scores = {};
+    for (var o = -3; o <= 3; o++) {
+      scores[o] = cols.filter(function (c) { return markerCols[c + o]; }).length;
+    }
+    var offset1 = 0;
+    [-3, -2, -1, 0, 1, 2, 3].sort(function (a, b) {
+      return (scores[b] - scores[a]) || (Math.abs(a) - Math.abs(b)) || (a - b);
+    }).some(function (d) { offset1 = d; return true; });
+
+    var events = cols.map(function (c) {
+      var target = c + offset1;
+      var time = null, bestD = 2;
+      withTime.forEach(function (mk) {
+        var d = Math.abs(mk.col - target);
+        if (d < bestD) { bestD = d; time = mk.time; }
+      });
+      if (time === null) {
+        var bar = Math.floor(target / barcols);
+        time = bar * 4 + ((target % barcols) / barcols) * 4;
+      }
+      return { col: c, midis: byCol[c], time: time + offset, dur: 1, block: blockIdx };
     });
-    var hasOff = lines.some(function (l) { return !/^[GDAE]\|/.test(l) && l.indexOf("&") >= 0; });
-    return { events: events, hasOff: hasOff };
+    for (var i = 0; i < events.length - 1; i++) {
+      events[i].dur = Math.min(Math.max(events[i + 1].time - events[i].time, 0.25), 4);
+    }
+    events[events.length - 1].dur = Math.min(Math.max(events[events.length - 1].dur, 1), 4);
+    var endBeat = events[events.length - 1].time + events[events.length - 1].dur;
+    return { events: events, endBeat: endBeat };
   }
 
-  function playTab(tab, bpm) {
-    var parsed = parseTab(tab);
-    if (!parsed.events.length) { toast("Aucune note à jouer dans cette tablature"); return; }
+  function playTab(tabId) {
+    var c = TAB_CACHE[tabId];
+    if (!c || !c.parsed.events.length) { toast("Aucune note à jouer dans cette tablature"); return; }
     var ctx = audio.ensure();
-    var beat = 60 / (bpm || 60);
-    var step = parsed.hasOff ? beat / 2 : beat;
-    var t0 = ctx.currentTime + 0.12;
-    parsed.events.forEach(function (ev) {
-      var when = t0 + ev.col * step;
-      var dur = ev.durCols * step * 0.92;
+    var bps = 60 / c.bpm;
+    var t0 = ctx.currentTime + 0.15;
+    var last = c.parsed.events[c.parsed.events.length - 1];
+    var totalSec = (last.time + last.dur) * bps;
+    c.parsed.events.forEach(function (ev) {
+      var when = t0 + ev.time * bps;
+      var dur = Math.max(ev.dur * bps * 0.92, 0.08);
       ev.midis.forEach(function (midi) { audio.note(midi, when, dur, 0.34); });
     });
+    startTabViz(tabId, t0, totalSec);
   }
 
-  function strudelCodeFromTab(tab, bpm) {
-    var parsed = parseTab(tab);
-    var seq = parsed.events.map(function (ev) {
-      return ev.midis.map(midiName).join(",");
-    }).join(" ");
-    if (!seq) seq = "c2 c2 g2 a2";
-    return "// Accompagnement généré depuis la tablature de l'exercice — tempo " + (bpm || 60) + " BPM\n" +
-      "setcpm(" + (bpm || 60) + "/2)\n" +
-      'note("' + seq + '")\n' +
+  function stopAllTabViz() {
+    Object.keys(tabViz).forEach(stopTabViz);
+  }
+
+  function stopTabViz(tabId) {
+    var v = tabViz[tabId];
+    if (!v) return;
+    v.timeouts.forEach(clearTimeout);
+    if (v.interval) clearInterval(v.interval);
+    if (v.wrap) {
+      v.wrap.querySelectorAll(".tab-note.playing").forEach(function (sp) { sp.classList.remove("playing"); });
+      var f = v.wrap.querySelector(".tab-progress-fill");
+      if (f) f.style.width = "0%";
+    }
+    delete tabViz[tabId];
+  }
+
+  function startTabViz(tabId, t0, totalSec) {
+    stopAllTabViz();
+    var wrap = document.querySelector('[data-tabwrap="' + tabId + '"]');
+    if (!wrap) return;
+    var c = TAB_CACHE[tabId];
+    var spans = {};
+    wrap.querySelectorAll(".tab-note").forEach(function (sp) {
+      var k = sp.getAttribute("data-midi") + "@" + sp.getAttribute("data-col");
+      (spans[k] = spans[k] || []).push(sp);
+    });
+    var bps = 60 / c.bpm;
+    var timeouts = [];
+    c.parsed.events.forEach(function (ev) {
+      var delay = Math.max(0, (t0 - audio.ctx.currentTime + ev.time * bps) * 1000);
+      var durMs = Math.max(ev.dur * bps * 0.92, 80) * 1000;
+      var key = ev.midis[0] + "@" + ev.col;
+      timeouts.push(setTimeout(function () {
+        (spans[key] || []).forEach(function (sp) { sp.classList.add("playing"); });
+      }, delay));
+      timeouts.push(setTimeout(function () {
+        (spans[key] || []).forEach(function (sp) { sp.classList.remove("playing"); });
+      }, delay + durMs));
+    });
+    var fill = wrap.querySelector(".tab-progress-fill");
+    var iv = setInterval(function () {
+      var frac = (audio.ctx.currentTime - t0) / totalSec;
+      if (fill) fill.style.width = Math.min(100, Math.max(0, frac * 100)) + "%";
+      if (frac >= 1) { clearInterval(iv); stopTabViz(tabId); }
+    }, 40);
+    tabViz[tabId] = { timeouts: timeouts, interval: iv, wrap: wrap };
+  }
+
+  /* Motif Strudel : une case = une croche, durées exactes via "@n", silence "~". */
+  function strudelCodeFromTab(parsed, bpm) {
+    var evs = parsed.events;
+    if (!evs.length) return "// (aucune note dans cette tablature)";
+    var ppb = parsed.ppb || 4;
+    var last = evs[evs.length - 1];
+    var bars = Math.min(Math.max(Math.ceil((last.time + last.dur) / ppb), 1), 4);
+    var slots = bars * ppb * 2;
+    var tokens = [], ei = 0;
+    for (var s = 0; s < slots; s++) {
+      var t = s / 2;
+      if (ei < evs.length && Math.abs(evs[ei].time - t) < 0.01) {
+        var ev = evs[ei];
+        var durSlots = Math.max(1, Math.round(ev.dur * 2));
+        tokens.push(ev.midis.map(function (m) { return midiName(m).toLowerCase(); }).join(",") + "@" + durSlots);
+        s += durSlots - 1;
+        ei++;
+      } else tokens.push("~");
+    }
+    var pat = tokens.join(" ");
+    return "// Accompagnement généré depuis la tablature de l'exercice\n" +
+      "// Tempo " + bpm + " BPM — le motif boucle automatiquement\n" +
+      "// (1 cycle Strudel = 1 temps ; @n = tenue en temps)\n" +
+      "setcpm(" + bpm + ")\n" +
+      'note("' + pat + '")\n' +
       '  .s("sawtooth")\n' +
-      "  .clip(0.9)\n" +
-      "  .gain(0.8)\n" +
+      "  .cutoff(600)\n" +
+      "  .attack(0.01)\n" +
+      "  .release(0.15)\n" +
+      "  .gain(0.9)\n" +
+      '$: s("bd ~ bd ~").gain(0.35)\n' +
+      '$: s("hh*2").gain(0.12)\n' +
       "// Lancez la lecture dans strudel.cc, puis jouez la tablature par-dessus.";
   }
 
@@ -1452,9 +1630,7 @@
     wireVideoEmbeds($("#main"));
     $all(".tab-play").forEach(function (b) {
       b.addEventListener("click", function () {
-        var cached = TAB_CACHE[b.getAttribute("data-tab")];
-        if (!cached) return;
-        try { playTab(cached.tab, cached.bpm); }
+        try { playTab(b.getAttribute("data-tab")); }
         catch (e) { toast("Lecture impossible : " + e.message); }
       });
     });
