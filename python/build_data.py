@@ -56,6 +56,20 @@ def collect_ressources(weeks):
                     }
                 else:
                     seen[key]["semaines"].append(w["semaine"])
+        for st in (w.get("morceau") or {}).get("songsterr") or []:
+            key = st["url"]
+            if key not in seen:
+                seen[key] = {
+                    "titre": st.get("titre"),
+                    "auteur": "Songsterr (communauté)",
+                    "url": st.get("url"),
+                    "type": "tablature",
+                    "verifie": "Page Songsterr ouverte et vérifiée le 2026-12-16",
+                    "video_id": None,
+                    "semaines": [w["semaine"]],
+                }
+            else:
+                seen[key]["semaines"].append(w["semaine"])
     return sorted(seen.values(), key=lambda r: (r["auteur"] or "").lower())
 
 

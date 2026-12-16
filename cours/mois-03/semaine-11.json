@@ -20,7 +20,14 @@
     "categorie": "A",
     "type": "riff",
     "confiance_tab": "exact-simplifie",
-    "note": "Riff vérifié en ligne (Ultimate-Guitar + BigBassTabs) : fondamentale répétée + note d'approche chromatique en fin de mesure (Si→Do#, Ré→Mi, Fa#→Sol#, Mi→Sol#), avec notes étouffées sur les croches faibles. Version facile : fondamentales en croches seules (exercice 2.1)."
+    "note": "Riff vérifié en ligne (Ultimate-Guitar + BigBassTabs) : fondamentale répétée + note d'approche chromatique en fin de mesure (Si→Do#, Ré→Mi, Fa#→Sol#, Mi→Sol#), avec notes étouffées sur les croches faibles. Version facile : fondamentales en croches seules (exercice 2.1).",
+    "songsterr": [
+      {
+        "nom": "Get Lucky",
+        "titre": "Get Lucky Bass Tab by Daft Punk ft. Pharrell Williams & Nile Rodgers",
+        "url": "https://www.songsterr.com/a/wsa/daft-punk-get-lucky-bass-tab-s381654"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer 16 mesures de croches à 100 BPM et le riff de Get Lucky au meilleur tempo.",
@@ -240,7 +247,7 @@
         "auteur": "Songsterr (communauté)",
         "url": "https://www.songsterr.com/a/wsa/daft-punk-get-lucky-bass-tab-s381654",
         "type": "tablature",
-        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+        "verifie": "Page Songsterr ouverte et vérifiée le 2026-12-16 : « Get Lucky Bass Tab by Daft Punk ft. Pharrell Williams & Nile Rodgers »"
       }
     },
     {

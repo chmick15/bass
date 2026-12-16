@@ -20,7 +20,14 @@
     "categorie": "A",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Grille réelle du morceau vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : Fa#m-Ré-La aux couplets (C#m et Bm au refrain). Ligne de fondamentales + pattern reggae sur Fa#m-Ré-La."
+    "note": "Grille réelle du morceau vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : Fa#m-Ré-La aux couplets (C#m et Bm au refrain). Ligne de fondamentales + pattern reggae sur Fa#m-Ré-La.",
+    "songsterr": [
+      {
+        "nom": "Is This Love",
+        "titre": "Is This Love Bass Tab by Bob Marley and The Wailers",
+        "url": "https://www.songsterr.com/a/wsa/bob-marley-is-this-love-bass-tab-s12614"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer les ligatures à 70 BPM et la ligne reggae d'Is This Love en boucle.",
