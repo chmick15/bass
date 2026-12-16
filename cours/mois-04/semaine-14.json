@@ -20,7 +20,14 @@
     "categorie": "A",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Intro : motif mélodique pédagogique inspiré du riff ; couplets : ligne de fondamentales sur la progression. La ligne exacte sera croisée avec les ressources vérifiées en Phase 5."
+    "note": "Intro : motif mélodique pédagogique inspiré du riff ; couplets : ligne de fondamentales sur la progression. La ligne exacte sera croisée avec les ressources vérifiées en Phase 5.",
+    "songsterr": [
+      {
+        "nom": "Californication",
+        "titre": "Californication Bass Tab by Red Hot Chili Peppers",
+        "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-californication-bass-tab-s439"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer la ligne I-IV-V dans 2 tonalités et l'extrait de Californication.",
@@ -238,7 +245,7 @@
         "auteur": "Songsterr (communauté)",
         "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-californication-bass-tab-s439",
         "type": "tablature",
-        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+        "verifie": "Page Songsterr ouverte et vérifiée le 2026-12-16 : « Californication Bass Tab by Red Hot Chili Peppers »"
       }
     },
     {

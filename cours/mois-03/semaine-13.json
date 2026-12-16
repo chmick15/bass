@@ -15,7 +15,15 @@
     "categorie": "A",
     "type": "reprise",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Semaine de bilan : on rejoue le répertoire acquis, aucun nouveau morceau."
+    "note": "Semaine de bilan : on rejoue le répertoire acquis, aucun nouveau morceau.",
+    "songsterr": [
+      { "nom": "Is This Love", "titre": "Is This Love Bass Tab by Bob Marley and The Wailers", "url": "https://www.songsterr.com/a/wsa/bob-marley-is-this-love-bass-tab-s12614" },
+      { "nom": "Otherside", "titre": "Otherside Bass Tab by Red Hot Chili Peppers", "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-otherside-bass-tab-s23785" },
+      { "nom": "Get Lucky", "titre": "Get Lucky Bass Tab by Daft Punk ft. Pharrell Williams & Nile Rodgers", "url": "https://www.songsterr.com/a/wsa/daft-punk-get-lucky-bass-tab-s381654" },
+      { "nom": "Billie Jean", "titre": "Billie Jean Bass Tab by Michael Jackson", "url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586" },
+      { "nom": "Another One Bites the Dust", "titre": "Another One Bites the Dust Bass Tab by Queen", "url": "https://www.songsterr.com/a/wsa/queen-another-one-bites-the-dust-bass-tab-s371" },
+      { "nom": "Under Pressure", "titre": "Under Pressure Bass Tab by Queen, David Bowie", "url": "https://www.songsterr.com/a/wsa/queen-david-bowie-under-pressure-bass-tab-s17042" }
+    ]
   },
   "bilan": {
     "type": "bilan-mensuel",

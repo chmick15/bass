@@ -20,7 +20,14 @@
     "categorie": "A",
     "type": "riff",
     "confiance_tab": "exact-simplifie",
-    "note": "Notes du riff vérifiées en ligne (Ultimate-Guitar) : Mi-Mi-Mi-Mi | Mi-Mi-Sol-Mi-La, avec La-Sol en fin de phrase de 4 mesures (E-E-E-E | E-E-G-E-A ... A-G), tout sur la corde E (cases 0, 3, 5). Rythme simplifié en croches ; les notes étouffées de l'original seront ajoutées en semaine 10."
+    "note": "Notes du riff vérifiées en ligne (Ultimate-Guitar) : Mi-Mi-Mi-Mi | Mi-Mi-Sol-Mi-La, avec La-Sol en fin de phrase de 4 mesures (E-E-E-E | E-E-G-E-A ... A-G), tout sur la corde E (cases 0, 3, 5). Rythme simplifié en croches ; les notes étouffées de l'original seront ajoutées en semaine 10.",
+    "songsterr": [
+      {
+        "nom": "Another One Bites the Dust",
+        "titre": "Another One Bites the Dust Bass Tab by Queen",
+        "url": "https://www.songsterr.com/a/wsa/queen-another-one-bites-the-dust-bass-tab-s371"
+      }
+    ]
   },
   "bilan": {
     "type": "bilan-mensuel",

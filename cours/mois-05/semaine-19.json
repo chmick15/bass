@@ -20,7 +20,19 @@
     "categorie": "A",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Starlight : progression réelle vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : Si-Do#m-Sol#m-Mi aux couplets, fondamentales pumpées en croches/doubles croches avec note d'approche en fin de mesure. DSMN : extrait simplifié du couplet. Lignes exactes croisées avec les ressources vérifiées."
+    "note": "Starlight : progression réelle vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : Si-Do#m-Sol#m-Mi aux couplets, fondamentales pumpées en croches/doubles croches avec note d'approche en fin de mesure. DSMN : extrait simplifié du couplet. Lignes exactes croisées avec les ressources vérifiées.",
+    "songsterr": [
+      {
+        "nom": "Starlight",
+        "titre": "Starlight Bass Tab by Muse",
+        "url": "https://www.songsterr.com/a/wsa/muse-starlight-bass-tab-s8716"
+      },
+      {
+        "nom": "Don't Stop Me Now",
+        "titre": "Don't Stop Me Now Bass Tab by Queen",
+        "url": "https://www.songsterr.com/a/wsa/queen-dont-stop-me-now-bass-tab-s41082"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff de Starlight à 90 BPM et la question-réponse composée.",
@@ -219,7 +231,7 @@
         "auteur": "Songsterr (communauté)",
         "url": "https://www.songsterr.com/a/wsa/muse-starlight-bass-tab-s8716",
         "type": "tablature",
-        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+        "verifie": "Page Songsterr ouverte et vérifiée le 2026-12-16 : « Starlight Bass Tab by Muse »"
       }
     },
     {

@@ -425,6 +425,13 @@
       html += '<div class="card"><h3>🎵 ' + esc(w.morceau.nom) + "</h3>";
       html += "<p>" + chip("Catégorie " + w.morceau.categorie, "accent") + chip(w.morceau.type) +
         chip(w.morceau.confiance_tab, "blue") + "</p>";
+      if (w.morceau.songsterr && w.morceau.songsterr.length) {
+        html += '<p>🎸 <strong>Tablature interactive avec lecture rythmée (Songsterr, vérifiée) :</strong></p><ul>';
+        w.morceau.songsterr.forEach(function (st) {
+          html += '<li><a href="' + esc(st.url) + '" target="_blank" rel="noopener">' + esc(st.nom) + "</a></li>";
+        });
+        html += "</ul><p class=\"small\">Sur Songsterr, la piste basse est mise en évidence : lecture à tempo réel, tempo ajustable, boucle sur la section travaillée.</p>";
+      }
       if (w.morceau.note) html += "<p>" + esc(w.morceau.note) + "</p></div>";
     }
 

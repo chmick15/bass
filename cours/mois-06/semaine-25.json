@@ -20,7 +20,14 @@
     "categorie": "B",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Riff du refrain vérifié en ligne (Ultimate-Guitar, tab de crono_jd) : Si-Si-Sib ligaturé (corde G, cases 4-3) puis Do#-Ré#, puis marche Fa#-Sol-Fa#-Sol-Sol# finissant sur La# tenu. Le refrain se joue en slap (thumb/pop), les couplets aux doigts. Extrait simplifié, tempo réduit."
+    "note": "Riff du refrain vérifié en ligne (Ultimate-Guitar, tab de crono_jd) : Si-Si-Sib ligaturé (corde G, cases 4-3) puis Do#-Ré#, puis marche Fa#-Sol-Fa#-Sol-Sol# finissant sur La# tenu. Le refrain se joue en slap (thumb/pop), les couplets aux doigts. Extrait simplifié, tempo réduit.",
+    "songsterr": [
+      {
+        "nom": "Virtual Insanity",
+        "titre": "Virtual Insanity Bass Tab by Jamiroquai",
+        "url": "https://www.songsterr.com/a/wsa/jamiroquai-virtual-insanity-bass-tab-s391454"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer la composition finale (8-12 mesures) et Virtual Insanity à 90 BPM.",
@@ -131,7 +138,7 @@
         "auteur": "Songsterr (communauté)",
         "url": "https://www.songsterr.com/a/wsa/jamiroquai-virtual-insanity-bass-tab-s391454",
         "type": "tablature",
-        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+        "verifie": "Page Songsterr ouverte et vérifiée le 2026-12-16 : « Virtual Insanity Bass Tab by Jamiroquai »"
       }
     },
     {

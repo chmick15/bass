@@ -20,7 +20,14 @@
     "categorie": "A",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Ligne vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : la basse joue les fondamentales en CROCHES régulières sur la progression (à l'origine Lab-Fam-Reb-Mib ; transposé ici en La : La-Fa#m-Ré-Mi). Il n'existe pas de riff d'intro mélodique à la basse : la ligne est un va-et-vient régulier de croches, avec de petites liaisons en fin de phrase."
+    "note": "Ligne vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : la basse joue les fondamentales en CROCHES régulières sur la progression (à l'origine Lab-Fam-Reb-Mib ; transposé ici en La : La-Fa#m-Ré-Mi). Il n'existe pas de riff d'intro mélodique à la basse : la ligne est un va-et-vient régulier de croches, avec de petites liaisons en fin de phrase.",
+    "songsterr": [
+      {
+        "nom": "Every Breath You Take",
+        "titre": "Every Breath You Take Bass Tab by The Police",
+        "url": "https://www.songsterr.com/a/wsa/police-every-breath-you-take-bass-tab-s438"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer la ligne personnelle sur grille mineure (de mémoire) et l'extrait d'EBYT.",
@@ -234,7 +241,7 @@
         "auteur": "Songsterr (communauté)",
         "url": "https://www.songsterr.com/a/wsa/police-every-breath-you-take-bass-tab-s438",
         "type": "tablature",
-        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+        "verifie": "Page Songsterr ouverte et vérifiée le 2026-12-16 : « Every Breath You Take Bass Tab by The Police »"
       }
     },
     {
