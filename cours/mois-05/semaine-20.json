@@ -9,7 +9,13 @@
     "Reconnaître une figure rythmique funk à 16es après 2 écoutes",
     "Créer une tension-résolution dans une impro"
   ],
-  "competences_semaine": ["Slap avancé", "Rythme 16es", "Répertoire : Daft Punk", "Oreille : dictée rythmique", "Impro : tension/détente"],
+  "competences_semaine": [
+    "Slap avancé",
+    "Rythme 16es",
+    "Répertoire : Daft Punk",
+    "Oreille : dictée rythmique",
+    "Impro : tension/détente"
+  ],
   "morceau": {
     "nom": "Daft Punk — Lose Yourself to Dance (extrait B)",
     "categorie": "B",
@@ -24,15 +30,32 @@
       "id": "S20-A1",
       "titre": "Double slapping : thumb + pop en 16es",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "8 min", "exercices": "26 min", "enregistrement": "8 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "8 min",
+        "exercices": "26 min",
+        "enregistrement": "8 min"
+      },
       "objectif": "Coordonner thumb et pop en doubles croches (motif T-P-T-T) à 80 BPM.",
       "competence": "Slap : coordination rapide",
       "explication": "Le pattern à 16es du funk combine le thumb et le pop dans un même temps : le motif de base est T-P-T-T (thumb, pop, thumb, thumb). C'est une extension directe du motif T-P-T de S17 : la 4e doubles croche ajoute un nouveau thumb. La clé de la coordination : le pop reste léger (contre-appui), les thumbs portent le groove. Muting permanent du pouce sur la corde suivante et de la paume sur les cordes graves. Anti-tension : si l'avant-bras se crispe, revenir à T-P-T à tempo plus bas.",
       "position_mains": "Main droite : thumb perpendiculaire à la corde E/A, articulation du poignet ; doigts (I-M-A) recroquevillés au-dessus de la corde G pour les pops ; muting : pouce de la main droite reposant sur la corde suivante, paume sur les graves.",
       "echauffement": [
-        { "nom": "Thumb isolé", "contenu": "E0 en noires puis croches à 70 BPM, 2 min.", "duree": "2 min" },
-        { "nom": "T-P-T", "contenu": "Motif S17 à 75 BPM, 2 min.", "duree": "2 min" },
-        { "nom": "Ghost notes", "contenu": "E0-ghost-E0-ghost à 75 BPM, 2 min.", "duree": "2 min" }
+        {
+          "nom": "Thumb isolé",
+          "contenu": "E0 en noires puis croches à 70 BPM, 2 min.",
+          "duree": "2 min"
+        },
+        {
+          "nom": "T-P-T",
+          "contenu": "Motif S17 à 75 BPM, 2 min.",
+          "duree": "2 min"
+        },
+        {
+          "nom": "Ghost notes",
+          "contenu": "E0-ghost-E0-ghost à 75 BPM, 2 min.",
+          "duree": "2 min"
+        }
       ],
       "exercices": [
         {
@@ -41,7 +64,14 @@
           "tablature": "G|--------p-------|  (p = pop léger)\nD|----------------|\nA|----------------|\nE|--T---x-T---x---|  (x = ghost note étouffée)\n   1 e & a 2 e & a  (motif T-P-T-T répété, avec ghosts)",
           "diagramme": "Motif par temps : 1 (T plein) e (ghost) & (T plein) a (ghost). Alternance pleine/ghost = le groove funk.",
           "tempo_depart": 55,
-          "paliers": [55, 60, 65, 70, 75, 80],
+          "paliers": [
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
           "repetitions": "4 mesures × 3",
           "critere_reussite": "4 mesures propres à 80 BPM (critère semaine)."
         },
@@ -51,7 +81,14 @@
           "tablature": "G|--------7-------|--------|--------|--------|\nD|----------------|--------|--5-----|--------|\nA|----------------|--2-----|--------|--------|\nE|--0-x-0-x-------|--------|--------|--0-x-0-|\n   1 e & a         (T-P-T-T répété, fondamentale qui descend)",
           "diagramme": null,
           "tempo_depart": 55,
-          "paliers": [55, 60, 65, 70, 75, 80],
+          "paliers": [
+            55,
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
           "repetitions": "4 mesures × 3",
           "critere_reussite": "4 mesures avec changement de fondamentale à 75 BPM."
         },
@@ -61,17 +98,39 @@
           "tablature": "libre (E, A ou D comme fondamentale)",
           "diagramme": "Boîte à outils : T-P-T-T, ghosts, octave (thumb grave + pop aiguë sur la même note, 12 cases au-dessus).",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75, 80],
+          "paliers": [
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
           "repetitions": "4 prises de 2 mesures",
           "critere_reussite": "1 prise continue sans chute du tempo."
         }
       ],
       "tempo_depart": 55,
-      "paliers_seance": [55, 60, 65, 70, 75, 80],
+      "paliers_seance": [
+        55,
+        60,
+        65,
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Le pop devient plus fort que le thumb (groove déséquilibré)", "solution": "Penser 'thumb fort, pop léger'. Le pop est un accent, pas la colonne vertébrale." },
-        { "erreur": "Tension de l'avant-bras droit", "solution": "STOP : revenir à T-P-T à 55 BPM. Le poignet doit rester libre ; si le bras bloque, c'est que le tempo est trop haut." },
-        { "erreur": "Ghosts trop audibles", "solution": "Réduire l'attaque : les ghosts sont étouffés par la paume AVANT le coup." }
+        {
+          "erreur": "Le pop devient plus fort que le thumb (groove déséquilibré)",
+          "solution": "Penser 'thumb fort, pop léger'. Le pop est un accent, pas la colonne vertébrale."
+        },
+        {
+          "erreur": "Tension de l'avant-bras droit",
+          "solution": "STOP : revenir à T-P-T à 55 BPM. Le poignet doit rester libre ; si le bras bloque, c'est que le tempo est trop haut."
+        },
+        {
+          "erreur": "Ghosts trop audibles",
+          "solution": "Réduire l'attaque : les ghosts sont étouffés par la paume AVANT le coup."
+        }
       ],
       "criteres_reussite": [
         "T-P-T-T à 80 BPM",
@@ -83,20 +142,41 @@
         "normale": "Programme décrit.",
         "difficile": "Ajouter une octave pop sur le temps 4 (motif T-P-T-T + O)."
       },
-      "ressource": { "titre": "BassBuzz — slap lessons", "auteur": "Josh Fossgreen", "url": "https://www.youtube.com/@BassBuzz" }
+      "ressource": {
+        "titre": "TalkingBass — Les 6 rythmes essentiels en doubles-croches",
+        "auteur": "Mark J Smith (TalkingBass)",
+        "url": "https://www.youtube.com/watch?v=P-b0nOrQYGg",
+        "type": "video",
+        "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+        "video_id": "P-b0nOrQYGg",
+        "titre_original": "The 6 Essential 16th Note Rhythms You NEED To Learn!"
+      }
     },
     {
       "id": "S20-A2",
       "titre": "Lose Yourself to Dance (extrait B)",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "morceau": "25 min", "enregistrement": "7 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "morceau": "25 min",
+        "enregistrement": "7 min",
+        "notes": "5 min"
+      },
       "objectif": "Jouer l'extrait de Lose Yourself to Dance avec ghost notes à 95 BPM.",
       "competence": "Répertoire : Daft Punk ; groove 16es",
       "explication": "Daft Punk construit ses lignes sur la répétition hypnotique : une cellule de 1-2 mesures, un groove fantôme (ghost notes) qui donne la pulsation entre les temps. Lose Yourself to Dance (avec Nile Rodgers à la guitare) est un modèle de groove disco-funk moderne. L'extrait travaillé : une cellule de 4 mesures à 16es avec fondamentales tenues + ghost notes de remplissage. Le défi : rester léger et répétitif sans se précipiter.",
       "position_mains": "Fondamentales et octaves sur E et A selon la cellule ; ghost notes étouffées avec la paume.",
       "echauffement": [
-        { "nom": "Ghost 16es", "contenu": "E0-ghost alternés à 80 BPM, 2 min.", "duree": "2 min" },
-        { "nom": "Cellule 4 mesures", "contenu": "L'extrait complet 1 tour lent.", "duree": "6 min" }
+        {
+          "nom": "Ghost 16es",
+          "contenu": "E0-ghost alternés à 80 BPM, 2 min.",
+          "duree": "2 min"
+        },
+        {
+          "nom": "Cellule 4 mesures",
+          "contenu": "L'extrait complet 1 tour lent.",
+          "duree": "6 min"
+        }
       ],
       "exercices": [
         {
@@ -105,7 +185,15 @@
           "tablature": "G|----------------|--------7-------|----------------|----------------|\nD|--------5-------|----------------|--------7-------|--------5-------|\nA|----------------|----------------|----------------|----------------|\nE|--0-x-x-x---0-x-|--0-x-x-x---0-x-|----------------|----------------|\n   1 e & a 2 e & a  (cellule : E0 + octave, ghosts de remplissage)",
           "diagramme": "Structure de la cellule : 2 mesures sur E0 (avec octave D7→G7? non : octave de E0 = E aigu, corde D case 2), puis transposition.",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75, 80, 85, 90, 95],
+          "paliers": [
+            65,
+            70,
+            75,
+            80,
+            85,
+            90,
+            95
+          ],
           "repetitions": "4 tours × 3",
           "critere_reussite": "Cellule propre à 95 BPM (critère semaine)."
         },
@@ -125,16 +213,35 @@
           "tablature": "libre (variation personnelle)",
           "diagramme": null,
           "tempo_depart": 80,
-          "paliers": [80, 85, 90, 95],
+          "paliers": [
+            80,
+            85,
+            90,
+            95
+          ],
           "repetitions": "4 tours × 2 variations",
           "critere_reussite": "2 variations jouées proprement."
         }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75, 80, 85, 90, 95],
+      "paliers_seance": [
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Ghost notes qui brouillent le groove", "solution": "Ghosts plus étouffés (paume fermée) : elles doivent se sentir, pas s'entendre." },
-        { "erreur": "Précipitation sur les 16es (le tempo gonfle)", "solution": "Métronome en noires uniquement : le corps doit maintenir les 16es seul." }
+        {
+          "erreur": "Ghost notes qui brouillent le groove",
+          "solution": "Ghosts plus étouffés (paume fermée) : elles doivent se sentir, pas s'entendre."
+        },
+        {
+          "erreur": "Précipitation sur les 16es (le tempo gonfle)",
+          "solution": "Métronome en noires uniquement : le corps doit maintenir les 16es seul."
+        }
       ],
       "criteres_reussite": [
         "Cellule à 95 BPM",
@@ -146,18 +253,35 @@
         "normale": "Programme décrit.",
         "difficile": "Ajouter le pattern slap T-P-T-T de la séance 1 sur la cellule à 85 BPM."
       },
-      "ressource": { "titre": "Songsterr — Lose Yourself to Dance", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+      "ressource": {
+        "titre": "Songsterr — Lose Yourself to Dance (Daft Punk), tablature de basse",
+        "auteur": "Songsterr (communauté)",
+        "url": "https://www.songsterr.com/a/wsa/daft-punk-lose-yourself-to-dance-bass-tab-s382153",
+        "type": "tablature",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S20-A3",
       "titre": "Dictée rythmique 4 (16es) + théorie tension/détente",
       "duree_min": 45,
-      "repartition": { "echauffement": "5 min", "dictée": "20 min", "theorie": "15 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "5 min",
+        "dictée": "20 min",
+        "theorie": "15 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Reconnaître une figure rythmique à 16es après 2 écoutes ; comprendre tension/détente.",
       "competence": "Oreille : dictée rythmique avancée ; théorie",
       "explication": "Niveau de la dictée : figures à 16es simples (4 doubles croches, croche+2 doubles, 2 doubles+croche, double pointée). Méthode inchangée : 2 écoutes par exercice, transcrire la figure, vérifier. Théorie : la tension est ce qui pousse l'auditeur vers la suite (une note instable, un rythme suspendu, un silence en attente) ; la détente est le retour au stable (fondamentale, temps fort, accord de tonique). Toute musique fonctionne sur ce balancement ; le bassiste le contrôle en choisissant ses notes de fin de phrase et ses accents.",
       "position_mains": "Normale.",
-      "echauffement": [ { "nom": "Cellule LYTD", "contenu": "1 tour à 90 BPM.", "duree": "5 min" } ],
+      "echauffement": [
+        {
+          "nom": "Cellule LYTD",
+          "contenu": "1 tour à 90 BPM.",
+          "duree": "5 min"
+        }
+      ],
       "exercices": [
         {
           "nom": "3.1 — Dictée rythmique 4",
@@ -165,7 +289,10 @@
           "tablature": "Corrigé des 8 figures (à révéler après la dictée) :\n  1. 1 e & a (4 doubles croches)\n  2. 1 - & a (croche + 2 doubles)\n  3. 1 e - - (double croche seule)\n  4. 1 - - a (dernière double seule)\n  5. 1 e & - | - - & a (2 temps)\n  6. - e & - | 1 - & a\n  7. 1 e - a | - e & -\n  8. - e & a | 1 - - a",
           "diagramme": "Système de transcription : chaque temps s'écrit sur 4 cases (1 e & a) ; les cases remplies = notes, vides = silences.",
           "tempo_depart": 70,
-          "paliers": [70, 80],
+          "paliers": [
+            70,
+            80
+          ],
           "repetitions": "8 figures × 2 écoutes",
           "critere_reussite": "6/8 figures correctes (critère semaine)."
         },
@@ -175,7 +302,11 @@
           "tablature": "G|----------------|--------4-------|  (fin sur 3ce = tension)\nD|--------5-------|----------------|\nA|----------------|----------------|\nE|--0-----0-------|--0-------------|\n   1 2 3 4         1 2 3 4",
           "diagramme": "Échelle de tension : fondamentale = détente max ; 3ce/6te = tension moyenne ; 2de/4te/7me = tension forte (notes d'approche).",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "8 phrases",
           "critere_reussite": "Entendre la différence de stabilité entre les 2 fins."
         },
@@ -191,10 +322,19 @@
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 80],
+      "paliers_seance": [
+        70,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Confusion croche / double croche à l'écoute", "solution": "Comparer : une croche dure 2 doubles croches. Chanter 'ta-ta' (croches) vs 'ta-fa-ta-fa' (doubles) pour ancrer." },
-        { "erreur": "Tension trop faible (toutes les fins sur R)", "solution": "Oser finir sur la 3ce : l'oreille apprend en écoutant le résultat." }
+        {
+          "erreur": "Confusion croche / double croche à l'écoute",
+          "solution": "Comparer : une croche dure 2 doubles croches. Chanter 'ta-ta' (croches) vs 'ta-fa-ta-fa' (doubles) pour ancrer."
+        },
+        {
+          "erreur": "Tension trop faible (toutes les fins sur R)",
+          "solution": "Oser finir sur la 3ce : l'oreille apprend en écoutant le résultat."
+        }
       ],
       "criteres_reussite": [
         "6/8 figures dictées",
@@ -206,20 +346,38 @@
         "normale": "Programme décrit.",
         "difficile": "Dictée de figures de 2 mesures + imiter chaque figure sur le manche après transcription."
       },
-      "ressource": { "titre": "The Rhythm Trainer", "auteur": "John Blank", "url": "https://www.therhythmtrainer.com/" }
+      "ressource": {
+        "titre": "The Rhythm Trainer — entraîneur rythmique en ligne",
+        "auteur": "The Rhythm Trainer",
+        "url": "https://www.therhythmtrainer.com/",
+        "type": "outil",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S20-A4",
       "titre": "Impro : tension-détente et question-réponse",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "impro": "30 min", "enregistrement": "12 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "impro": "30 min",
+        "enregistrement": "12 min"
+      },
       "objectif": "Structurer une impro de 4 phrases avec tension-détente sur 2 backings de styles différents.",
       "competence": "Improvisation guidée",
       "explication": "On combine les 2 outils des séances précédentes : le phrasé 2+2 (S19) et la tension/détente (S20). Plan d'impro en 4 phrases : phrase 1 = question fin ouverte ; phrase 2 = réponse fermée ; phrase 3 = question plus tendue (notes d'approche, rythme plus dense) ; phrase 4 = réponse définitive (fondamentale tenue + vibrato). Cette architecture donne un SENS à l'improvisation : elle devient un récit.",
       "position_mains": "Pentatonique + notes d'approche ; vibrato sur les fins.",
       "echauffement": [
-        { "nom": "Phrases 2+2", "contenu": "Le modèle de S19 à 70 BPM, 2 tours.", "duree": "4 min" },
-        { "nom": "Cellule LYTD", "contenu": "1 tour à 90 BPM.", "duree": "4 min" }
+        {
+          "nom": "Phrases 2+2",
+          "contenu": "Le modèle de S19 à 70 BPM, 2 tours.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Cellule LYTD",
+          "contenu": "1 tour à 90 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -228,7 +386,11 @@
           "tablature": "libre",
           "diagramme": "Plan : P1 question (fin 3ce/5te) | P2 réponse (fin R) | P3 question tendue (approches, 16es) | P4 réponse finale (R + vibrato).",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "3 prises",
           "critere_reussite": "1 prise où les 4 phrases se distinguent."
         },
@@ -254,10 +416,20 @@
         }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75],
+      "paliers_seance": [
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Impro qui déborde du plan (phrases qui s'allongent)", "solution": "Compter les mesures à voix haute pendant les 2 premières prises : le cadre devient instinctif." },
-        { "erreur": "Toutes les phrases au même niveau d'énergie", "solution": "Jouer P3 plus dense (16es, approches) et P4 plus calme : la dynamique crée le récit." }
+        {
+          "erreur": "Impro qui déborde du plan (phrases qui s'allongent)",
+          "solution": "Compter les mesures à voix haute pendant les 2 premières prises : le cadre devient instinctif."
+        },
+        {
+          "erreur": "Toutes les phrases au même niveau d'énergie",
+          "solution": "Jouer P3 plus dense (16es, approches) et P4 plus calme : la dynamique crée le récit."
+        }
       ],
       "criteres_reussite": [
         "Plan Q-R-Q-R audible sur 2 styles",
@@ -275,22 +447,70 @@
       "id": "S20-F",
       "titre": "Séance facultative — Consolidation",
       "duree_min": 40,
-      "repartition": { "reprise": "20 min", "slap": "10 min", "ecoute": "10 min" },
+      "repartition": {
+        "reprise": "20 min",
+        "slap": "10 min",
+        "ecoute": "10 min"
+      },
       "objectif": "Atteindre les critères manquants ; consolider le slap 16es.",
       "competence": "Consolidation",
       "explication": "Reprise ciblée + 10 min de slap lent (T-P-T-T à 60-70 BPM) pour ancrer la coordination sans tension.",
       "position_mains": "Attention particulière à la détente de la main droite.",
-      "echauffement": [ { "nom": "Cellule LYTD", "contenu": "1 tour à 85 BPM.", "duree": "4 min" } ],
+      "echauffement": [
+        {
+          "nom": "Cellule LYTD",
+          "contenu": "1 tour à 85 BPM.",
+          "duree": "4 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
-        { "nom": "F.2 — Slap lent", "description": "T-P-T-T à 60 BPM, 3 blocs de 2 min avec 1 min de pause.", "tablature": "exercice 1.1", "diagramme": null, "tempo_depart": 60, "paliers": [60, 65, 70], "repetitions": "3 blocs", "critere_reussite": "Coordination régulière sans tension." }
+        {
+          "nom": "F.1 — Reprise ciblée",
+          "description": "Exercice manquant, 3 blocs.",
+          "tablature": "selon le besoin",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [],
+          "repetitions": "3",
+          "critere_reussite": "Critère atteint."
+        },
+        {
+          "nom": "F.2 — Slap lent",
+          "description": "T-P-T-T à 60 BPM, 3 blocs de 2 min avec 1 min de pause.",
+          "tablature": "exercice 1.1",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [
+            60,
+            65,
+            70
+          ],
+          "repetitions": "3 blocs",
+          "critere_reussite": "Coordination régulière sans tension."
+        }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
-      "erreurs_frequentes": [ { "erreur": "Grinder le slap en cas de tension", "solution": "Moins de temps, plus de pauses : la coordination se construit au repos." } ],
-      "criteres_reussite": [ "Critères manquants atteints", "Slap 16es confortable à 65-70 BPM" ],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Grinder le slap en cas de tension",
+          "solution": "Moins de temps, plus de pauses : la coordination se construit au repos."
+        }
+      ],
+      "criteres_reussite": [
+        "Critères manquants atteints",
+        "Slap 16es confortable à 65-70 BPM"
+      ],
       "application": "Consigner le tempo de confort du slap T-P-T-T.",
-      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Slap T-P-T-T à 75 BPM si confortable." },
+      "variantes": {
+        "facile": "F.1 seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Slap T-P-T-T à 75 BPM si confortable."
+      },
       "ressource": null
     }
   ],

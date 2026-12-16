@@ -8,7 +8,11 @@
     "Jouer un groove slap libre à 70 BPM",
     "Valider les objectifs du mois 5 et établir le bilan"
   ],
-  "competences_semaine": ["Consolidation", "Évaluation", "Bilan"],
+  "competences_semaine": [
+    "Consolidation",
+    "Évaluation",
+    "Bilan"
+  ],
   "morceau": {
     "nom": "Daft Punk — Around the World (riff à 100 BPM)",
     "categorie": "A",
@@ -20,11 +24,31 @@
     "mois": 5,
     "titre": "Bilan du mois 5",
     "tests": [
-      { "nom": "Test 1 — Slap T-P-T-T", "contenu": "Jouer le motif T-P-T-T avec ghosts à tempo max confortable (palier 80). Critère : 4 mesures propres.", "critere": "Tempo consigné" },
-      { "nom": "Test 2 — Shuffle blues", "contenu": "Shuffle à 90 BPM + grille 12 mesures à 80 BPM.", "critere": "Grille sans perdre le compte" },
-      { "nom": "Test 3 — Oreille : tonalité", "contenu": "Identifier la tonalité de 2 backing tracks (méthode S19).", "critere": "2/2 correctes" },
-      { "nom": "Test 4 — Répertoire", "contenu": "Starlight à 90 BPM, Lovely Day à 80 BPM, cellule Lose Yourself to Dance à 95 BPM.", "critere": "3 lignes jouées" },
-      { "nom": "Test 5 — Composition", "contenu": "Rejouer la question-réponse de S19 enregistrée.", "critere": "Dialogue audible" }
+      {
+        "nom": "Test 1 — Slap T-P-T-T",
+        "contenu": "Jouer le motif T-P-T-T avec ghosts à tempo max confortable (palier 80). Critère : 4 mesures propres.",
+        "critere": "Tempo consigné"
+      },
+      {
+        "nom": "Test 2 — Shuffle blues",
+        "contenu": "Shuffle à 90 BPM + grille 12 mesures à 80 BPM.",
+        "critere": "Grille sans perdre le compte"
+      },
+      {
+        "nom": "Test 3 — Oreille : tonalité",
+        "contenu": "Identifier la tonalité de 2 backing tracks (méthode S19).",
+        "critere": "2/2 correctes"
+      },
+      {
+        "nom": "Test 4 — Répertoire",
+        "contenu": "Starlight à 90 BPM, Lovely Day à 80 BPM, cellule Lose Yourself to Dance à 95 BPM.",
+        "critere": "3 lignes jouées"
+      },
+      {
+        "nom": "Test 5 — Composition",
+        "contenu": "Rejouer la question-réponse de S19 enregistrée.",
+        "critere": "Dialogue audible"
+      }
     ],
     "comparaison": "Comparer avec le bilan du mois 4 : tempos du slap, qualité du shuffle, rapidité d'identification de tonalité."
   },
@@ -34,15 +58,31 @@
       "id": "S22-A1",
       "titre": "Récapitulatif technique : slap et rythmes",
       "duree_min": 50,
-      "repartition": { "echauffement": "10 min", "tests": "30 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "10 min",
+        "tests": "30 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Valider les acquis techniques : slap T-P-T-T, shuffle, disco.",
       "competence": "Consolidation et évaluation",
       "explication": "Séance de mesure : on rejoue les exercices-clés du mois à tempo maximum confortable (pas de tension). Le principe : enregistrer chaque test, noter le tempo réel atteint, comparer avec les tempos cibles.",
       "position_mains": "Normale ; attention à la détente (les tests sous tension sont faussés).",
       "echauffement": [
-        { "nom": "Slap lent", "contenu": "T-P-T à 60 BPM, 2 min.", "duree": "2 min" },
-        { "nom": "Shuffle", "contenu": "2 mesures à 80 BPM.", "duree": "4 min" },
-        { "nom": "Ghost notes", "contenu": "Cellule LYTD à 85 BPM, 1 tour.", "duree": "4 min" }
+        {
+          "nom": "Slap lent",
+          "contenu": "T-P-T à 60 BPM, 2 min.",
+          "duree": "2 min"
+        },
+        {
+          "nom": "Shuffle",
+          "contenu": "2 mesures à 80 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Ghost notes",
+          "contenu": "Cellule LYTD à 85 BPM, 1 tour.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -51,7 +91,13 @@
           "tablature": "exercice 1.1 de S20",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75, 80],
+          "paliers": [
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
           "repetitions": "1 test",
           "critere_reussite": "4 mesures propres au tempo max (consigné)."
         },
@@ -61,7 +107,9 @@
           "tablature": "grille de S21",
           "diagramme": null,
           "tempo_depart": 80,
-          "paliers": [80],
+          "paliers": [
+            80
+          ],
           "repetitions": "1 tour + 1 chorus",
           "critere_reussite": "12 mesures sans perdre le compte."
         },
@@ -71,15 +119,27 @@
           "tablature": "cellule de S20",
           "diagramme": null,
           "tempo_depart": 95,
-          "paliers": [95],
+          "paliers": [
+            95
+          ],
           "repetitions": "1 tour",
           "critere_reussite": "Tour propre à 95 BPM."
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75, 80, 95],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75,
+        80,
+        95
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Se figer avant de jouer (tension de test)", "solution": "Respirer, relâcher les épaules, jouer 2 mesures d'échauffement avant chaque test." }
+        {
+          "erreur": "Se figer avant de jouer (tension de test)",
+          "solution": "Respirer, relâcher les épaules, jouer 2 mesures d'échauffement avant chaque test."
+        }
       ],
       "criteres_reussite": [
         "3 tests enregistrés",
@@ -97,14 +157,26 @@
       "id": "S22-A2",
       "titre": "Répertoire : retour sur le mois 5",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "reprise": "30 min", "enregistrement": "7 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "reprise": "30 min",
+        "enregistrement": "7 min"
+      },
       "objectif": "Rejouer les 3 extraits du mois (Starlight, Lovely Day, Lose Yourself to Dance) à leurs tempos cibles.",
       "competence": "Répertoire ; mémorisation",
       "explication": "Le retour sur le répertoire consolide la mémoire musculaire. On rejoue chaque extrait 2 fois : 1 fois au tempo cible, 1 fois en le jouant 'musicalement' (vibrato, dynamiques, respiration). L'objectif n'est pas la perfection technique mais la stabilité : la ligne doit être jouable de mémoire, sans hésitation sur les notes.",
       "position_mains": "Normale.",
       "echauffement": [
-        { "nom": "Pentatoniques", "contenu": "Em et Am, 1 aller-retour chacun.", "duree": "4 min" },
-        { "nom": "Tenues", "contenu": "4 tenues de 2 temps avec vibrato.", "duree": "4 min" }
+        {
+          "nom": "Pentatoniques",
+          "contenu": "Em et Am, 1 aller-retour chacun.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Tenues",
+          "contenu": "4 tenues de 2 temps avec vibrato.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -113,7 +185,9 @@
           "tablature": "ligne de S19",
           "diagramme": null,
           "tempo_depart": 90,
-          "paliers": [90],
+          "paliers": [
+            90
+          ],
           "repetitions": "2 tours",
           "critere_reussite": "2 tours de mémoire sans hésitation."
         },
@@ -123,7 +197,9 @@
           "tablature": "ligne de S21",
           "diagramme": null,
           "tempo_depart": 80,
-          "paliers": [80],
+          "paliers": [
+            80
+          ],
           "repetitions": "2 tours",
           "critere_reussite": "2 tours avec les ornements audibles."
         },
@@ -133,15 +209,24 @@
           "tablature": "cellule de S20",
           "diagramme": null,
           "tempo_depart": 95,
-          "paliers": [95],
+          "paliers": [
+            95
+          ],
           "repetitions": "2 tours",
           "critere_reussite": "2 tours avec 1 variation personnelle."
         }
       ],
       "tempo_depart": 80,
-      "paliers_seance": [80, 90, 95],
+      "paliers_seance": [
+        80,
+        90,
+        95
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Lire les tablatures au lieu de jouer de mémoire", "solution": "Fermer le fichier après 1 tour de rappel : la mémoire musculaire se consolide sans support." }
+        {
+          "erreur": "Lire les tablatures au lieu de jouer de mémoire",
+          "solution": "Fermer le fichier après 1 tour de rappel : la mémoire musculaire se consolide sans support."
+        }
       ],
       "criteres_reussite": [
         "3 extraits joués de mémoire à leurs tempos cibles"
@@ -158,12 +243,23 @@
       "id": "S22-A3",
       "titre": "Around the World à 100 + bilan oreille",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "morceau": "16 min", "tests_oreille": "18 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "morceau": "16 min",
+        "tests_oreille": "18 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Jouer le riff d'Around the World à 100 BPM ; valider l'identification de tonalité.",
       "competence": "Répertoire ; oreille",
       "explication": "Around the World est l'exemple parfait de la répétition hypnotique de Daft Punk : le même riff, joué en boucle, avec des variations d'intensité. Le monter à 100 BPM valide l'endurance du groove. En parallèle, le test d'oreille mesure le réflexe de tonalité construit en S19.",
       "position_mains": "Riff déjà connu ; position normale.",
-      "echauffement": [ { "nom": "Riff lent", "contenu": "Around the World à 85 BPM, 1 tour.", "duree": "6 min" } ],
+      "echauffement": [
+        {
+          "nom": "Riff lent",
+          "contenu": "Around the World à 85 BPM, 1 tour.",
+          "duree": "6 min"
+        }
+      ],
       "exercices": [
         {
           "nom": "3.1 — Around the World à 100",
@@ -171,7 +267,9 @@
           "tablature": "riff de S18 (déjà travaillé)",
           "diagramme": null,
           "tempo_depart": 100,
-          "paliers": [100],
+          "paliers": [
+            100
+          ],
           "repetitions": "4 tours",
           "critere_reussite": "4 tours sans chute du tempo."
         },
@@ -197,9 +295,14 @@
         }
       ],
       "tempo_depart": 100,
-      "paliers_seance": [100],
+      "paliers_seance": [
+        100
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Tonalité cherchée trop vite", "solution": "Chanter d'abord : la voix trouve plus vite que les doigts." }
+        {
+          "erreur": "Tonalité cherchée trop vite",
+          "solution": "Chanter d'abord : la voix trouve plus vite que les doigts."
+        }
       ],
       "criteres_reussite": [
         "Riff à 100 BPM sur 4 tours",
@@ -211,18 +314,34 @@
         "normale": "Programme décrit.",
         "difficile": "Tonalité de 3 backings + intervalles joués au manche après identification."
       },
-      "ressource": { "titre": "teoria.com — intervalles", "auteur": "teoria.com", "url": "https://www.teoria.com/" }
+      "ressource": {
+        "titre": "teoria — Interval Ear Training : reconnaissance d'intervalles",
+        "auteur": "José Rodríguez Alvira",
+        "url": "https://www.teoria.com/en/exercises/ie.php",
+        "type": "exercice",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S22-A4",
       "titre": "Bilan du mois 5",
       "duree_min": 50,
-      "repartition": { "reprise": "15 min", "bilan": "25 min", "plan": "10 min" },
+      "repartition": {
+        "reprise": "15 min",
+        "bilan": "25 min",
+        "plan": "10 min"
+      },
       "objectif": "Établir le bilan mesurable du mois 5 et planifier le mois 6.",
       "competence": "Évaluation ; auto-régulation",
       "explication": "Le bilan compare les tempos et résultats aux tests de la séance 1, au bilan du mois 4 et au bilan initial. On identifie : les acquis solides, les points à consolider, les objectifs du mois 6 (disco/latin, tumbao, composition libre, bilan final). Le bilan ne juge pas : il mesure et oriente.",
       "position_mains": "Libre.",
-      "echauffement": [ { "nom": "Choix libre", "contenu": "Extrait préféré du mois, 1 tour.", "duree": "5 min" } ],
+      "echauffement": [
+        {
+          "nom": "Choix libre",
+          "contenu": "Extrait préféré du mois, 1 tour.",
+          "duree": "5 min"
+        }
+      ],
       "exercices": [
         {
           "nom": "4.1 — Tableau de bilan",
@@ -258,7 +377,10 @@
       "tempo_depart": null,
       "paliers_seance": [],
       "erreurs_frequentes": [
-        { "erreur": "Bilan uniquement technique (ignorer l'oreille, la composition)", "solution": "Utiliser le tableau qui couvre les 5 axes : technique, rythme, oreille, répertoire, création." }
+        {
+          "erreur": "Bilan uniquement technique (ignorer l'oreille, la composition)",
+          "solution": "Utiliser le tableau qui couvre les 5 axes : technique, rythme, oreille, répertoire, création."
+        }
       ],
       "criteres_reussite": [
         "Tableau de bilan complet",
@@ -277,22 +399,73 @@
       "id": "S22-F",
       "titre": "Séance facultative — Groove slap libre",
       "duree_min": 40,
-      "repartition": { "slap": "20 min", "impro": "15 min", "notes": "5 min" },
+      "repartition": {
+        "slap": "20 min",
+        "impro": "15 min",
+        "notes": "5 min"
+      },
       "objectif": "Jouer un groove slap libre à 70-85 BPM et enregistrer.",
       "competence": "Slap ; improvisation",
       "explication": "Session libre : choisir une fondamentale, construire un groove slap de 4 mesures avec T-P-T-T, ghosts et octaves, puis l'enregistrer. C'est la 'démonstration slap' du mois, à conserver pour le bilan final.",
       "position_mains": "Attention à la détente : le groove libre doit rester confortable.",
-      "echauffement": [ { "nom": "Slap lent", "contenu": "T-P-T-T à 60 BPM, 2 min.", "duree": "4 min" } ],
+      "echauffement": [
+        {
+          "nom": "Slap lent",
+          "contenu": "T-P-T-T à 60 BPM, 2 min.",
+          "duree": "4 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Construction du groove", "description": "Construire un groove slap de 4 mesures : fondamentale + ghosts + 1 octave, à 65 BPM.", "tablature": "libre", "diagramme": null, "tempo_depart": 65, "paliers": [65, 70, 75, 80, 85], "repetitions": "4 tours", "critere_reussite": "Groove construit et stable." },
-        { "nom": "F.2 — Enregistrement", "description": "Enregistrer le groove au meilleur tempo (70-85 BPM).", "tablature": null, "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "2 prises", "critere_reussite": "Enregistrement archivé : 'Groove slap S22'." }
+        {
+          "nom": "F.1 — Construction du groove",
+          "description": "Construire un groove slap de 4 mesures : fondamentale + ghosts + 1 octave, à 65 BPM.",
+          "tablature": "libre",
+          "diagramme": null,
+          "tempo_depart": 65,
+          "paliers": [
+            65,
+            70,
+            75,
+            80,
+            85
+          ],
+          "repetitions": "4 tours",
+          "critere_reussite": "Groove construit et stable."
+        },
+        {
+          "nom": "F.2 — Enregistrement",
+          "description": "Enregistrer le groove au meilleur tempo (70-85 BPM).",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 prises",
+          "critere_reussite": "Enregistrement archivé : 'Groove slap S22'."
+        }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75, 80, 85],
-      "erreurs_frequentes": [ { "erreur": "Groove trop chargé (trop d'octaves)", "solution": "Limite : 1 octave par mesure. Le pouce reste la colonne vertébrale." } ],
-      "criteres_reussite": [ "Groove slap enregistré à 70+ BPM" ],
+      "paliers_seance": [
+        65,
+        70,
+        75,
+        80,
+        85
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Groove trop chargé (trop d'octaves)",
+          "solution": "Limite : 1 octave par mesure. Le pouce reste la colonne vertébrale."
+        }
+      ],
+      "criteres_reussite": [
+        "Groove slap enregistré à 70+ BPM"
+      ],
       "application": "Enregistrement de référence pour le bilan final.",
-      "variantes": { "facile": "Groove à 60 BPM.", "normale": "Programme décrit.", "difficile": "Groove de 8 mesures avec 2 variations de fin de phrase." },
+      "variantes": {
+        "facile": "Groove à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Groove de 8 mesures avec 2 variations de fin de phrase."
+      },
       "ressource": null
     }
   ],

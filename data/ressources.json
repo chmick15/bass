@@ -1,204 +1,654 @@
 {
   "ressources": [
     {
-      "titre": "StudyBass — Get Started: Playing the Bass (section technique main droite)",
+      "titre": "StudyBass — Plucking : jeu aux doigts main droite",
       "auteur": "Andrew Pouska",
-      "url": "https://www.studybass.com/",
+      "url": "https://www.studybass.com/lessons/bass-technique/plucking/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
-        1,
-        1,
-        2,
-        2,
-        5,
-        7,
-        10,
-        12,
-        14,
-        15,
-        19,
-        21,
-        23,
-        24
+        1
       ]
     },
     {
-      "titre": "Bass Jam Tracks — latin",
-      "auteur": "Bass Jam Tracks",
-      "url": "https://www.youtube.com/@BassJamTracks",
+      "titre": "StudyBass — Study Guide (parcours structuré)",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/study-guide/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
-        23,
-        24
+        1
       ]
     },
     {
-      "titre": "Bassless Backing Tracks — blues",
-      "auteur": "Bassless Backing Tracks",
-      "url": "https://www.youtube.com/@BasslessBackingTracks",
+      "titre": "StudyBass — Fretting : technique main gauche",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/lessons/bass-technique/fretting/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        2
+      ]
+    },
+    {
+      "titre": "StudyBass — Open-String Muting : étouffé des cordes à vide",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/lessons/bass-technique/open-string-muting/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        2
+      ]
+    },
+    {
+      "titre": "StudyBass — La gamme pentatonique mineure sur une octave",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/lessons/bass-scales/one-octave-minor-pentatonic-scale/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        5
+      ]
+    },
+    {
+      "titre": "StudyBass — Basic Intervals : les intervalles de base",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/lessons/intervals/basic-intervals/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        7
+      ]
+    },
+    {
+      "titre": "StudyBass — Hammer-ons et pull-offs combinés",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/lessons/bass-technique/combining-hammer-ons-and-pull-offs/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        12
+      ]
+    },
+    {
+      "titre": "StudyBass — La triade majeure sur une octave",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/lessons/bass-chord-patterns/one-octave-major-triad/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        14
+      ]
+    },
+    {
+      "titre": "StudyBass — Analyser des progressions d'accords diatoniques",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/lessons/harmony/analyzing-diatonic-chord-progressions/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        15
+      ]
+    },
+    {
+      "titre": "StudyBass — La forme blues 12 mesures",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/lessons/blues-bass/the-12-bar-blues-form/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
         21
       ]
     },
     {
-      "titre": "Berklee PULSE — Rhythm Trainer",
-      "auteur": "Berklee College of Music",
-      "url": "https://pulse.berklee.edu/content/tools/rhythmTrainer/index.html",
+      "titre": "StudyBass — Reading Standard Notation : lecture en partition",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/lessons/reading-music/reading-standard-notation/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
-        9
+        24
       ]
     },
     {
-      "titre": "BassBuzz — How to Slap Bass (7 Stupidly Simple Steps)",
-      "auteur": "Josh Fossgreen",
-      "url": "https://www.youtube.com/watch?v=UfdG9gsAGlI",
-      "semaines": [
-        8
-      ]
-    },
-    {
-      "titre": "BassBuzz — Slap & Pop : Bad vs Good Technique",
-      "auteur": "Josh Fossgreen",
-      "url": "https://www.youtube.com/watch?v=600EIdfoHgM",
-      "semaines": [
-        17
-      ]
-    },
-    {
-      "titre": "BassBuzz — slap lessons",
-      "auteur": "Josh Fossgreen",
-      "url": "https://www.youtube.com/@BassBuzz",
-      "semaines": [
-        20
-      ]
-    },
-    {
-      "titre": "teoria.com — Exercises : Melodic Direction",
-      "auteur": "José Rodríguez Alvira",
-      "url": "https://www.teoria.com/",
-      "semaines": [
-        2,
-        5,
-        7,
-        10,
-        12,
-        15,
-        22
-      ]
-    },
-    {
-      "titre": "Thomann — Slap Bass Lesson : Beginner Slap & Pop Technique",
-      "auteur": "Julia (Thomann)",
-      "url": "https://www.youtube.com/watch?v=ZihTfk2vYYI",
-      "semaines": [
-        16
-      ]
-    },
-    {
-      "titre": "Become A Bassist — 5 Disco Bass Lines (endurance main droite)",
-      "auteur": "Luke",
+      "titre": "Become a Bassist — 5 lignes de basse disco (travail main droite)",
+      "auteur": "Become a Bassist",
       "url": "https://becomeabassist.com/disco-bass-lines/",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
         11
       ]
     },
     {
-      "titre": "TalkingBass — Chromatic Technique Building Exercises for Bass",
-      "auteur": "Mark J Smith",
+      "titre": "Berklee PULSE — Rhythm Trainer gratuit",
+      "auteur": "Berklee College of Music",
+      "url": "https://pulse.berklee.edu/content/tools/rhythmTrainer/index.html",
+      "type": "outil",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        9
+      ]
+    },
+    {
+      "titre": "Dan Hawkins — Another One Bites the Dust : tutoriel basse débutant",
+      "auteur": "Dan Hawkins",
+      "url": "https://www.youtube.com/watch?v=0heTANdrRr8",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "0heTANdrRr8",
+      "semaines": [
+        3
+      ]
+    },
+    {
+      "titre": "Dan Hawkins — 8 lignes de basse en mode dorien",
+      "auteur": "Dan Hawkins",
+      "url": "https://www.youtube.com/watch?v=-tcOPXK1lPs",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "-tcOPXK1lPs",
+      "semaines": [
+        23
+      ]
+    },
+    {
+      "titre": "Fuzzville — Bassless Shuffle Blues backing track (avec tab)",
+      "auteur": "Fuzzville",
+      "url": "https://www.youtube.com/watch?v=gYCWqEv8prs",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "gYCWqEv8prs",
+      "semaines": [
+        21
+      ]
+    },
+    {
+      "titre": "Jack Marcin Wisniewski — Backing track salsa tumbao en Sol majeur",
+      "auteur": "Jack Marcin Wisniewski",
+      "url": "https://www.youtube.com/watch?v=V3yuBPaPeKw",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "V3yuBPaPeKw",
+      "semaines": [
+        23,
+        24
+      ]
+    },
+    {
+      "titre": "BassBuzz — Débuter le slap en 7 étapes simples",
+      "auteur": "Josh Fossgreen (BassBuzz)",
+      "url": "https://www.youtube.com/watch?v=UfdG9gsAGlI",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "UfdG9gsAGlI",
+      "semaines": [
+        8
+      ]
+    },
+    {
+      "titre": "BassBuzz — Slap & pop : mauvaise vs bonne technique",
+      "auteur": "Josh Fossgreen (BassBuzz)",
+      "url": "https://www.youtube.com/watch?v=600EIdfoHgM",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "600EIdfoHgM",
+      "semaines": [
+        17
+      ]
+    },
+    {
+      "titre": "teoria — Dictée mélodique (exercice en ligne)",
+      "auteur": "José Rodríguez Alvira",
+      "url": "https://www.teoria.com/en/exercises/md.php",
+      "type": "exercice",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        2
+      ]
+    },
+    {
+      "titre": "teoria — Référence : gammes pentatoniques",
+      "auteur": "José Rodríguez Alvira",
+      "url": "https://www.teoria.com/en/reference/o-p/penta.php",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        5
+      ]
+    },
+    {
+      "titre": "teoria — Interval Ear Training : reconnaissance d'intervalles",
+      "auteur": "José Rodríguez Alvira",
+      "url": "https://www.teoria.com/en/exercises/ie.php",
+      "type": "exercice",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        7,
+        22
+      ]
+    },
+    {
+      "titre": "teoria — Tutoriel : les accords (triades)",
+      "auteur": "José Rodríguez Alvira",
+      "url": "https://www.teoria.com/en/tutorials/chords/index.php",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        10
+      ]
+    },
+    {
+      "titre": "teoria — Triad Ear Training : reconnaissance de triades",
+      "auteur": "José Rodríguez Alvira",
+      "url": "https://www.teoria.com/en/exercises/c3e.php",
+      "type": "exercice",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        12
+      ]
+    },
+    {
+      "titre": "teoria — Lecture : les armures (key signatures)",
+      "auteur": "José Rodríguez Alvira",
+      "url": "https://www.teoria.com/en/tutorials/reading/15-ks.php",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        15
+      ]
+    },
+    {
+      "titre": "TalkingBass — Exercices chromatiques de technique",
+      "auteur": "Mark J Smith (TalkingBass)",
       "url": "https://www.talkingbass.net/bass-technique-chromatic-exercises/",
+      "type": "page",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
       "semaines": [
         3,
         18
       ]
     },
     {
-      "titre": "TalkingBass — Position Shifting (leçons gratuites)",
-      "auteur": "Mark J Smith",
-      "url": "https://www.talkingbass.net/",
+      "titre": "TalkingBass — Déplacements de position sur le manche",
+      "auteur": "Mark J Smith (TalkingBass)",
+      "url": "https://www.talkingbass.net/bass-technique-position-shifts/",
+      "type": "page",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
       "semaines": [
         7
       ]
     },
     {
-      "titre": "TalkingBass — Create Killer Chromatic Bass Fills Like A Pro!",
-      "auteur": "Mark J Smith",
+      "titre": "TalkingBass — Créer des fills chromatiques de basse",
+      "auteur": "Mark J Smith (TalkingBass)",
       "url": "https://www.talkingbass.net/create-killer-chromatic-bass-fills-like-pro/",
+      "type": "page",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
       "semaines": [
         16
       ]
     },
     {
-      "titre": "Musicca — Métronome en ligne (interface en français)",
+      "titre": "TalkingBass — Les 6 rythmes essentiels en doubles-croches",
+      "auteur": "Mark J Smith (TalkingBass)",
+      "url": "https://www.youtube.com/watch?v=P-b0nOrQYGg",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "P-b0nOrQYGg",
+      "semaines": [
+        20
+      ]
+    },
+    {
+      "titre": "MarloweDK — Le vibrato à la basse",
+      "auteur": "MarloweDK",
+      "url": "https://www.youtube.com/watch?v=2rmRgkL8hPg",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "2rmRgkL8hPg",
+      "semaines": [
+        19
+      ]
+    },
+    {
+      "titre": "Musicca — Métronome en ligne",
       "auteur": "Musicca",
       "url": "https://www.musicca.com/fr/metronome",
+      "type": "outil",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
         1
       ]
     },
     {
-      "titre": "Musicca — Exercices d'oreille (en français)",
+      "titre": "Musicca — Exercices d'intervalles (entraînement de l'oreille)",
       "auteur": "Musicca",
-      "url": "https://www.musicca.com/fr/exercices-oreille",
+      "url": "https://www.musicca.com/fr/exercices/intervalles",
+      "type": "exercice",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
         1,
         4
       ]
     },
     {
-      "titre": "Musicca — Exercices : tonalités et gammes (FR)",
+      "titre": "Musicca — Exercices : les gammes",
       "auteur": "Musicca",
-      "url": "https://www.musicca.com/fr/exercices",
+      "url": "https://www.musicca.com/fr/exercices/les-gammes",
+      "type": "exercice",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
         11
       ]
     },
     {
-      "titre": "Open Music Theory — Blues",
-      "auteur": "Open Music Theory",
-      "url": "https://openmusictheory.github.io/",
-      "semaines": [
-        21,
-        25
-      ]
-    },
-    {
-      "titre": "Quist — backing tracks (pour jouer la composition)",
-      "auteur": "Quist",
-      "url": "https://www.youtube.com/channel/UCEXDaXzYhqYdLCQ3Ce7U2Og",
-      "semaines": [
-        5,
-        14,
-        17,
-        19
-      ]
-    },
-    {
-      "titre": "musictheory.net — The Staff, Clefs, and Ledger Lines",
-      "auteur": "Ricci Adams",
+      "titre": "musictheory.net — Leçon 10 : la portée, les clés et les lignes supplémentaires",
+      "auteur": "musictheory.net",
       "url": "https://www.musictheory.net/lessons/10",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
         3
       ]
     },
     {
-      "titre": "musictheory.net — Note Duration",
-      "auteur": "Ricci Adams",
+      "titre": "musictheory.net — Leçon 11 : durée des notes",
+      "auteur": "musictheory.net",
       "url": "https://www.musictheory.net/lessons/11",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
-        6,
-        18
+        6
       ]
     },
     {
-      "titre": "musictheory.net — Lessons (intervalles, degrés)",
-      "auteur": "Ricci Adams",
-      "url": "https://www.musictheory.net/lessons",
+      "titre": "musictheory.net — Leçon 31 : intervalles spécifiques",
+      "auteur": "musictheory.net",
+      "url": "https://www.musictheory.net/lessons/31",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        10
+      ]
+    },
+    {
+      "titre": "musictheory.net — Leçon 30 : accords diatoniques",
+      "auteur": "musictheory.net",
+      "url": "https://www.musictheory.net/lessons/30",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
         14
       ]
     },
     {
-      "titre": "The Rhythm Trainer (soutien)",
+      "titre": "Open Music Theory — La progression blues",
+      "auteur": "Open Music Theory",
+      "url": "https://openmusictheory.github.io/popRockHarmony-blues",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        21
+      ]
+    },
+    {
+      "titre": "Open Music Theory — Les formes dans la musique pop/rock",
+      "auteur": "Open Music Theory",
+      "url": "https://openmusictheory.github.io/popRockForm-containers",
+      "type": "page",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
+      "semaines": [
+        25
+      ]
+    },
+    {
+      "titre": "Quist — Backing track blues en Ré mineur",
+      "auteur": "Quist",
+      "url": "https://www.youtube.com/watch?v=zXGE7u59eP0",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "zXGE7u59eP0",
+      "semaines": [
+        14
+      ]
+    },
+    {
+      "titre": "Quist — Jazz Funk Backing Track (D Dorian)",
+      "auteur": "Quist",
+      "url": "https://www.youtube.com/watch?v=UuRjSlEpa5c",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "UuRjSlEpa5c",
+      "semaines": [
+        17
+      ]
+    },
+    {
+      "titre": "Quist — E Minor Dusty Groove (backing track)",
+      "auteur": "Quist",
+      "url": "https://www.youtube.com/watch?v=FjOkOudrvWM",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "FjOkOudrvWM",
+      "semaines": [
+        19
+      ]
+    },
+    {
+      "titre": "Samurai Jam Tracks — Backing track funk en La mineur",
+      "auteur": "Samurai Jam Tracks",
+      "url": "https://www.youtube.com/watch?v=myWN5ycM1NA",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "myWN5ycM1NA",
+      "semaines": [
+        5
+      ]
+    },
+    {
+      "titre": "Songsterr — Billie Jean (Michael Jackson), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        6
+      ]
+    },
+    {
+      "titre": "Songsterr — Under Pressure (Queen), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/queen-under-pressure-bass-tab-s17042",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        9
+      ]
+    },
+    {
+      "titre": "Songsterr — Otherside (Red Hot Chili Peppers), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-otherside-bass-tab-s23785",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        10
+      ]
+    },
+    {
+      "titre": "Songsterr — Get Lucky (Daft Punk), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/daft-punk-get-lucky-bass-tab-s381654",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        11
+      ]
+    },
+    {
+      "titre": "Songsterr — Is This Love (Bob Marley), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/bob-marley-and-the-wailers-is-this-love-bass-tab-s12614",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        12
+      ]
+    },
+    {
+      "titre": "Songsterr — Californication (Red Hot Chili Peppers), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-californication-bass-tab-s439",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        14
+      ]
+    },
+    {
+      "titre": "Songsterr — Every Breath You Take (The Police), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/police-every-breath-you-take-bass-tab-s438",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        15
+      ]
+    },
+    {
+      "titre": "Songsterr — Superstition (Stevie Wonder), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/stevie-wonder-superstition-bass-tab-s29553",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        16
+      ]
+    },
+    {
+      "titre": "Songsterr — Can't Stop (Red Hot Chili Peppers), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-cant-stop-bass-tab-s12",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        18
+      ]
+    },
+    {
+      "titre": "Songsterr — Starlight (Muse), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/muse-starlight-bass-tab-s8716",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        19
+      ]
+    },
+    {
+      "titre": "Songsterr — Lose Yourself to Dance (Daft Punk), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/daft-punk-lose-yourself-to-dance-bass-tab-s382153",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        20
+      ]
+    },
+    {
+      "titre": "Songsterr — Lovely Day (Bill Withers), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/bill-withers-lovely-day-bass-tab-s498002",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        21
+      ]
+    },
+    {
+      "titre": "Songsterr — Good Times (Chic), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/chic-good-times-bass-tab-s4942",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        23
+      ]
+    },
+    {
+      "titre": "Songsterr — Hysteria (Muse), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/muse-hysteria-bass-tab-s11430",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        24
+      ]
+    },
+    {
+      "titre": "Songsterr — Virtual Insanity (Jamiroquai), tablature de basse",
+      "auteur": "Songsterr (communauté)",
+      "url": "https://www.songsterr.com/a/wsa/jamiroquai-virtual-insanity-bass-tab-s391454",
+      "type": "tablature",
+      "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement",
+      "video_id": null,
+      "semaines": [
+        25
+      ]
+    },
+    {
+      "titre": "The Rhythm Trainer — entraîneur rythmique en ligne",
       "auteur": "The Rhythm Trainer",
       "url": "https://www.therhythmtrainer.com/",
+      "type": "outil",
+      "verifie": "HTTP 200 vérifié le 2026-12-16",
+      "video_id": null,
       "semaines": [
         6,
         9,
@@ -206,42 +656,25 @@
       ]
     },
     {
-      "titre": "Tutoriel Seven Nation Army avec TAB (vérifié Phase 1)",
-      "auteur": "YouTube",
-      "url": "https://www.youtube.com/watch?v=0heTANdrRr8",
+      "titre": "Thomann — Slap & pop : technique pour débutants",
+      "auteur": "Thomann",
+      "url": "https://www.youtube.com/watch?v=ZihTfk2vYYI",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "ZihTfk2vYYI",
       "semaines": [
-        3,
-        6
+        16
       ]
     },
     {
-      "titre": "Tutoriel Another One Bites the Dust avec TAB (vérifié)",
-      "auteur": "YouTube",
+      "titre": "Tom's Place of Bass — Another One Bites the Dust : tutoriel basse",
+      "auteur": "Tom's Place of Bass",
       "url": "https://www.youtube.com/watch?v=-y0DL8Rwx4w",
+      "type": "video",
+      "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+      "video_id": "-y0DL8Rwx4w",
       "semaines": [
         8
-      ]
-    },
-    {
-      "titre": "Tutoriels Billie Jean (basse) — ressources vérifiées",
-      "auteur": "YouTube / Songsterr",
-      "url": "https://www.songsterr.com/",
-      "semaines": [
-        5,
-        9,
-        10,
-        11,
-        12,
-        14,
-        15,
-        16,
-        18,
-        19,
-        20,
-        21,
-        23,
-        24,
-        25
       ]
     }
   ]

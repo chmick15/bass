@@ -493,3 +493,24 @@ label.field { display: block; font-size: 13px; font-weight: 600; color: var(--in
   .content { padding: 20px 16px 70px; }
   .topbar-progress { display: none; }
 }
+
+/* Ressources externes : statut de vérification et lecteur vidéo au clic */
+.res-verifie {
+  font-size: 0.78rem;
+  color: var(--muted, #6b675e);
+  margin-top: 4px;
+}
+.video-embed {
+  margin-top: 10px;
+}
+.video-embed iframe {
+  display: block;
+  max-width: 100%;
+  border: 0;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+.video-embed.loaded .video-load { display: none; }
+.video-load {
+  margin-top: 4px;
+}

@@ -9,7 +9,12 @@
     "Reconnaître et reproduire des rythmes avec contretemps (dictée n°2 : 7/10)",
     "Comprendre la mesure et le chiffre indicateur"
   ],
-  "competences_semaine": ["Rythme : contretemps", "Synchronisation mains", "Oreille : dictée rythmique 2", "Théorie : mesure, chiffre indicateur"],
+  "competences_semaine": [
+    "Rythme : contretemps",
+    "Synchronisation mains",
+    "Oreille : dictée rythmique 2",
+    "Théorie : mesure, chiffre indicateur"
+  ],
   "morceau": {
     "nom": "Queen & David Bowie — Under Pressure (riff)",
     "categorie": "A",
@@ -24,14 +29,28 @@
       "id": "S09-A1",
       "titre": "Le contretemps : jouer entre les clics",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "10 min", "exercices": "22 min", "application": "5 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "10 min",
+        "exercices": "22 min",
+        "application": "5 min",
+        "notes": "5 min"
+      },
       "objectif": "Attaquer proprement sur les contretemps ('et'), en gardant le pouls interne sur les temps.",
       "competence": "Rythme : contretemps ; synchronisation",
       "explication": "Le contretemps est l'attaque placée ENTRE les temps : sur les 'et'. C'est là que se cache la plupart des grooves (le funk vit sur les contretemps). La difficulté : quand on ne joue pas sur les temps, on perd facilement le pouls. Solution : le corps garde le temps (pied qui frappe chaque temps, comptage à voix haute) pendant que les mains jouent uniquement les 'et'. On commence par l'exercice roi : jouer UNIQUEMENT les 'et' pendant 4 mesures, en comptant '1-2-3-4' à voix haute — on entend les temps sans les jouer.",
       "position_mains": "Normale. Le muting prend une importance nouvelle : les temps non joués doivent rester silencieux (étouffement paume + doigts).",
       "echauffement": [
-        { "nom": "Retour aux acquis", "contenu": "Pentatonique aller-retour à 85 BPM.", "duree": "4 min" },
-        { "nom": "ABTD", "contenu": "1 boucle à 70 BPM.", "duree": "4 min" }
+        {
+          "nom": "Retour aux acquis",
+          "contenu": "Pentatonique aller-retour à 85 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "ABTD",
+          "contenu": "1 boucle à 70 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -40,7 +59,12 @@
           "tablature": "G|--------|\nD|--------|\nA|--0-0-0-|\nE|--------|\n   1 & 2 & 3 & 4 &  (notes sur les '&' uniquement)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "8 mesures × 3 paliers",
           "critere_reussite": "8 mesures où seuls les 'et' sonnent, à 75 BPM, pouls du pied maintenu."
         },
@@ -50,7 +74,12 @@
           "tablature": "G|--------|\nD|--------|\nA|--0-0-0-|\nE|--0-----|\n   1 2 3 4  (notes sur 1, et2, 3, et4)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "8 mesures × 3 paliers",
           "critere_reussite": "8 mesures régulières à 75 BPM."
         },
@@ -60,17 +89,36 @@
           "tablature": "G|--------|--------|\nD|--------|--------|\nA|--0-0-0-|--0-0-0-|\nE|--0-0-0-|--------|\n   1 2 3 4  1 & 2 & 3 & 4 &  (mesure 1 : noires ; mesure 2 : contretemps)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "4 alternances × 2",
           "critere_reussite": "4 alternances complètes sans dérapage à 70 BPM."
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Les contretemps dérivent progressivement vers les temps", "solution": "Compter à voix haute SANS exception ; si ça dérive encore, ralentir de 10 BPM et frapper le pied sur les temps." },
-        { "erreur": "Résonance parasite sur les temps non joués", "solution": "Étouffement renforcé : paume posée près du chevalet en continu pendant les passages de contretemps." },
-        { "erreur": "Tension des épaules en se concentrant", "solution": "Pause 30 s, secouer les épaules, reprendre 5 BPM plus lent." }
+        {
+          "erreur": "Les contretemps dérivent progressivement vers les temps",
+          "solution": "Compter à voix haute SANS exception ; si ça dérive encore, ralentir de 10 BPM et frapper le pied sur les temps."
+        },
+        {
+          "erreur": "Résonance parasite sur les temps non joués",
+          "solution": "Étouffement renforcé : paume posée près du chevalet en continu pendant les passages de contretemps."
+        },
+        {
+          "erreur": "Tension des épaules en se concentrant",
+          "solution": "Pause 30 s, secouer les épaules, reprendre 5 BPM plus lent."
+        }
       ],
       "criteres_reussite": [
         "8 mesures de contretemps purs à 75 BPM",
@@ -82,20 +130,40 @@
         "normale": "Programme décrit.",
         "difficile": "Alternance noires/contretemps à 80 BPM + notes fantômes sur les temps silencieux."
       },
-      "ressource": { "titre": "The Rhythm Trainer (soutien contretemps)", "auteur": "The Rhythm Trainer", "url": "https://www.therhythmtrainer.com/" }
+      "ressource": {
+        "titre": "The Rhythm Trainer — entraîneur rythmique en ligne",
+        "auteur": "The Rhythm Trainer",
+        "url": "https://www.therhythmtrainer.com/",
+        "type": "outil",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S09-A2",
       "titre": "Under Pressure : le riff",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "exercices": "20 min",
+        "morceau": "7 min",
+        "enregistrement": "3 min"
+      },
       "objectif": "Jouer le riff simplifié d'Under Pressure à 75 BPM, avec son motif répété et son chromatinisme.",
       "competence": "Répertoire : riff iconique ; motif répété",
       "explication": "Le riff d'Under Pressure est une leçon de répétition : un motif court, répété à l'identique, avec une pointe de chromatinisme (le Do# qui tire vers le haut). Le rythme réel alterne notes tenues et attaques groupées ; la version pédagogique simplifie les groupes mais garde l'identité : Ré... Ré... Ré... Ré-Do#... L'important est la PLACE du motif : il commence sur le temps 1 et respire exactement pareil à chaque répétition.",
       "position_mains": "Ré = corde D à vide ou corde A case 5 ; Do# = corde A case 4 (ou corde E case 9). Version recommandée : Ré à vide (corde D), Do# corde A case 4 avec l'index. Main droite : alternance i-m, étouffements précis.",
       "echauffement": [
-        { "nom": "Contretemps", "contenu": "Exercice 1.2 à 75 BPM.", "duree": "4 min" },
-        { "nom": "Notes du riff", "contenu": "Jouer D puis C# alternés, 8 fois, en nommant.", "duree": "4 min" }
+        {
+          "nom": "Contretemps",
+          "contenu": "Exercice 1.2 à 75 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Notes du riff",
+          "contenu": "Jouer D puis C# alternés, 8 fois, en nommant.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -104,7 +172,12 @@
           "tablature": "G|----------------|\nD|--0---0---0-0---|\nA|------------4-4-|\nE|----------------|\n   1 2 3 4 1 2 3 4  (version pédagogique : Ré... Ré... Ré... Ré-Do#)",
           "diagramme": "Positions : Ré = corde D à vide ; Do# = corde A case 4 (index). Alternative : tout sur la corde A (Ré = case 5, Do# = case 4).",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "8 répétitions × 3",
           "critere_reussite": "8 répétitions identiques à 75 BPM."
         },
@@ -114,7 +187,12 @@
           "tablature": "G|----------------|----------------|----------------|----------------|\nD|--0---0---0-0---|--0---0---0-0---|--0---0---0-0---|--0---0---0-0---|\nA|------------4-4-|------------4-4-|------------4-4-|------------4-4-|\nE|----------------|----------------|----------------|----------------|\n   1 2 3 4 1 2 3 4  ×4",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "Boucle de 4 mesures × 3",
           "critere_reussite": "Boucle propre à 75 BPM."
         },
@@ -130,11 +208,25 @@
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Le groupe Ré-Do# final se précipite", "solution": "Jouer le groupe isolé 12 fois au métronome (exercice 2.1, mesures 3-4) avant de reboucler." },
-        { "erreur": "Perdre le temps 1 après 2 mesures de boucle", "solution": "Marquer le temps 1 du pied ET de la voix, sans exception." },
-        { "erreur": "Do# joué trop faible (note 'sous' le Ré)", "solution": "Le Do# doit avoir le même volume : vérifier les 4 attaques du motif sur un enregistrement." }
+        {
+          "erreur": "Le groupe Ré-Do# final se précipite",
+          "solution": "Jouer le groupe isolé 12 fois au métronome (exercice 2.1, mesures 3-4) avant de reboucler."
+        },
+        {
+          "erreur": "Perdre le temps 1 après 2 mesures de boucle",
+          "solution": "Marquer le temps 1 du pied ET de la voix, sans exception."
+        },
+        {
+          "erreur": "Do# joué trop faible (note 'sous' le Ré)",
+          "solution": "Le Do# doit avoir le même volume : vérifier les 4 attaques du motif sur un enregistrement."
+        }
       ],
       "criteres_reussite": [
         "Boucle de 4 mesures à 75 BPM",
@@ -146,20 +238,39 @@
         "normale": "Programme décrit.",
         "difficile": "Boucle à 80 BPM + jouer les silences du motif en notes étouffées."
       },
-      "ressource": { "titre": "Songsterr — Under Pressure (basse, consultation gratuite)", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+      "ressource": {
+        "titre": "Songsterr — Under Pressure (Queen), tablature de basse",
+        "auteur": "Songsterr (communauté)",
+        "url": "https://www.songsterr.com/a/wsa/queen-under-pressure-bass-tab-s17042",
+        "type": "tablature",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S09-A3",
       "titre": "Dictée rythmique n°2 + théorie de la mesure",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "diction": "20 min", "theorie": "14 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "diction": "20 min",
+        "theorie": "14 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Reproduire des rythmes avec contretemps (7/10) ; comprendre mesure, chiffre indicateur et blanche.",
       "competence": "Oreille : dictée 2 ; théorie : mesure",
       "explication": "La dictée n°2 ajoute les contretemps aux noires, croches, silences et pointés. Méthode inchangée : écouter en battant le pouls, frapper sur les cuisses, puis jouer. Théorie : la mesure est la 'case' qui regroupe les temps (ici 4 temps) ; le chiffre indicateur (4/4) se lit : '4 temps par mesure, la noire vaut 1 temps'. La blanche vaut 2 temps — elle apparaît dans les dictées du jour.",
       "position_mains": "Normale.",
       "echauffement": [
-        { "nom": "Alternances rythmiques", "contenu": "Exercice 1.3 à 70 BPM.", "duree": "3 min" },
-        { "nom": "Riff UP", "contenu": "1 boucle à 70 BPM.", "duree": "3 min" }
+        {
+          "nom": "Alternances rythmiques",
+          "contenu": "Exercice 1.3 à 70 BPM.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Riff UP",
+          "contenu": "1 boucle à 70 BPM.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -194,10 +305,19 @@
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 75],
+      "paliers_seance": [
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Dictées avec contretemps ratées systématiquement", "solution": "Reprendre l'exercice 1.1 (contretemps purs) 5 minutes, puis relancer les dictées : le défaut est presque toujours la perte du pouls." },
-        { "erreur": "Blanche confondue avec 2 noires à l'écoute", "solution": "Écouter l'ATTAQUE : la blanche n'a qu'une attaque ; deux noires en ont deux." }
+        {
+          "erreur": "Dictées avec contretemps ratées systématiquement",
+          "solution": "Reprendre l'exercice 1.1 (contretemps purs) 5 minutes, puis relancer les dictées : le défaut est presque toujours la perte du pouls."
+        },
+        {
+          "erreur": "Blanche confondue avec 2 noires à l'écoute",
+          "solution": "Écouter l'ATTAQUE : la blanche n'a qu'une attaque ; deux noires en ont deux."
+        }
       ],
       "criteres_reussite": [
         "7/10 dictées",
@@ -209,20 +329,39 @@
         "normale": "Programme décrit.",
         "difficile": "Dictées de 2 mesures avec contretemps et pointés."
       },
-      "ressource": { "titre": "Berklee PULSE — Rhythm Trainer", "auteur": "Berklee College of Music", "url": "https://pulse.berklee.edu/content/tools/rhythmTrainer/index.html" }
+      "ressource": {
+        "titre": "Berklee PULSE — Rhythm Trainer gratuit",
+        "auteur": "Berklee College of Music",
+        "url": "https://pulse.berklee.edu/content/tools/rhythmTrainer/index.html",
+        "type": "outil",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S09-A4",
       "titre": "Composition : modifier la syncope",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "composition": "25 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Créer 2 variations syncopées d'un riff connu et les enregistrer ; compléter l'enregistrement hebdo.",
       "competence": "Composition : syncope et variation",
       "explication": "La syncope = déplacer une attaque sur un contretemps. Recette du jour sur le riff d'UP : 1) déplacer la dernière note du motif sur le 'et' de 4 ; 2) avancer la 2e note d'un demi-temps. Après chaque essai, le même jugement : le motif reste-t-il reconnaissable ? La syncope réussie donne du 'swing' au riff sans le casser.",
       "position_mains": "Normale.",
       "echauffement": [
-        { "nom": "Riff UP", "contenu": "2 boucles à 70 BPM.", "duree": "4 min" },
-        { "nom": "Contretemps", "contenu": "Exercice 1.1 à 75 BPM.", "duree": "4 min" }
+        {
+          "nom": "Riff UP",
+          "contenu": "2 boucles à 70 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Contretemps",
+          "contenu": "Exercice 1.1 à 75 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -231,7 +370,11 @@
           "tablature": "G|----------------|\nD|--0---0---0-----|\nA|------------4-4-|\nE|----------------|\n   1 2 3 4 1 2 3 4  (dernière attaque sur 'et4' au lieu du temps 4)",
           "diagramme": null,
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "Boucle × 4",
           "critere_reussite": "Variation jouée en boucle, reconnaissable."
         },
@@ -241,7 +384,11 @@
           "tablature": "G|----------------|\nD|--0-----0-0-----|\nA|------------4-4-|\nE|----------------|\n   1 2 3 4 1 2 3 4  (2e attaque sur 'et2')",
           "diagramme": null,
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "Boucle × 4",
           "critere_reussite": "2 syncopes distinctes jouées et comparées à voix haute."
         },
@@ -251,16 +398,29 @@
           "tablature": "à remplir par l'élève",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75],
+          "paliers": [
+            70,
+            75
+          ],
           "repetitions": "2 prises",
           "critere_reussite": "Version personnelle enregistrée et archivée."
         }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75],
+      "paliers_seance": [
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Syncope qui désynchronise la boucle", "solution": "La boucle doit toujours faire le même nombre de temps : déplacer une note ne change pas la durée totale." },
-        { "erreur": "Syncope trop faible pour s'entendre", "solution": "Jouer la note syncopée légèrement plus appuyée : la syncope doit s'entendre." }
+        {
+          "erreur": "Syncope qui désynchronise la boucle",
+          "solution": "La boucle doit toujours faire le même nombre de temps : déplacer une note ne change pas la durée totale."
+        },
+        {
+          "erreur": "Syncope trop faible pour s'entendre",
+          "solution": "Jouer la note syncopée légèrement plus appuyée : la syncope doit s'entendre."
+        }
       ],
       "criteres_reussite": [
         "2 syncopes jouées et comparées",
@@ -278,22 +438,66 @@
       "id": "S09-F",
       "titre": "Séance facultative — Consolidation",
       "duree_min": 40,
-      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "25 min",
+        "ecoute": "10 min",
+        "notes": "5 min"
+      },
       "objectif": "Atteindre les critères manquants ; consolider les contretemps.",
       "competence": "Consolidation",
       "explication": "Reprise ciblée habituelle + révision du thumb (5 minutes maximum, sans tension) si le bilan M2 l'avait pointé.",
       "position_mains": "Normale.",
-      "echauffement": [ { "nom": "Contretemps purs", "contenu": "Exercice 1.1 à 70 BPM, 4 mesures.", "duree": "4 min" } ],
+      "echauffement": [
+        {
+          "nom": "Contretemps purs",
+          "contenu": "Exercice 1.1 à 70 BPM, 4 mesures.",
+          "duree": "4 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs progressifs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
-        { "nom": "F.2 — Thumb de révision", "description": "5 minutes de thumb cordes à vide à 55 BPM, focus relâchement. Skip si tension signalée au bilan.", "tablature": "G|--------|\nD|--------|\nA|--0-0-0-|\nE|--------|\n   1 & 2 & 3 & 4 &", "diagramme": null, "tempo_depart": 55, "paliers": [], "repetitions": "4 mesures", "critere_reussite": "Zéro tension, régularité maintenue." }
+        {
+          "nom": "F.1 — Reprise ciblée",
+          "description": "Exercice manquant, 3 blocs progressifs.",
+          "tablature": "selon le besoin",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [],
+          "repetitions": "3",
+          "critere_reussite": "Critère atteint."
+        },
+        {
+          "nom": "F.2 — Thumb de révision",
+          "description": "5 minutes de thumb cordes à vide à 55 BPM, focus relâchement. Skip si tension signalée au bilan.",
+          "tablature": "G|--------|\nD|--------|\nA|--0-0-0-|\nE|--------|\n   1 & 2 & 3 & 4 &",
+          "diagramme": null,
+          "tempo_depart": 55,
+          "paliers": [],
+          "repetitions": "4 mesures",
+          "critere_reussite": "Zéro tension, régularité maintenue."
+        }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
-      "erreurs_frequentes": [ { "erreur": "Ajouter du contenu nouveau en séance facultative", "solution": "Jamais : la séance F consolide, elle n'introduit pas." } ],
-      "criteres_reussite": [ "Critères manquants atteints", "Consolidation du pouls interne" ],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Ajouter du contenu nouveau en séance facultative",
+          "solution": "Jamais : la séance F consolide, elle n'introduit pas."
+        }
+      ],
+      "criteres_reussite": [
+        "Critères manquants atteints",
+        "Consolidation du pouls interne"
+      ],
       "application": "Consigner les tempos de la semaine.",
-      "variantes": { "facile": "F.1 uniquement.", "normale": "Programme décrit.", "difficile": "Alternance noires/contretemps à 80 BPM." },
+      "variantes": {
+        "facile": "F.1 uniquement.",
+        "normale": "Programme décrit.",
+        "difficile": "Alternance noires/contretemps à 80 BPM."
+      },
       "ressource": null
     }
   ],

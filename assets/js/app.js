@@ -317,9 +317,15 @@
     }
 
     if (s.ressource && s.ressource.url) {
-      html += '<div class="info-box"><div class="box-title">Ressource externe (connexion requise, optionnel)</div>' +
-        '<a href="' + esc(s.ressource.url) + '" target="_blank" rel="noopener">' + esc(s.ressource.titre) + "</a>" +
-        (s.ressource.auteur ? " — " + esc(s.ressource.auteur) : "") + "</div>";
+      var res = s.ressource;
+      var resBody = "<a href='" + esc(res.url) + "' target='_blank' rel='noopener'>" + esc(res.titre) + "</a>" +
+        (res.auteur ? " — " + esc(res.auteur) : "");
+      if (res.type) resBody += " <span class='chip'>" + esc(RES_TYPE[res.type] || res.type) + "</span>";
+      if (res.verifie) resBody += "<div class='res-verifie'>" + esc(res.verifie) + "</div>";
+      if (res.type === "video" && res.video_id) {
+        resBody += renderVideoEmbed(res.video_id, res.titre);
+      }
+      html += '<div class="info-box"><div class="box-title">Ressource externe (connexion requise, optionnel)</div>' + resBody + "</div>";
     }
 
     html += '<label class="field">Mes notes personnelles sur cette séance</label>' +
@@ -511,6 +517,32 @@
     return html;
   }
 
+  var RES_TYPE = { page: "page web", video: "vidéo", outil: "outil en ligne", exercice: "exercice", tablature: "tablature" };
+
+  function renderVideoEmbed(videoId, titre) {
+    var wrap = document.createElement("div");
+    wrap.className = "video-embed";
+    var btn = document.createElement("button");
+    btn.className = "btn video-load";
+    btn.type = "button";
+    btn.textContent = "▶ Charger la vidéo ( connexion Internet requise )";
+    btn.setAttribute("aria-label", "Charger la vidéo : " + (titre || "YouTube"));
+    var host = document.createElement("div");
+    btn.addEventListener("click", function () {
+      var iframe = document.createElement("iframe");
+      iframe.width = "560"; iframe.height = "315"; iframe.loading = "lazy";
+      iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(videoId);
+      iframe.title = titre || "Vidéo YouTube";
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+      host.innerHTML = "";
+      host.appendChild(iframe);
+      wrap.classList.add("loaded");
+    });
+    wrap.appendChild(btn); wrap.appendChild(host);
+    return wrap.outerHTML;
+  }
+
   function renderRessources() {
     var html = "<h1>Bibliothèque de ressources</h1>" +
       "<p class='subtitle'>Ressources externes référencées dans les séances. Connexion Internet requise pour les consulter — jamais obligatoires pour suivre la formation.</p>";
@@ -524,7 +556,10 @@
       html += '<div class="card"><h3>' + esc(a) + "</h3>";
       byAuthor[a].forEach(function (r) {
         html += "<p><a href='" + esc(r.url) + "' target='_blank' rel='noopener'>" + esc(r.titre) + "</a>" +
-          " <span class='chip'>semaines " + r.semaines.join(", ") + "</span></p>";
+          " <span class='chip'>" + esc(RES_TYPE[r.type] || r.type || "") + "</span>" +
+          " <span class='chip'>semaines " + r.semaines.join(", ") + "</span>";
+        if (r.verifie) html += "<div class='res-verifie'>" + esc(r.verifie) + "</div>";
+        html += "</p>";
       });
       html += "</div>";
     });

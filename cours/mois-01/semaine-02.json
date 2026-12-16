@@ -9,7 +9,12 @@
     "Distinguer à l'oreille un mouvement mélodique montant et descendant",
     "Modifier le rythme d'un motif donné (seconde étape de composition)"
   ],
-  "competences_semaine": ["Placement main gauche", "Doigtés 1-2-3-4", "Rythme : silences", "Oreille : mouvement mélodique"],
+  "competences_semaine": [
+    "Placement main gauche",
+    "Doigtés 1-2-3-4",
+    "Rythme : silences",
+    "Oreille : mouvement mélodique"
+  ],
   "morceau": {
     "nom": "Riff original R2 (cordes E et A)",
     "categorie": "A",
@@ -24,15 +29,33 @@
       "id": "S02-A1",
       "titre": "Les notes de la corde E et de la corde A",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "10 min", "exercices": "22 min", "application": "5 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "10 min",
+        "exercices": "22 min",
+        "application": "5 min",
+        "notes": "5 min"
+      },
       "objectif": "Fretter proprement les notes des cordes E et A, cases 1 à 5, avec les bons doigts (1-2-3-4) et une pression minimale.",
       "competence": "Main gauche : placement, doigtés, pression",
       "explication": "Chaque case du manche = un demi-ton. En partant de la corde à vide : case 1 = un demi-ton plus haut, case 2 = un ton, etc. Sur la corde E : case 1 = F, case 3 = G, case 5 = A (cases 2 et 4 n'ont pas de nom simple : F#, G#). Sur la corde A : case 1 = A#, case 3 = B, case 5 = C. La règle du doigté : la case 1 se joue avec l'index (doigt 1), la 2 avec le majeur (2), la 3 avec l'annulaire (3), la 4 avec l'auriculaire (4). On appelle cela 'un doigt par case'. La pression nécessaire est faible : la note parle dès que le doigt appuie juste derrière la barrette de la case, pas au milieu.",
       "position_mains": "Main gauche : pouce derrière le manche, à hauteur du majeur, jamais au-dessus du manche. Les doigts s'arquent au-dessus des cordes (comme une araignée) pour éviter de toucher les cordes voisines. Chaque doigt reste au-dessus de 'sa' case. Main droite : alternance i-m inchangée.",
       "echauffement": [
-        { "nom": "Alternance à vide", "contenu": "Corde E puis A à vide, 2 mesures chacun, à 65 BPM.", "duree": "3 min" },
-        { "nom": "Pression-test", "contenu": "Fretter la case 3 de la corde E avec l'annulaire : jouer, relâcher la pression jusqu'à ce que le son devienne étouffé, réappuyer juste ce qu'il faut. 5 fois.", "duree": "3 min" },
-        { "nom": "Étirement doux", "contenu": "Sans la basse : écarter et refermer les doigts de la main gauche 10 fois, lentement.", "duree": "2 min" }
+        {
+          "nom": "Alternance à vide",
+          "contenu": "Corde E puis A à vide, 2 mesures chacun, à 65 BPM.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Pression-test",
+          "contenu": "Fretter la case 3 de la corde E avec l'annulaire : jouer, relâcher la pression jusqu'à ce que le son devienne étouffé, réappuyer juste ce qu'il faut. 5 fois.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Étirement doux",
+          "contenu": "Sans la basse : écarter et refermer les doigts de la main gauche 10 fois, lentement.",
+          "duree": "2 min"
+        }
       ],
       "exercices": [
         {
@@ -41,7 +64,12 @@
           "tablature": "G|----------|\nD|----------|\nA|----------|\nE|--1-2-3-4-|\n   1 2 3 4  (puis 4-3-2-1)",
           "diagramme": "Corde E, cases 1→5 : 1=F, 2=F#, 3=G, 4=G#, 5=A. Doigts : index sur 1, majeur sur 2, annulaire sur 3, auriculaire sur 4.",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "3 allers-retours × 3 fois",
           "critere_reussite": "3 allers-retours à 70 BPM sans note étouffée ni corde voisine qui vibre."
         },
@@ -51,7 +79,12 @@
           "tablature": "G|----------|\nD|----------|\nA|--1-2-3-4-|\nE|----------|\n   1 2 3 4  (puis 4-3-2-1)",
           "diagramme": "Corde A, cases 1→5 : 1=A#, 2=B, 3=C, 4=C#, 5=D.",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "3 allers-retours × 3 fois",
           "critere_reussite": "Idem exercice 1.1, sur la corde A."
         },
@@ -61,7 +94,11 @@
           "tablature": "G|----------|\nD|----------|\nA|--3---3---|\nE|----3---3-|\n   1 2 3 4 1 2 3 4",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "8 mesures × 2",
           "critere_reussite": "8 mesures sans note étouffée, le poignet souple."
         },
@@ -71,18 +108,39 @@
           "tablature": "G|--------------|\nD|--------------|\nA|--------3-3---|\nE|--1-1-3-----3-|\n   1 2 3 4 1 2 3 4",
           "diagramme": "Notes jouées : F F G C C G (corde E puis corde A).",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "4 fois",
           "critere_reussite": "4 passages sans fausse note, en nommant les notes de tête."
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Notes étouffées (son mat)", "solution": "Deux causes possibles : doigt trop loin de la barrette (rapprocher de la case suivante) ou pression insuffisante/latérale (appuyer perpendiculairement, juste derrière la barrette)." },
-        { "erreur": "La corde voisine grésille", "solution": "Les doigts se couchent sur la corde d'à côté : arquer davantage les doigts, pouce bien au milieu du dos du manche." },
-        { "erreur": "Le pouce passe au-dessus du manche pour 'serrer'", "solution": "Exercice : jouer 1 minute avec le pouce posé à plat derrière le manche, en pensant 'pincer le manche entre pouce et doigts, très légèrement'." },
-        { "erreur": "Douleur au bout des doigts", "solution": "Normal les 2 premières semaines (durcissement de la peau) : 15-20 min de travail fretted max par séance au début, alterner avec du travail à vide. Douleur articulaire = stop et revoir la position." }
+        {
+          "erreur": "Notes étouffées (son mat)",
+          "solution": "Deux causes possibles : doigt trop loin de la barrette (rapprocher de la case suivante) ou pression insuffisante/latérale (appuyer perpendiculairement, juste derrière la barrette)."
+        },
+        {
+          "erreur": "La corde voisine grésille",
+          "solution": "Les doigts se couchent sur la corde d'à côté : arquer davantage les doigts, pouce bien au milieu du dos du manche."
+        },
+        {
+          "erreur": "Le pouce passe au-dessus du manche pour 'serrer'",
+          "solution": "Exercice : jouer 1 minute avec le pouce posé à plat derrière le manche, en pensant 'pincer le manche entre pouce et doigts, très légèrement'."
+        },
+        {
+          "erreur": "Douleur au bout des doigts",
+          "solution": "Normal les 2 premières semaines (durcissement de la peau) : 15-20 min de travail fretted max par séance au début, alterner avec du travail à vide. Douleur articulaire = stop et revoir la position."
+        }
       ],
       "criteres_reussite": [
         "Escaliers E et A propres à 70 BPM",
@@ -95,20 +153,40 @@
         "normale": "Programme décrit (cases 1-4).",
         "difficile": "Escaliers en croches à 70 BPM, ou cases 1-5 avec l'auriculaire sur la 5."
       },
-      "ressource": { "titre": "StudyBass — Fretting Hand Technique", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+      "ressource": {
+        "titre": "StudyBass — Fretting : technique main gauche",
+        "auteur": "Andrew Pouska",
+        "url": "https://www.studybass.com/lessons/bass-technique/fretting/",
+        "type": "page",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S02-A2",
       "titre": "Noires et silences : le rythme qui respire",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "application": "7 min", "enregistrement": "3 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "exercices": "20 min",
+        "application": "7 min",
+        "enregistrement": "3 min"
+      },
       "objectif": "Alterner notes et silences au métronome : le silence joué compte autant que la note.",
       "competence": "Rythme : silences, tenues, régularité",
       "explication": "Une ligne de basse, ce n'est pas qu'une suite de notes : c'est aussi des silences. Le silence de basse est 'joué' : la main droite étouffe la corde (pose de la paume ou des doigts) pour qu'aucune vibration ne traîne. Deux gestes à maîtriser : la note tenue (on laisse sonner) et la note coupée (on étouffe dès la fin de sa durée). Cette semaine, on apprend à couper net : c'est ce qui donnera plus tard le 'punch' du funk et la précision du disco.",
       "position_mains": "Main droite : pour couper une note, le doigt qui vient de jouer reste posé sur la corde (étouffement par le doigt) ou la paume vient se poser légèrement près du chevalet. Main gauche : relâche la pression sans quitter la corde pour étouffer une note longue.",
       "echauffement": [
-        { "nom": "Escalier express", "contenu": "Cases 1-4 corde E puis corde A, 1 aller-retour à 70 BPM.", "duree": "4 min" },
-        { "nom": "Tenue/étouffé", "contenu": "Corde E à vide : 1 note tenue (2 temps), 1 note étouffée net. 8 fois.", "duree": "4 min" }
+        {
+          "nom": "Escalier express",
+          "contenu": "Cases 1-4 corde E puis corde A, 1 aller-retour à 70 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Tenue/étouffé",
+          "contenu": "Corde E à vide : 1 note tenue (2 temps), 1 note étouffée net. 8 fois.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -117,7 +195,12 @@
           "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--0---0-|\n   1 2 3 4  (notes sur 1 et 3, silences sur 2 et 4)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "8 mesures × 3 paliers",
           "critere_reussite": "Aucune résonance parasite sur les temps 2 et 4, à 70 BPM."
         },
@@ -127,7 +210,11 @@
           "tablature": "G|--------|--------|\nD|--------|--------|\nA|--------|--------|\nE|--0-----|--0-0---|\n   1 2 3 4  1 2 3 4  (mesure 1 : tenue 3 temps ; mesure 2 : 2 notes tenues puis silence)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "4 mesures × 2 versions",
           "critere_reussite": "Coupures nettes : la résonance s'arrête exactement où la partition l'indique."
         },
@@ -137,17 +224,35 @@
           "tablature": "G|--------------|\nD|--------------|\nA|--------3-3---|\nE|--1-1-3-----3-|\n   1 2 3 4 1 2 3 4  (chaque note coupée sauf la dernière)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "6 passages",
           "critere_reussite": "6 passages à 65 BPM, coupures nettes, aucune fausse note."
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Les notes traînent dans les silences", "solution": "Étouffer avec le doigt qui vient de jouer : il se repose sur la corde immédiatement après l'attaque." },
-        { "erreur": "Retarder la note après un silence", "solution": "Continuer à compter à voix haute pendant le silence ; le pied frappe le temps du silence." },
-        { "erreur": "Étouffer trop tôt et couper la note voulue", "solution": "Distinguer deux durées mentalement : 'je joue' puis 'j'étouffe' — deux temps distincts dans l'esprit." }
+        {
+          "erreur": "Les notes traînent dans les silences",
+          "solution": "Étouffer avec le doigt qui vient de jouer : il se repose sur la corde immédiatement après l'attaque."
+        },
+        {
+          "erreur": "Retarder la note après un silence",
+          "solution": "Continuer à compter à voix haute pendant le silence ; le pied frappe le temps du silence."
+        },
+        {
+          "erreur": "Étouffer trop tôt et couper la note voulue",
+          "solution": "Distinguer deux durées mentalement : 'je joue' puis 'j'étouffe' — deux temps distincts dans l'esprit."
+        }
       ],
       "criteres_reussite": [
         "8 mesures de l'exercice 2.1 à 70 BPM sans résonance parasite",
@@ -159,19 +264,34 @@
         "normale": "Programme décrit.",
         "difficile": "Motif '1 note + 1 silence' en alternance serrée (noire-silence-noire-silence) à 80 BPM."
       },
-      "ressource": { "titre": "StudyBass — Muting Technique", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+      "ressource": {
+        "titre": "StudyBass — Open-String Muting : étouffé des cordes à vide",
+        "auteur": "Andrew Pouska",
+        "url": "https://www.studybass.com/lessons/bass-technique/open-string-muting/",
+        "type": "page",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S02-A3",
       "titre": "Oreille n°2 : mouvement mélodique + théorie des noms de notes",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "oreille": "20 min", "theorie": "14 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "oreille": "20 min",
+        "theorie": "14 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Distinguer à l'oreille montant/descendant et même note ; comprendre le demi-ton et le nom des notes cases 1-5.",
       "competence": "Oreille : mouvement mélodique ; théorie : demi-tons, noms de notes",
       "explication": "Avant de reconnaître des intervalles précis (semaines 3 et 7), il faut reconnaître la direction : une phrase monte, descend, ou reste sur place. C'est la brique de base de toutes les dictées mélodiques. Côté théorie : le demi-ton est la plus petite distance en musique occidentale = 1 case. Le nom des notes suit l'ordre alphabétique A-B-C-D-E-F-G puis recommence ; entre E-F et B-C il n'y a qu'un demi-ton (cases voisines sans dièse entre elles), partout ailleurs il y a une case intermédiaire (dièse # ou bémol b).",
       "position_mains": "Normale. Pour la dictée, on peut chercher les notes sur les cordes E et A uniquement.",
       "echauffement": [
-        { "nom": "Escaliers nommés", "contenu": "Cases 1-4 des cordes E et A en nommant chaque note.", "duree": "6 min" }
+        {
+          "nom": "Escaliers nommés",
+          "contenu": "Cases 1-4 des cordes E et A en nommant chaque note.",
+          "duree": "6 min"
+        }
       ],
       "exercices": [
         {
@@ -206,10 +326,20 @@
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Confondre 'montant' et 'même note' quand l'écart est faible", "solution": "Jouer les deux notes deux fois de suite en exagérant, puis à l'identique : l'oreille affine avec la comparaison." },
-        { "erreur": "Confondre # et case suivante", "solution": "Rappel : chaque case = 1 demi-ton ; le # = la case juste au-dessus de la note naturelle." }
+        {
+          "erreur": "Confondre 'montant' et 'même note' quand l'écart est faible",
+          "solution": "Jouer les deux notes deux fois de suite en exagérant, puis à l'identique : l'oreille affine avec la comparaison."
+        },
+        {
+          "erreur": "Confondre # et case suivante",
+          "solution": "Rappel : chaque case = 1 demi-ton ; le # = la case juste au-dessus de la note naturelle."
+        }
       ],
       "criteres_reussite": [
         "10/12 au test montant/descendant",
@@ -222,20 +352,39 @@
         "normale": "Programme décrit.",
         "difficile": "Phrases de 3 notes à reproduire, cordes E et A."
       },
-      "ressource": { "titre": "teoria.com — Exercises : Melodic Direction", "auteur": "José Rodríguez Alvira", "url": "https://www.teoria.com/" }
+      "ressource": {
+        "titre": "teoria — Dictée mélodique (exercice en ligne)",
+        "auteur": "José Rodríguez Alvira",
+        "url": "https://www.teoria.com/en/exercises/md.php",
+        "type": "exercice",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S02-A4",
       "titre": "Composition : changer le rythme",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "composition": "25 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Modifier le rythme d'un motif sans changer ses notes : comprendre que le rythme crée l'identité d'un riff.",
       "competence": "Composition guidée : variation rythmique",
       "explication": "Deuxième étape du parcours de composition : on garde les notes, on change le rythme. Un riff est souvent reconnaissable à son rythme plus qu'à ses notes. Méthode en 3 temps : 1) jouer le motif original en noires, 2) le rejouer en 'long-court' (une note tenue, une coupée), 3) le rejouer en 'court-long'. Choisir sa version préférée, l'écrire (schéma de mesure avec O = note, — = silence/tenue), l'enregistrer.",
       "position_mains": "Comme en séance 1.",
       "echauffement": [
-        { "nom": "Escaliers", "contenu": "Cases 1-4, cordes E et A, 2 allers-retours à 70 BPM.", "duree": "4 min" },
-        { "nom": "Coupures", "contenu": "Exercice 2.1 de la séance 2 (un temps oui, un temps non) à 70 BPM.", "duree": "4 min" }
+        {
+          "nom": "Escaliers",
+          "contenu": "Cases 1-4, cordes E et A, 2 allers-retours à 70 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Coupures",
+          "contenu": "Exercice 2.1 de la séance 2 (un temps oui, un temps non) à 70 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -244,7 +393,10 @@
           "tablature": "G|--------|\nD|--------|\nA|--3---3-|\nE|--3-----|\n   1 2 3 4",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 70],
+          "paliers": [
+            60,
+            70
+          ],
           "repetitions": "8 répétitions",
           "critere_reussite": "8 répétitions régulières."
         },
@@ -254,7 +406,11 @@
           "tablature": "G|--------|\nD|--------|\nA|------3-|\nE|--3-----|\n   1 2 3 4  (G tenue, C courte)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "8 répétitions",
           "critere_reussite": "8 répétitions identiques, coupure nette au temps 4."
         },
@@ -264,16 +420,30 @@
           "tablature": "G|--------|\nD|--------|\nA|--3-----|\nE|----3---|\n   1 2 3 4  (C courte, G tenue) — puis version personnelle",
           "diagramme": "Schéma de composition : 1 2 3 4 avec O = note, — = tenue, . = silence. Exemple : O - . - | . O - -",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "Boucle de 4 mesures × 3",
           "critere_reussite": "Composition personnelle enregistrée, rejouable 4 fois à l'identique."
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Modifier les notes en voulant changer le rythme", "solution": "Écrire les 2 notes en haut de la feuille et les respecter : seul le schéma rythmique change." },
-        { "erreur": "Motif irrégulier donc impossible à répéter", "solution": "Revenir à des rythmes en cases pleines de la mesure (temps 1, 2, 3, 4) avant d'oser les demi-temps." }
+        {
+          "erreur": "Modifier les notes en voulant changer le rythme",
+          "solution": "Écrire les 2 notes en haut de la feuille et les respecter : seul le schéma rythmique change."
+        },
+        {
+          "erreur": "Motif irrégulier donc impossible à répéter",
+          "solution": "Revenir à des rythmes en cases pleines de la mesure (temps 1, 2, 3, 4) avant d'oser les demi-temps."
+        }
       ],
       "criteres_reussite": [
         "3 versions (noires, long-court, court-long) jouées proprement",
@@ -291,22 +461,69 @@
       "id": "S02-F",
       "titre": "Séance facultative — Consolidation",
       "duree_min": 40,
-      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "25 min",
+        "ecoute": "10 min",
+        "notes": "5 min"
+      },
       "objectif": "Atteindre les critères manquants de la semaine ; consolider main gauche.",
       "competence": "Consolidation",
       "explication": "Même principe que la semaine 1 : reprise ciblée de l'exercice dont le critère n'est pas atteint, à 5 BPM sous le palier raté, puis remontée progressive. En complément : 10 minutes d'escaliers lents en insistant sur le relâchement entre chaque note.",
       "position_mains": "Vérifier : pouce à mi-hauteur du dos du manche, doigts arqués.",
-      "echauffement": [ { "nom": "Escaliers doux", "contenu": "Cases 1-4 corde E à 60 BPM, 4 allers-retours.", "duree": "5 min" } ],
+      "echauffement": [
+        {
+          "nom": "Escaliers doux",
+          "contenu": "Cases 1-4 corde E à 60 BPM, 4 allers-retours.",
+          "duree": "5 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant de la semaine, 3 tentatives progressive.", "tablature": "reprendre la tablature ciblée", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
-        { "nom": "F.2 — Escaliers longs", "description": "Cases 1-4, corde E puis A, 4 allers-retours par corde à 65 BPM, focus relâchement.", "tablature": "E|--1-2-3-4-4-3-2-1--|\nA|--1-2-3-4-4-3-2-1--|", "diagramme": null, "tempo_depart": 60, "paliers": [60, 65], "repetitions": "2 × 4 allers-retours", "critere_reussite": "Épaules relâchées, aucune note étouffée." }
+        {
+          "nom": "F.1 — Reprise ciblée",
+          "description": "Exercice manquant de la semaine, 3 tentatives progressive.",
+          "tablature": "reprendre la tablature ciblée",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [],
+          "repetitions": "3",
+          "critere_reussite": "Critère atteint."
+        },
+        {
+          "nom": "F.2 — Escaliers longs",
+          "description": "Cases 1-4, corde E puis A, 4 allers-retours par corde à 65 BPM, focus relâchement.",
+          "tablature": "E|--1-2-3-4-4-3-2-1--|\nA|--1-2-3-4-4-3-2-1--|",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [
+            60,
+            65
+          ],
+          "repetitions": "2 × 4 allers-retours",
+          "critere_reussite": "Épaules relâchées, aucune note étouffée."
+        }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
-      "erreurs_frequentes": [ { "erreur": "Forcer la vitesse sur un doigté instable", "solution": "La vitesse suit la précision ; si un doigté dérape, baisser le tempo." } ],
-      "criteres_reussite": [ "Critères manquants atteints", "Tempos consignés dans le tableau de bord" ],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Forcer la vitesse sur un doigté instable",
+          "solution": "La vitesse suit la précision ; si un doigté dérape, baisser le tempo."
+        }
+      ],
+      "criteres_reussite": [
+        "Critères manquants atteints",
+        "Tempos consignés dans le tableau de bord"
+      ],
       "application": "Noter le meilleur tempo d'escalier atteint cette semaine.",
-      "variantes": { "facile": "Escaliers cases 1-3.", "normale": "Programme décrit.", "difficile": "Escaliers en croches à 75 BPM." },
+      "variantes": {
+        "facile": "Escaliers cases 1-3.",
+        "normale": "Programme décrit.",
+        "difficile": "Escaliers en croches à 75 BPM."
+      },
       "ressource": null
     }
   ],

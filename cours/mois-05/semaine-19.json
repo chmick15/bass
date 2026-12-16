@@ -9,7 +9,12 @@
     "Composer une question-réponse équilibrée (2 phrases de 2 mesures)",
     "Produire un vibrato de base contrôlé sur une note tenue"
   ],
-  "competences_semaine": ["Oreille : tonalité", "Phrasé", "Composition : question-réponse", "Répertoire : Starlight, DSMN"],
+  "competences_semaine": [
+    "Oreille : tonalité",
+    "Phrasé",
+    "Composition : question-réponse",
+    "Répertoire : Starlight, DSMN"
+  ],
   "morceau": {
     "nom": "Muse — Starlight (simplifié) + Queen — Don't Stop Me Now (simplifié)",
     "categorie": "A",
@@ -24,14 +29,28 @@
       "id": "S19-A1",
       "titre": "Trouver la tonalité d'un backing track",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "8 min", "exercices": "24 min", "application": "5 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "8 min",
+        "exercices": "24 min",
+        "application": "5 min",
+        "notes": "5 min"
+      },
       "objectif": "Identifier la tonalité (note maison + majeur/mineur) de 3 backing tracks sur 4, puis jouer la pentatonique correspondante.",
       "competence": "Oreille : tonalité ; application immédiate",
       "explication": "C'est LE réflexe du bassiste qui improvise : entendre un backing track et savoir immédiatement où se poser. Méthode complète : 1) chanter la note 'maison' (celle du repos) ; 2) la retrouver sur le manche (en chantant en même temps, en tenant compte de l'octave) ; 3) déterminer majeur/mineur (la couleur de la maison) ; 4) valider en jouant la pentatonique correspondante avec le morceau : si ça 'colle', c'est gagné. On applique sur 4 backing tracks de styles différents (chaînes vérifiées du registre).",
       "position_mains": "Libre (selon les tonalités trouvées) ; privilégier les formes de pentatonique déplacées.",
       "echauffement": [
-        { "nom": "Pentatoniques 3 tonalités", "contenu": "Em, Am, Dm, aller-retour à 75 BPM.", "duree": "4 min" },
-        { "nom": "Quintes et quartes", "contenu": "2 paires de chaque.", "duree": "4 min" }
+        {
+          "nom": "Pentatoniques 3 tonalités",
+          "contenu": "Em, Am, Dm, aller-retour à 75 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Quintes et quartes",
+          "contenu": "2 paires de chaque.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -68,8 +87,14 @@
       "tempo_depart": null,
       "paliers_seance": [],
       "erreurs_frequentes": [
-        { "erreur": "Note maison cherchée trop haut (l'oreille chante aigu)", "solution": "Chanter la note, puis la chercher UNE octave plus bas sur le manche (corde E ou A)." },
-        { "erreur": "Majeur/mineur mal identifié", "solution": "Chanter la tierce entendue ; jouer les 2 arpèges possibles et choisir celui qui 'colle'." }
+        {
+          "erreur": "Note maison cherchée trop haut (l'oreille chante aigu)",
+          "solution": "Chanter la note, puis la chercher UNE octave plus bas sur le manche (corde E ou A)."
+        },
+        {
+          "erreur": "Majeur/mineur mal identifié",
+          "solution": "Chanter la tierce entendue ; jouer les 2 arpèges possibles et choisir celui qui 'colle'."
+        }
       ],
       "criteres_reussite": [
         "3/4 tonalités identifiées",
@@ -81,20 +106,42 @@
         "normale": "Programme décrit.",
         "difficile": "4 backings + identifier aussi le tempo (BPM approximatif) de chacun."
       },
-      "ressource": { "titre": "Quist — backing tracks par tonalité", "auteur": "Quist", "url": "https://www.youtube.com/channel/UCEXDaXzYhqYdLCQ3Ce7U2Og" }
+      "ressource": {
+        "titre": "Quist — E Minor Dusty Groove (backing track)",
+        "auteur": "Quist",
+        "url": "https://www.youtube.com/watch?v=FjOkOudrvWM",
+        "type": "video",
+        "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+        "video_id": "FjOkOudrvWM",
+        "titre_original": "E Minor Guitar Backing Track | Dusty Groove Jam"
+      }
     },
     {
       "id": "S19-A2",
       "titre": "Starlight et Don't Stop Me Now (simplifiés)",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "exercices": "20 min",
+        "morceau": "7 min",
+        "enregistrement": "3 min"
+      },
       "objectif": "Jouer la ligne simplifiée de Starlight à 90 BPM et un extrait simplifié de DSMN.",
       "competence": "Répertoire ; phrasé 2+2",
       "explication": "Starlight est construit sur une progression ample (Si-Sol#m-Mi-Fa#) avec une basse qui respire entre les temps : les tenues y sont aussi importantes que les notes. Le phrasé 2+2 (2 mesures de tension, 2 mesures de repos) structure la ligne. Don't Stop Me Now, plus véloce, se travaille en extrait : les fondamentales du couplet avec un groove léger. Les deux morceaux partagent la leçon du jour : la ligne sert la chanson, elle ne la remplit pas.",
       "position_mains": "Starlight : fondamentales Si (A2), Sol# (E4), Mi (E0), Fa# (E2). DSMN : fondamentales du couplet selon la progression vérifiée.",
       "echauffement": [
-        { "nom": "Tonalité", "contenu": "Refaire l'identification sur 1 backing.", "duree": "4 min" },
-        { "nom": "Tenues", "contenu": "Exercice tenue/coupure à 85 BPM.", "duree": "4 min" }
+        {
+          "nom": "Tonalité",
+          "contenu": "Refaire l'identification sur 1 backing.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Tenues",
+          "contenu": "Exercice tenue/coupure à 85 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -103,7 +150,13 @@
           "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|--2-------------|----------------|--------2-------|----------------|\nE|--------0-------|--4-------------|--0-------------|----2-----------|\n   1 2 3 4  ×4  (Si | Sol# | Mi | Fa#, tenues respirées)",
           "diagramme": "Fondamentales : Si (A2), Sol# (E4), Mi (E0), Fa# (E2).",
           "tempo_depart": 70,
-          "paliers": [70, 75, 80, 85, 90],
+          "paliers": [
+            70,
+            75,
+            80,
+            85,
+            90
+          ],
           "repetitions": "4 tours × 2",
           "critere_reussite": "Ligne respirée à 90 BPM (critère semaine)."
         },
@@ -113,7 +166,12 @@
           "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--2-------2-2---|----------------|\nE|----------------|--4-------4-4---|\n   1 2 3 4 1 2 3 4  (fondamentale tenue puis doublée en croches)",
           "diagramme": null,
           "tempo_depart": 75,
-          "paliers": [75, 80, 85, 90],
+          "paliers": [
+            75,
+            80,
+            85,
+            90
+          ],
           "repetitions": "4 tours × 2",
           "critere_reussite": "Motif ajouté proprement à 90 BPM."
         },
@@ -129,10 +187,22 @@
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 75, 80, 85, 90],
+      "paliers_seance": [
+        70,
+        75,
+        80,
+        85,
+        90
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Ligne qui 'remplit' trop (pas de respiration)", "solution": "Réécouter Starlight : la basse laisse de l'air. Réduire à 1-2 notes par mesure si besoin." },
-        { "erreur": "Sol# confondu avec La (E5)", "solution": "Sol# = corde E case 4. Vérifier au son avec l'arpège de Mi majeur." }
+        {
+          "erreur": "Ligne qui 'remplit' trop (pas de respiration)",
+          "solution": "Réécouter Starlight : la basse laisse de l'air. Réduire à 1-2 notes par mesure si besoin."
+        },
+        {
+          "erreur": "Sol# confondu avec La (E5)",
+          "solution": "Sol# = corde E case 4. Vérifier au son avec l'arpège de Mi majeur."
+        }
       ],
       "criteres_reussite": [
         "Starlight simplifié à 90 BPM",
@@ -144,20 +214,39 @@
         "normale": "Programme décrit.",
         "difficile": "Ajouter les octaves sur les temps 2 et 4 (motif disco de Starlight)."
       },
-      "ressource": { "titre": "Songsterr — Starlight (basse)", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+      "ressource": {
+        "titre": "Songsterr — Starlight (Muse), tablature de basse",
+        "auteur": "Songsterr (communauté)",
+        "url": "https://www.songsterr.com/a/wsa/muse-starlight-bass-tab-s8716",
+        "type": "tablature",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S19-A3",
       "titre": "Théorie : tonalité et armure + vibrato",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "theorie": "18 min", "technique_vibrato": "16 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "theorie": "18 min",
+        "technique_vibrato": "16 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Comprendre tonalité et armure ; produire un vibrato de base contrôlé.",
       "competence": "Théorie : armures ; technique : vibrato",
       "explication": "L'armure (les dièses/bémols écrits au début de la portée) indique la tonalité : 1 dièse = Sol majeur/Mi mineur, 2 dièses = Ré majeur/Si mineur, etc. La règle : le dernier dièse de l'armure, monté d'un demi-ton, donne la tonalité majeure. Le vibrato : oscillation régulière du doigt sur la case (le doigt 'roule' légèrement) qui fait vivre une note tenue. Trois règles : mouvement du doigt et de la main (pas du bras), amplitude régulière, tempo régulier. On le travaille sur des notes tenues de 2 temps.",
       "position_mains": "Vibrato : le doigt frette la note, puis pivote légèrement autour de son axe (le point de contact oscille entre le centre et le bord de la case). Le poignet reste souple.",
       "echauffement": [
-        { "nom": "Starlight", "contenu": "2 tours à 85 BPM.", "duree": "3 min" },
-        { "nom": "Tenues longues", "contenu": "4 notes tenues de 2 temps chacune, son régulier.", "duree": "3 min" }
+        {
+          "nom": "Starlight",
+          "contenu": "2 tours à 85 BPM.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Tenues longues",
+          "contenu": "4 notes tenues de 2 temps chacune, son régulier.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -176,7 +265,10 @@
           "tablature": "G|--------|\nD|--------|\nA|--5-----|\nE|--------|\n   1 2 3 4  (Ré tenue avec vibrato, 2 temps puis repos)",
           "diagramme": "Vibrato : le doigt pivote autour de son axe sur la case, oscillation régulière (2 par temps au départ). Mouvement du doigt + main, poignet souple.",
           "tempo_depart": 60,
-          "paliers": [60, 70],
+          "paliers": [
+            60,
+            70
+          ],
           "repetitions": "8 notes × 2 positions",
           "critere_reussite": "Vibrato régulier et audible (pas de 'vibre' nerveux ni d'amplitude irrégulière)."
         },
@@ -186,7 +278,10 @@
           "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--------0-2-----|--------5~~~~---|\nE|--0-3-----------|--0-------------|\n   1 & 2 & 3 & 4 &  (phrase + note finale avec vibrato)",
           "diagramme": null,
           "tempo_depart": 65,
-          "paliers": [65, 70],
+          "paliers": [
+            65,
+            70
+          ],
           "repetitions": "4 phrases",
           "critere_reussite": "4 phrases fermées par un vibrato propre."
         }
@@ -194,8 +289,14 @@
       "tempo_depart": null,
       "paliers_seance": [],
       "erreurs_frequentes": [
-        { "erreur": "Vibrato nerveux (amplitude irrégulière)", "solution": "Ralentir : 1 oscillation par temps, exagérée, puis accélérer progressivement. La régularité d'abord, la vitesse ensuite." },
-        { "erreur": "Confusion armures/tonalités", "solution": "Retenir les 4 cas du jour avec leurs fondamentales jouées : c'est le son qui ancre la théorie." }
+        {
+          "erreur": "Vibrato nerveux (amplitude irrégulière)",
+          "solution": "Ralentir : 1 oscillation par temps, exagérée, puis accélérer progressivement. La régularité d'abord, la vitesse ensuite."
+        },
+        {
+          "erreur": "Confusion armures/tonalités",
+          "solution": "Retenir les 4 cas du jour avec leurs fondamentales jouées : c'est le son qui ancre la théorie."
+        }
       ],
       "criteres_reussite": [
         "4 armures lues et jouées",
@@ -207,20 +308,41 @@
         "normale": "Programme décrit.",
         "difficile": "Vibrato avec variation d'amplitude (large → serré) sur une note tenue de 4 temps."
       },
-      "ressource": { "titre": "StudyBass — Vibrato Technique", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+      "ressource": {
+        "titre": "MarloweDK — Le vibrato à la basse",
+        "auteur": "MarloweDK",
+        "url": "https://www.youtube.com/watch?v=2rmRgkL8hPg",
+        "type": "video",
+        "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+        "video_id": "2rmRgkL8hPg",
+        "titre_original": "How to use vibrato on bass, funky beginner/intermediate bass lesson"
+      }
     },
     {
       "id": "S19-A4",
       "titre": "Composition : question-réponse",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "composition": "25 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Composer une question-réponse : 2 phrases de 2 mesures, la 2e répondant à la 1re (fin ouverte vs fin fermée).",
       "competence": "Composition : dialogue de phrases",
       "explication": "Une phrase 'question' finit sur une note instable (la 3ce, la 5te, ou une approche) : elle laisse l'auditeur en attente. Une phrase 'réponse' finit sur la fondamentale : elle referme. Le couple question-réponse est la grammaire de base du phrasé musical (on l'a croisée en S11 avec la transposition). Contraintes : mêmes rythmes pour les 2 phrases, notes différentes sur la fin, équilibre des 2 phrases (même longueur, même énergie).",
       "position_mains": "Pentatonique ou notes d'accord (libre).",
       "echauffement": [
-        { "nom": "Fin ouverte / fin fermée", "contenu": "Jouer 2 fins sur la même phrase : l'une sur la 3ce (ouverte), l'autre sur la fondamentale (fermée). 4 fois.", "duree": "4 min" },
-        { "nom": "Starlight", "contenu": "1 tour à 90 BPM.", "duree": "4 min" }
+        {
+          "nom": "Fin ouverte / fin fermée",
+          "contenu": "Jouer 2 fins sur la même phrase : l'une sur la 3ce (ouverte), l'autre sur la fondamentale (fermée). 4 fois.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Starlight",
+          "contenu": "1 tour à 90 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -229,7 +351,11 @@
           "tablature": "G|----------------|--------|----------------|--------|\nD|----------------|--------|----------------|--------|\nA|--------0-2-----|------2-|--------0-2-----|--------|\nE|--0-3-----------|--0-----|--0-3-----------|--0-----|\n   1 & 2 & 3 & 4 & 1 2 3 4  (question finit sur B, réponse finit sur E)",
           "diagramme": null,
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "4 fois",
           "critere_reussite": "Modèle joué : la différence question/réponse s'entend."
         },
@@ -239,7 +365,11 @@
           "tablature": "à composer par l'élève",
           "diagramme": "Contraintes : 2 phrases de 2 mesures ; mêmes rythmes ; question finit sur 3ce/5te ; réponse finit sur R.",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "Boucle × 4",
           "critere_reussite": "Question-réponse jouée 4 fois, dialogue audible."
         },
@@ -255,10 +385,20 @@
         }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75],
+      "paliers_seance": [
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Question et réponse trop différentes (le lien se perd)", "solution": "Garder les MÊMES rythmes : seules les notes de fin changent." },
-        { "erreur": "Fin de question trop stable (pas d'attente)", "solution": "Terminer sur la 3ce ou la 5te, jamais sur la fondamentale, pour la question." }
+        {
+          "erreur": "Question et réponse trop différentes (le lien se perd)",
+          "solution": "Garder les MÊMES rythmes : seules les notes de fin changent."
+        },
+        {
+          "erreur": "Fin de question trop stable (pas d'attente)",
+          "solution": "Terminer sur la 3ce ou la 5te, jamais sur la fondamentale, pour la question."
+        }
       ],
       "criteres_reussite": [
         "Modèle maîtrisé",
@@ -276,22 +416,66 @@
       "id": "S19-F",
       "titre": "Séance facultative — Consolidation",
       "duree_min": 40,
-      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "25 min",
+        "ecoute": "10 min",
+        "notes": "5 min"
+      },
       "objectif": "Atteindre les critères manquants ; consolider l'identification de tonalité.",
       "competence": "Consolidation",
       "explication": "Reprise ciblée + 2 backings supplémentaires d'identification de tonalité (entraînement du réflexe).",
       "position_mains": "Normale.",
-      "echauffement": [ { "nom": "Starlight", "contenu": "1 tour à 85 BPM.", "duree": "4 min" } ],
+      "echauffement": [
+        {
+          "nom": "Starlight",
+          "contenu": "1 tour à 85 BPM.",
+          "duree": "4 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 65, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
-        { "nom": "F.2 — Backings bonus", "description": "Identifier la tonalité de 2 backing tracks supplémentaires et improviser 30 s sur chacun.", "tablature": "libre", "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "2 backings", "critere_reussite": "2/2 tonalités trouvées." }
+        {
+          "nom": "F.1 — Reprise ciblée",
+          "description": "Exercice manquant, 3 blocs.",
+          "tablature": "selon le besoin",
+          "diagramme": null,
+          "tempo_depart": 65,
+          "paliers": [],
+          "repetitions": "3",
+          "critere_reussite": "Critère atteint."
+        },
+        {
+          "nom": "F.2 — Backings bonus",
+          "description": "Identifier la tonalité de 2 backing tracks supplémentaires et improviser 30 s sur chacun.",
+          "tablature": "libre",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 backings",
+          "critere_reussite": "2/2 tonalités trouvées."
+        }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75],
-      "erreurs_frequentes": [ { "erreur": "Se précipiter dans l'identification", "solution": "Chanter AVANT de chercher : la voix est plus rapide que les doigts." } ],
-      "criteres_reussite": [ "Critères manquants atteints", "Réflexe de tonalité consolidé" ],
+      "paliers_seance": [
+        65,
+        70,
+        75
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Se précipiter dans l'identification",
+          "solution": "Chanter AVANT de chercher : la voix est plus rapide que les doigts."
+        }
+      ],
+      "criteres_reussite": [
+        "Critères manquants atteints",
+        "Réflexe de tonalité consolidé"
+      ],
       "application": "Consigner le nombre de backings identifiés cette semaine.",
-      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Identifier la tonalité sans chanter (oreille pure)." },
+      "variantes": {
+        "facile": "F.1 seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Identifier la tonalité sans chanter (oreille pure)."
+      },
       "ressource": null
     }
   ],

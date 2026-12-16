@@ -9,7 +9,12 @@
     "Jouer le riff de Seven Nation Army à 70 BPM",
     "Comprendre et entendre l'octave ; lire une ligne simple en tablature et en notation clé de fa"
   ],
-  "competences_semaine": ["Déplacements main gauche", "Croches", "Oreille : unisson/octave", "Lecture : tablature et clé de fa"],
+  "competences_semaine": [
+    "Déplacements main gauche",
+    "Croches",
+    "Oreille : unisson/octave",
+    "Lecture : tablature et clé de fa"
+  ],
   "morceau": {
     "nom": "The White Stripes — Seven Nation Army (riff principal)",
     "categorie": "A",
@@ -24,14 +29,28 @@
       "id": "S03-A1",
       "titre": "Toutes les cordes et les premières croches",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "10 min", "exercices": "22 min", "application": "5 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "10 min",
+        "exercices": "22 min",
+        "application": "5 min",
+        "notes": "5 min"
+      },
       "objectif": "Jouer des croches régulières (2 notes par temps) sur les 4 cordes, cases 1-7, en gardant l'alternance i-m.",
       "competence": "Main gauche : déplacements ; main droite : croches",
       "explication": "La croche divise le temps en deux : '1 et 2 et 3 et 4 et'. Le 'et' tombe exactement entre deux clics du métronome. Règle absolue pour la main droite : l'alternance i-m continue à travers les croches (i sur '1', m sur 'et', i sur '2'…). La main gauche s'agrandit : on travaille jusqu'à la case 7. Deux principes d'économie de mouvement : 1) le doigt se lève juste ce qu'il faut pour laisser sonner la note suivante ; 2) pour changer de corde dans la même position, la main ne bouge pas, seul le doigt change de corde.",
       "position_mains": "Main gauche : pouce mobile derrière le manche, doigts arqués ; pour la case 7, on reste en 'position' : index case 5, majeur 6, annulaire 7 quand on joue des cases 5-7. Main droite : alternance i-m constante, attaque régulière.",
       "echauffement": [
-        { "nom": "Escaliers révision", "contenu": "Cases 1-4, cordes E et A, à 70 BPM.", "duree": "4 min" },
-        { "nom": "Croches à vide", "contenu": "Corde E à vide en croches, compter '1 et 2 et 3 et 4 et', à 60 BPM, 4 mesures.", "duree": "4 min" }
+        {
+          "nom": "Escaliers révision",
+          "contenu": "Cases 1-4, cordes E et A, à 70 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Croches à vide",
+          "contenu": "Corde E à vide en croches, compter '1 et 2 et 3 et 4 et', à 60 BPM, 4 mesures.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -40,7 +59,12 @@
           "tablature": "G|------------------|\nD|------------------|\nA|--1-2-3-4-5-6-7---|\nE|------------------|\n   1 2 3 4 1 2 3 4  (puis descente 7→1)",
           "diagramme": "Position main gauche : cases 1-4 (index à auriculaire), puis glissement : index 5, majeur 6, annulaire 7. Le pouce glisse avec la main.",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "3 allers-retours × 2",
           "critere_reussite": "Aller-retour complet à 70 BPM sans note étouffée, déplacement fluide."
         },
@@ -50,7 +74,13 @@
           "tablature": "G|--------|\nD|--------|\nA|--0-0-0-|\nE|--------|\n   1 & 2 & 3 & 4 &",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75, 80],
+          "paliers": [
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
           "repetitions": "8 mesures × 3 paliers",
           "critere_reussite": "8 mesures à 80 BPM, croches parfaitement espacées."
         },
@@ -60,17 +90,37 @@
           "tablature": "G|--------------3-3-|\nD|----------3-3-----|\nA|------3-3---------|\nE|--3-3-------------|\n   1 & 2 & 3 & 4 &  (puis descente)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "3 fois (montée+descente)",
           "critere_reussite": "Aucune note manquée au changement de corde à 70 BPM."
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75, 80],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Les croches deviennent inégales (paire serrée puis pause)", "solution": "Ralentir de 10 BPM et compter TRÈS fort les 'et' ; le problème est presque toujours le comptage, pas les doigts." },
-        { "erreur": "Déplacement main gauche saccadé entre cases 4 et 5", "solution": "Pendant que l'auriculaire joue la case 4, l'index se prépare déjà sur la case 5 (vision périphérique de la main)." },
-        { "erreur": "L'alternance i-m s'inverse après un changement de corde", "solution": "Penser la main droite comme une marche : le pied droit sur '1', le gauche sur 'et' — quelle que soit la corde." }
+        {
+          "erreur": "Les croches deviennent inégales (paire serrée puis pause)",
+          "solution": "Ralentir de 10 BPM et compter TRÈS fort les 'et' ; le problème est presque toujours le comptage, pas les doigts."
+        },
+        {
+          "erreur": "Déplacement main gauche saccadé entre cases 4 et 5",
+          "solution": "Pendant que l'auriculaire joue la case 4, l'index se prépare déjà sur la case 5 (vision périphérique de la main)."
+        },
+        {
+          "erreur": "L'alternance i-m s'inverse après un changement de corde",
+          "solution": "Penser la main droite comme une marche : le pied droit sur '1', le gauche sur 'et' — quelle que soit la corde."
+        }
       ],
       "criteres_reussite": [
         "Escalier 1-7 à 70 BPM propre",
@@ -83,20 +133,40 @@
         "normale": "Programme décrit.",
         "difficile": "Exercice 1.3 en croches à 80 BPM, puis en ajoutant la case 5 (corde A) à la descente."
       },
-      "ressource": { "titre": "TalkingBass — Chromatic Technique Building Exercises for Bass", "auteur": "Mark J Smith", "url": "https://www.talkingbass.net/bass-technique-chromatic-exercises/" }
+      "ressource": {
+        "titre": "TalkingBass — Exercices chromatiques de technique",
+        "auteur": "Mark J Smith (TalkingBass)",
+        "url": "https://www.talkingbass.net/bass-technique-chromatic-exercises/",
+        "type": "page",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S03-A2",
       "titre": "L'octave et Seven Nation Army (1/2)",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "exercices": "20 min",
+        "morceau": "7 min",
+        "enregistrement": "3 min"
+      },
       "objectif": "Comprendre l'octave (même nom, deux fois plus aigu) et attaquer le riff de Seven Nation Army.",
       "competence": "Théorie appliquée : octave ; premier riff connu",
       "explication": "L'octave est la même note, plus aiguë : le nom reste le même (E → E), le son monte d'un 'étage'. Sur le manche, deux façons de la trouver : 1) même corde, 12 cases plus haut ; 2) corde suivante vers l'aigu, 7 cases plus haut à partir d'une corde à vide — par exemple E (corde E à vide) → E (corde A, case 7), A (corde A à vide) → A (corde D, case 7). Cette seconde forme deviendra un réflexe fondamental. Le riff de Seven Nation Army utilise exactement ces notes : E (case 7 de la corde A), G (case 10), D (case 5). Version facile : sur la corde E à vide, cases 0-3-5.",
       "position_mains": "Version normale : index se place sur la case 5 de la corde A, annulaire joue la 7, auriculaire (ou petit déplacement) joue la 10. Version facile : main gauche libre, tout sur la corde E (cases 0, 3, 5).",
       "echauffement": [
-        { "nom": "Croches révision", "contenu": "Exercice 1.2 à 75 BPM, 4 mesures.", "duree": "4 min" },
-        { "nom": "Formes d'octave", "contenu": "Jouer E→E (A case 7), A→A (D case 7), D→D (G case 7), 4 fois chacun, en nommant.", "duree": "4 min" }
+        {
+          "nom": "Croches révision",
+          "contenu": "Exercice 1.2 à 75 BPM, 4 mesures.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Formes d'octave",
+          "contenu": "Jouer E→E (A case 7), A→A (D case 7), D→D (G case 7), 4 fois chacun, en nommant.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -105,7 +175,10 @@
           "tablature": "G|--------|--------|--------|\nD|--------|--------|--7-----|\nA|--7-----|--7-----|--------|\nE|--0-----|--------|--0-----|\n   1 2 3 4  1 2 3 4  1 2 3 4  (E→E, A→A, D→D)",
           "diagramme": "Forme d'octave à partir d'une corde à vide : même note sur la corde suivante vers l'aigu, 7 cases plus haut. Ex : E (corde E, case 0) → E (corde A, case 7) ; A (corde A, case 0) → A (corde D, case 7) ; D (corde D, case 0) → D (corde G, case 7).",
           "tempo_depart": 60,
-          "paliers": [60, 70],
+          "paliers": [
+            60,
+            70
+          ],
           "repetitions": "8 fois × 3 paires",
           "critere_reussite": "Entendre clairement 'même note plus haute' et jouer la forme sans chercher."
         },
@@ -115,7 +188,11 @@
           "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|--0---0---0-3-0-|\n   1 2 3 4 1 2 3 4  (E E E G E, puis D E D E à la mesure suivante)\nG|----------------|\nD|----------------|\nA|----------------|\nE|--5-0---5-0-----|\n   1 & 2 & 3 & 4 &",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "8 fois",
           "critere_reussite": "8 passages sans fausse note à 65 BPM."
         },
@@ -125,17 +202,36 @@
           "tablature": "G|--------------------|\nD|--------------------|\nA|--7---7---7-10-7-5--|\nE|--------------------|\n   1 2 3 4 1 2 3 4    (puis 7-5-7 mesure suivante)",
           "diagramme": "Position : index case 5 (corde A), annulaire 7, déplacement main pour case 10 (ou auriculaire en étirement).",
           "tempo_depart": 55,
-          "paliers": [55, 60, 65, 70],
+          "paliers": [
+            55,
+            60,
+            65,
+            70
+          ],
           "repetitions": "6 passages",
           "critere_reussite": "6 passages à 65 BPM ; 70 BPM en critère de semaine."
         }
       ],
       "tempo_depart": 55,
-      "paliers_seance": [55, 60, 65, 70],
+      "paliers_seance": [
+        55,
+        60,
+        65,
+        70
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Confondre les cases 7 et 10 sous le stress du déplacement", "solution": "Jouer d'abord lentement en disant les numéros de cases à voix haute, puis en disant les noms de notes (E-G-D)." },
-        { "erreur": "Corde qui grésille sur la case 10", "solution": "Le doigt doit être juste derrière la barrette de la case 10 ; vérifier la pression et l'arc du doigt." },
-        { "erreur": "Rythme du riff irrégulier", "solution": "Revenir à la version facile (corde E) et compter '1 2 3 4' en tapant le pied ; le riff doit être mémorisé rythmiquement AVANT d'être joué en position difficile." }
+        {
+          "erreur": "Confondre les cases 7 et 10 sous le stress du déplacement",
+          "solution": "Jouer d'abord lentement en disant les numéros de cases à voix haute, puis en disant les noms de notes (E-G-D)."
+        },
+        {
+          "erreur": "Corde qui grésille sur la case 10",
+          "solution": "Le doigt doit être juste derrière la barrette de la case 10 ; vérifier la pression et l'arc du doigt."
+        },
+        {
+          "erreur": "Rythme du riff irrégulier",
+          "solution": "Revenir à la version facile (corde E) et compter '1 2 3 4' en tapant le pied ; le riff doit être mémorisé rythmiquement AVANT d'être joué en position difficile."
+        }
       ],
       "criteres_reussite": [
         "Formes d'octave jouées sans chercher (3 paires)",
@@ -147,20 +243,41 @@
         "normale": "Version corde A, à 60-65 BPM.",
         "difficile": "Version corde A à 70 BPM + octave finale (finir le riff sur la corde D case 7)."
       },
-      "ressource": { "titre": "Tutoriel Seven Nation Army avec TAB (vérifié Phase 1)", "auteur": "YouTube", "url": "https://www.youtube.com/watch?v=0heTANdrRr8" }
+      "ressource": {
+        "titre": "Dan Hawkins — Another One Bites the Dust : tutoriel basse débutant",
+        "auteur": "Dan Hawkins",
+        "url": "https://www.youtube.com/watch?v=0heTANdrRr8",
+        "type": "video",
+        "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+        "video_id": "0heTANdrRr8",
+        "titre_original": "Learn Another One Bites The Dust (Queen) - Beginner Bass Guitar Lesson"
+      }
     },
     {
       "id": "S03-A3",
       "titre": "Oreille n°3 : unisson/octave + lecture",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "oreille": "18 min", "lecture": "16 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "oreille": "18 min",
+        "lecture": "16 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Reconnaître unison et octave à l'oreille ; lire une ligne simple en tablature ET en notation traditionnelle (clé de fa).",
       "competence": "Oreille : intervalle unisson/octave ; lecture double (tab + partition)",
       "explication": "L'unisson : deux fois la même note exacte. L'octave : la même note, un étage plus haut. À l'oreille, l'unisson sonne 'identique', l'octave sonne 'identique mais lumineux'. C'est l'interval le plus facile à reconnaître — c'est pour cela qu'on le travaille en premier. En lecture : la tablature dit OÙ mettre les doigts (pratique, immédiate), la partition dit QUELLE note et QUELLE durée (universel, permet de comprendre la musique). La formation travaille les deux en parallèle : cette semaine, les rondes et les noires sur la portée en clé de fa, correspondant aux cordes E et A à vide.",
       "position_mains": "Normale.",
       "echauffement": [
-        { "nom": "Octaves", "contenu": "Exercice 2.1 d'hier : 3 paires d'octaves.", "duree": "3 min" },
-        { "nom": "Croches", "contenu": "Corde A à vide, 4 mesures à 75 BPM.", "duree": "3 min" }
+        {
+          "nom": "Octaves",
+          "contenu": "Exercice 2.1 d'hier : 3 paires d'octaves.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Croches",
+          "contenu": "Corde A à vide, 4 mesures à 75 BPM.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -179,7 +296,11 @@
           "tablature": "G|--------------------|\nD|--------7-7-5-5-----|\nA|--3-3-5---------7---|\nE|--------------------|\n   1 & 2 & 3 & 4 & 1 &",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "3 passages",
           "critere_reussite": "3 passages sans fausse note à 65 BPM."
         },
@@ -189,17 +310,32 @@
           "tablature": "Portée (clé de fa) : 4 notes noires E-G-B-C, puis ronde E. Tablature équivalente :\nG|------------|\nD|------------|\nA|------2-3---|\nE|--0-3-----0-|\n   1 2 3 4 1 2 3 4",
           "diagramme": "Portée clé de fa : les lignes (de bas en haut) = G, B, D, F, A ; les interlignes = A, C, E, G. Cette semaine : E (1er interligne), G (1re ligne), B (2e ligne), C (2e interligne).",
           "tempo_depart": 60,
-          "paliers": [60],
+          "paliers": [
+            60
+          ],
           "repetitions": "2 lectures complètes",
           "critere_reussite": "Décoder et jouer les 4 mesures sans aide au 2e essai."
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Confondre unisson et octave à l'oreille", "solution": "Jouer les deux dos à dos plusieurs fois : l'unisson est 'plat', l'octave 's'ouvre'. Chanter les deux notes aide énormément." },
-        { "erreur": "Lire la tablature case par case trop lentement", "solution": "Regarder la TAB par groupes (motifs) : ici '3-3-5' se lit d'un coup, pas note par note." },
-        { "erreur": "Panique face à la partition", "solution": "C'est une carte, pas un examen : 4 notes seulement cette semaine. On les écrit au crayon sur la portée les 2 premiers essais." }
+        {
+          "erreur": "Confondre unisson et octave à l'oreille",
+          "solution": "Jouer les deux dos à dos plusieurs fois : l'unisson est 'plat', l'octave 's'ouvre'. Chanter les deux notes aide énormément."
+        },
+        {
+          "erreur": "Lire la tablature case par case trop lentement",
+          "solution": "Regarder la TAB par groupes (motifs) : ici '3-3-5' se lit d'un coup, pas note par note."
+        },
+        {
+          "erreur": "Panique face à la partition",
+          "solution": "C'est une carte, pas un examen : 4 notes seulement cette semaine. On les écrit au crayon sur la portée les 2 premiers essais."
+        }
       ],
       "criteres_reussite": [
         "10/12 au test unisson/octave",
@@ -212,20 +348,39 @@
         "normale": "Programme décrit.",
         "difficile": "Ajouter D (3e ligne interligne) à la lecture clé de fa ; test d'oreille en phrasé 3 notes (unisson, octave, autre)."
       },
-      "ressource": { "titre": "musictheory.net — The Staff, Clefs, and Ledger Lines", "auteur": "Ricci Adams", "url": "https://www.musictheory.net/lessons/10" }
+      "ressource": {
+        "titre": "musictheory.net — Leçon 10 : la portée, les clés et les lignes supplémentaires",
+        "auteur": "musictheory.net",
+        "url": "https://www.musictheory.net/lessons/10",
+        "type": "page",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S03-A4",
       "titre": "Composition : créer un motif de 4 notes",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "composition": "25 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Créer un motif original de 4 notes sur 2 mesures, avec croches et noires, et l'enregistrer.",
       "competence": "Composition : création d'un motif complet",
       "explication": "Troisième étape : on crée, plus seulement on modifie. Un bon motif de débutant respecte 3 règles simples : 1) il commence et finit sur une note 'stable' (ici E ou A) ; 2) il tient dans 2 mesures ; 3) il est rejouable 4 fois sans erreur. On peut réutiliser les notes de SNA (E, G, D) ou inventer sur les cases 1-7. La contrainte de 4 notes est une aide, pas une limite : les grands riffs sont souvent très courts.",
       "position_mains": "Normale ; l'élève choisit ses positions.",
       "echauffement": [
-        { "nom": "Croches", "contenu": "Exercice 1.3 à 70 BPM, 2 tours.", "duree": "4 min" },
-        { "nom": "SNA révision", "contenu": "Version facile, 4 passages à 65 BPM.", "duree": "4 min" }
+        {
+          "nom": "Croches",
+          "contenu": "Exercice 1.3 à 70 BPM, 2 tours.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "SNA révision",
+          "contenu": "Version facile, 4 passages à 65 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -234,7 +389,10 @@
           "tablature": "Motif A :\nG|--------|--------|\nD|--------|--7-----|\nA|--5-----|--------|\nE|----0-0-|--------|\n   1 2 3 4  1 2 3 4\nMotif B :\nG|--------|--------|\nD|--7-7---|--------|\nA|--------|--5-5---|\nE|--------|--------|\n   1 & 2 & | 3 & 4 &\nMotif C :\nG|--------|--------|\nD|--------|--------|\nA|--7-----|--5-----|\nE|----0---|----0---|\n   1 & 2 & | 3 & 4 &",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 70],
+          "paliers": [
+            60,
+            70
+          ],
           "repetitions": "4 répétitions par motif",
           "critere_reussite": "Les 3 motifs joués proprement."
         },
@@ -244,7 +402,11 @@
           "tablature": "G|--------|--------|\nD|--------|--------|\nA|--------|--------|\nE|--------|--------|\n   (à remplir par l'élève)",
           "diagramme": "Méthode : 1) choisir 4 notes sur la carte des cordes E et A ; 2) les placer dans les 8 temps ; 3) jouer lentement ; 4) corriger ; 5) mémoriser.",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "Boucle de 2 mesures × 4",
           "critere_reussite": "Motif joué 4 fois à l'identique, en place."
         },
@@ -260,10 +422,20 @@
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Motif trop long, impossible à mémoriser", "solution": "Couper : 4 notes, 2 mesures. On pourra l'étendre plus tard." },
-        { "erreur": "Motif qui finit 'en l'air' (instable)", "solution": "Terminer sur E ou A à vide : l'oreille réclame une note de repos." }
+        {
+          "erreur": "Motif trop long, impossible à mémoriser",
+          "solution": "Couper : 4 notes, 2 mesures. On pourra l'étendre plus tard."
+        },
+        {
+          "erreur": "Motif qui finit 'en l'air' (instable)",
+          "solution": "Terminer sur E ou A à vide : l'oreille réclame une note de repos."
+        }
       ],
       "criteres_reussite": [
         "R3 écrit, joué 4 fois à l'identique, enregistré",
@@ -281,22 +453,66 @@
       "id": "S03-F",
       "titre": "Séance facultative — Consolidation et exploration",
       "duree_min": 40,
-      "repartition": { "reprise": "20 min", "exploration": "15 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "20 min",
+        "exploration": "15 min",
+        "notes": "5 min"
+      },
       "objectif": "Atteindre les critères manquants ; explorer le riff de SNA avec le morceau.",
       "competence": "Consolidation, écoute",
       "explication": "Reprise ciblée comme chaque semaine. Exploration : jouer SNA avec le morceau original à volume modéré, en se concentrant sur la place du riff dans la chanson (il revient : combien de fois ?).",
       "position_mains": "Normale.",
-      "echauffement": [ { "nom": "Croches", "contenu": "4 mesures à 75 BPM.", "duree": "3 min" } ],
+      "echauffement": [
+        {
+          "nom": "Croches",
+          "contenu": "4 mesures à 75 BPM.",
+          "duree": "3 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 tentatives.", "tablature": "reprendre la tablature ciblée", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
-        { "nom": "F.2 — SNA avec le morceau", "description": "Écouter le morceau 1 fois en repérant le riff ; puis le jouer avec la chanson (volume bas), en noires d'abord.", "tablature": "riff SNA version choisie", "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "2 passages avec la chanson", "critere_reussite": "Rester avec la chanson pendant 8 mesures sans perdre le riff." }
+        {
+          "nom": "F.1 — Reprise ciblée",
+          "description": "Exercice manquant, 3 tentatives.",
+          "tablature": "reprendre la tablature ciblée",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [],
+          "repetitions": "3",
+          "critere_reussite": "Critère atteint."
+        },
+        {
+          "nom": "F.2 — SNA avec le morceau",
+          "description": "Écouter le morceau 1 fois en repérant le riff ; puis le jouer avec la chanson (volume bas), en noires d'abord.",
+          "tablature": "riff SNA version choisie",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 passages avec la chanson",
+          "critere_reussite": "Rester avec la chanson pendant 8 mesures sans perdre le riff."
+        }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
-      "erreurs_frequentes": [ { "erreur": "Se décourager si le tempo original paraît rapide", "solution": "Le critère est 70 BPM ; le tempo original viendra en semaine 4 comme palier facultatif." } ],
-      "criteres_reussite": [ "Critères manquants atteints", "2 passages avec la chanson" ],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Se décourager si le tempo original paraît rapide",
+          "solution": "Le critère est 70 BPM ; le tempo original viendra en semaine 4 comme palier facultatif."
+        }
+      ],
+      "criteres_reussite": [
+        "Critères manquants atteints",
+        "2 passages avec la chanson"
+      ],
       "application": "Consigner le ressenti : jouer avec un vrai morceau motive-t-il ?",
-      "variantes": { "facile": "SNA version facile avec la chanson.", "normale": "Programme décrit.", "difficile": "SNA version difficile (octave finale) à 70 BPM." },
+      "variantes": {
+        "facile": "SNA version facile avec la chanson.",
+        "normale": "Programme décrit.",
+        "difficile": "SNA version difficile (octave finale) à 70 BPM."
+      },
       "ressource": null
     }
   ],
