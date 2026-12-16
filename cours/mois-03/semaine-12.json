@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Ligne de fondamentales simplifiée sur la grille du morceau (La-Ré-Mi), avec rythme reggae (anticipation du temps). La ligne exacte sera croisée avec les ressources vérifiées."
+    "note": "Grille réelle du morceau vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : Fa#m-Ré-La aux couplets (C#m et Bm au refrain). Ligne de fondamentales + pattern reggae sur Fa#m-Ré-La."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer les ligatures à 70 BPM et la ligne reggae d'Is This Love en boucle.",
@@ -56,7 +56,7 @@
         {
           "nom": "1.1 — Hammer-on de base",
           "description": "Corde E : jouer case 3 (main droite) puis hammer case 5 (annulaire). Compter '1-et'. La 2e note doit sonner aussi fort. 12 fois, puis sur la corde A.",
-          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--3h5---|\n   1 & 2 &  (G hammer A#... vérifier : case 3 = G, case 5 = A)",
+          "tablature": "(Sol hammer La : case 3 = Sol, case 5 = La)",
           "diagramme": "Hammer-on : la 1re note (case 3, index) est pincée ; l'annulaire FRAPPE la case 5 juste derrière la barrette. La note doit sonner sans nouveau coup de main droite.",
           "tempo_depart": 60,
           "paliers": [
@@ -178,8 +178,8 @@
         },
         {
           "nom": "2.2 — La ligne d'Is This Love",
-          "description": "Grille simplifiée (La-Ré-Mi, 1 mesure chacun) avec le pattern reggae : anticipation de chaque fondamentale.",
-          "tablature": "G|----------------|----------------|----------------|\nD|--------0-0-----|----------------|----------------|\nA|--------------0-|------0---------|--------2-------|\nE|----------------|----------0-----|----------------|\n   1 2 3 4 1 2 3 4  |1 2 3 4 1 2 3 4 |1 2 3 4 1 2 3 4  (La | Ré | Mi, pattern reggae)",
+          "description": "Grille simplifiée (Fa#m-Ré-La, 1 mesure chacun) avec le pattern reggae : anticipation de chaque fondamentale.",
+          "tablature": "G|----------------|----------------|----------------|\nD|----------2-4---|--------4-------|----------------|\nA|------4---------|--5-------------|----------------|\nE|--2-------------|----------------|--0-0-0---4-4-4-|\n   1 2 3 4 1 2 3 4  1 2 3 4 1 2 3 4  1 2 3 4 1 2 3 4  (Fa#m : Fa# puis Do#-Mi-Fa# | Ré : Ré puis Fa# | La : La puis Sol-Sol-Sol, pattern reggae)",
           "diagramme": "Fondamentales : La = A0 ; Ré = D0 ; Mi = E0. Chaque fondamentale est anticipée (jouée sur le 'et' de la mesure précédente).",
           "tempo_depart": 60,
           "paliers": [
@@ -193,7 +193,7 @@
         {
           "nom": "2.3 — Ligatures dans le groove",
           "description": "Ajouter une ligature sur la fondamentale tenue (ex. : La 2h3) : le groove reggae + la souplesse des ligatures. 4 boucles.",
-          "tablature": "G|----------------|----------------|----------------|\nD|--------0-0-----|----------------|----------------|\nA|--------------0-|------0-2h3-----|--------2-4h5---|\nE|----------------|----------0-----|----------------|\n   1 2 3 4 1 2 3 4  (La-Ré-Mi avec ligatures sur les tenues)",
+          "tablature": "G|----------------|----------------|----------------|\nD|----------2-4---|--------4-4h5---|----------------|\nA|------4---------|--5-------------|------------2h4-|\nE|--2-------------|----------------|--0-------------|\n   1 2 3 4 1 2 3 4  (Fa#m avec ligature Mi-Fa# | Ré avec ligature Fa#-Sol | La avec ligature Si-Do#)",
           "diagramme": null,
           "tempo_depart": 60,
           "paliers": [
@@ -253,7 +253,7 @@
         "oreille": "18 min",
         "enregistrement": "5 min"
       },
-      "objectif": "Appliquer les triades à la grille d'Is This Love (La-Ré-Mi) ; consolider la reconnaissance M/m (5/5).",
+      "objectif": "Appliquer les triades à la grille d'Is This Love (Fa#m-Ré-La) ; consolider la reconnaissance M/m (5/5).",
       "competence": "Théorie : triades sur grille ; oreille : accords",
       "explication": "Chaque accord du morceau possède SES notes : La majeur (La-Do#-Mi), Ré majeur (Ré-Fa#-La), Mi majeur (Mi-Sol#-Si). La théorie du jour : choisir les notes d'une ligne = choisir dans les notes de l'accord en cours. La règle du bassiste : fondamentale au temps 1, puis habillage libre dans les notes de l'accord. Oreille : consolidation du test M/m avec 5 accords différents.",
       "position_mains": "Arpèges : A (A0-C#4/A? — utiliser les formes économiques : La = A0, Do# = E2, Mi = E0... privilégier les cases déjà connues).",
@@ -273,7 +273,7 @@
         {
           "nom": "3.1 — Triades de la grille",
           "description": "Jouer les triades de La, Ré, Mi (R-3-5) en noires, 2 fois chacune, en nommant les notes.",
-          "tablature": "La : A(0)-Do#(E2)-Mi(E0)\nRé : D(0)-Fa#(E2)-La(A0)\nMi : E(0)-Sol#(E4)-Si(A2)\nG|--------------|\nD|--------------|\nA|--0---0---2---|\nE|----2---2---0-|\n   (La-Do#-Mi | Ré-Fa#-La | Mi-Sol#-Si)",
+          "tablature": "Fa#m : Fa#(E2)-La(A0)-Do#(A4) | Ré : Ré(A5)-Fa#(D4)-La(A0) | La : La(A0)-Do#(A4)-Mi(D2)\nG|----------------|\nD|----------4---2-|\nA|------4---5---4-|\nE|--2---0---------|\n   (Fa#-La-Do# | Ré-Fa#-La | La-Do#-Mi)",
           "diagramme": "Notes d'accord : La maj = La-Do#-Mi ; Ré maj = Ré-Fa#-La ; Mi maj = Mi-Sol#-Si. Positions économiques : La (A0), Do# (E2), Ré (D0), Fa# (E2), Mi (E0), Sol# (E4), Si (A2).",
           "tempo_depart": 60,
           "paliers": [
@@ -287,7 +287,7 @@
         {
           "nom": "3.2 — Habillage guidé",
           "description": "Sur chaque mesure de la grille (1 mesure par accord), jouer : fondamentale (temps 1) + 1 note de l'accord (temps 3). 4 tours.",
-          "tablature": "G|----------------|----------------|----------------|\nD|--------0-------|----------------|----------------|\nA|--0-------0-----|------0---------|--------2-4-2---|\nE|----------------|----------0---0-|----------------|\n   1 2 3 4 1 2 3 4  (La + Mi | Ré + La | Mi + Si)",
+          "tablature": "G|----------------|----------------|----------------|\nD|----------2-4---|--------4-------|--------2-------|\nA|------4---------|--5-------------|----------------|\nE|--2-------------|----------------|--0-------------|\n   1 2 3 4 1 2 3 4  (Fa#m : Fa# + Mi-Fa# | Ré : Ré + Fa# | La : La + Si)",
           "diagramme": null,
           "tempo_depart": 65,
           "paliers": [
@@ -329,7 +329,7 @@
         "Habillage sans note hors accord",
         "5/5 au test M/m"
       ],
-      "application": "La grille La-Ré-Mi est une des plus fréquentes de la musique populaire : elle reviendra dans le blues et le rock.",
+      "application": "La grille mineure Fa#m-Ré-La est typique du reggae et de la soul : elle reviendra dans d'autres morceaux du répertoire.",
       "variantes": {
         "facile": "Triades de La et Mi seulement.",
         "normale": "Programme décrit.",
@@ -365,7 +365,7 @@
         },
         {
           "nom": "Triades",
-          "contenu": "Triades La-Ré-Mi, 1 tour.",
+          "contenu": "Triades Fa#m-Ré-La, 1 tour.",
           "duree": "4 min"
         }
       ],

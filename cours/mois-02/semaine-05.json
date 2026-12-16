@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "approche",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "L'original est en Fa# ; pour rester dans les cases déjà connues, on travaille une transposition pédagogique en Mi (E-B-D-E-C-B-A-B), simplifiée. La tonalité exacte sera reprise plus tard, une fois les déplacements maîtrisés."
+    "note": "L'original est en Fa# mineur. Notes du riff vérifiées en ligne (Ultimate-Guitar, tab 'Billie Jean Bass' de Bruno Frenchy) : Fa#-Do#-Mi-Fa#-Mi-Do#-Si-Do# (F#-C#-E-F#-E-C#-B-C#) — toutes jouables en position ouverte (corde E cases 2 et 4, corde A case 2, corde D case 2). Le riff est travaillé dans sa tonalité réelle dès cette semaine."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer la pentatonique aller-retour au meilleur tempo et le riff de Billie Jean en noires.",
@@ -171,7 +171,7 @@
         {
           "nom": "2.1 — Les notes du riff, isolées",
           "description": "Jouer les 8 notes du riff en noires, lentement, en les nommant : E-B-D-E-C-B-A-B. 4 fois.",
-          "tablature": "G|----------------|\nD|--------0-------|\nA|------2---3-2---|\nE|--0-------------|\n   1 2 3 4 1 2 3 4  (E B D E | C B A B à la mesure suivante)",
+          "tablature": "G|----------------|\nD|--------2-------|\nA|----4-------2---|\nE|--2-------------|\n   1 2 3 4 1 2 3 4  (Fa# Do# Mi Si : les notes du riff, isolées)",
           "diagramme": "Positions version facile : E = corde E à vide ; B = corde A case 2 ; D = corde D à vide ; C = corde A case 3. Doigts : index (2), majeur (3).",
           "tempo_depart": 55,
           "paliers": [
@@ -186,7 +186,7 @@
         {
           "nom": "2.2 — Le riff en noires, en boucle",
           "description": "Jouer le riff complet en boucle (4 fois de suite) en noires, sans s'arrêter. Les notes se tiennent jusqu'à la suivante (pas de coupure sèche cette semaine).",
-          "tablature": "G|--------------|--------------|\nD|------0-------|------0-------|\nA|----2---3-2---|----2---3-2---|\nE|--0-----------|--0-----------|\n   1 2 3 4 1 2 3 4|1 2 3 4 1 2 3 4  (E B D E | C B A B, en boucle)",
+          "tablature": "G|----------------|----------------|\nD|----2---2-------|----2---2-------|\nA|------------2---|------------2---|\nE|2-4---2---4---4-|2-4---2---4---4-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Fa# Do# Mi Fa# | Mi Do# Si Do#, en boucle)",
           "diagramme": null,
           "tempo_depart": 60,
           "paliers": [

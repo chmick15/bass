@@ -20,7 +20,7 @@
     "categorie": "B",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Extrait pédagogique : le RYTHME du riff (doubles croches syncopées) travaillé d'abord sur une note, puis avec les notes du motif transposé en Mi (gamme blues : E-G-A-Bb). Le riff exact (original en Mi bémol) sera croisé avec les ressources vérifiées."
+    "note": "Riff vérifié en ligne (Ultimate-Guitar, tab de Michael Yetton) : l'original est en Mi bémol mineur (accordage un demi-ton plus bas). Motif caractéristique : pédale Mi bémol + ligature chromatique Réb-Ré-Mib, puis La bémol. Transposé ici en Mi : pédale Mi + ligature Ré-Ré#-Mi, puis La."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le motif de doubles croches à 60 BPM, le motif octave slap, et la transcription du riff.",
@@ -84,7 +84,7 @@
         {
           "nom": "1.3 — Approche dans une ligne existante",
           "description": "Prendre la ligne de couplets d'EBYT (A-F#m-D-E) et ajouter une approche avant chaque changement d'accord : Sol#→A, Fa→Fa#... (approches inférieures). Jouer la version enrichie 4 fois.",
-          "tablature": "G|----------------|----------------|----------------|----------------|\nD|--------0-------|----------------|----------------|----------------|\nA|--------------0-|----------------|--0-------------|--------2-------|\nE|--0-------------|----2-1-2-------|--------0-------|--0-------------|\n   1 2 3 4 1 2 3 4  (approche Fa→Fa# avant la mesure de Fa#m... ajuster : approche Sol#→A en fin de m4)",
+          "tablature": "(approche Sol# → La en fin de mesure 4)",
           "diagramme": "Principe : la note d'approche se joue sur le dernier temps (ou 'et') de la mesure, juste avant le changement d'accord.",
           "tempo_depart": 65,
           "paliers": [
@@ -176,7 +176,7 @@
         {
           "nom": "2.2 — Le rythme de Superstition",
           "description": "Jouer le motif rythmique du riff (simplifié) sur la note E : 2 doubles croches + 2 croches + tenue, en boucle. Puis ajouter les notes E-G-A-Bb.",
-          "tablature": "Rythme sur E :\nG|----------------|\nD|----------------|\nA|----------------|\nE|--0-0---0-------|\n   1 e & a 2 e & a  (E-E doubles croches, E croche, tenue)\nPuis avec les notes :\nG|----------------|\nD|----------------|\nA|--------0-2-----|\nE|--0-0-3---------|\n   1 e & a 2 e & a  (E-E-G-A, transposition pédagogique du motif)",
+          "tablature": "G|----------------|\nD|--------0h1h2---|\nA|--------------0-|\nE|--0-0-0---------|\n   1 e & a 2 e & a  (Mi, Mi, Mi, puis Ré-Ré#-Mi ligaturé en doubles croches, La — motif réel transposé en Mi)",
           "diagramme": "Motif pédagogique (transposé en Mi, gamme blues) : E-E-G-A, rythme 2 doubles croches + 2 croches. L'original (en Mib) sera croisé avec les ressources.",
           "tempo_depart": 55,
           "paliers": [

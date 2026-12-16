@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "riff",
     "confiance_tab": "exact-simplifie",
-    "note": "Riff principal simplifié sur la progression Si mineur - Ré - Fa# mineur - Mi. Groove en croches constantes : l'endurance est le vrai défi du morceau."
+    "note": "Riff vérifié en ligne (Ultimate-Guitar + BigBassTabs) : fondamentale répétée + note d'approche chromatique en fin de mesure (Si→Do#, Ré→Mi, Fa#→Sol#, Mi→Sol#), avec notes étouffées sur les croches faibles. Version facile : fondamentales en croches seules (exercice 2.1)."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer 16 mesures de croches à 100 BPM et le riff de Get Lucky au meilleur tempo.",
@@ -181,7 +181,7 @@
         {
           "nom": "2.2 — Le riff principal",
           "description": "Ajouter le motif du riff (simplifié) : sur Si, jouer Si-Si-Si (croches) avec la note d'approche La sur le 'et' de 4, puis même logique sur les autres accords. Version pédagogique : motif répété sur chaque fondamentale.",
-          "tablature": "G|----------------|----------------|----------------|----------------|\nD|--------0-0-0-0-|----------------|----------------|----------------|\nA|--2-2-2-2-------|----------------|----------------|----------------|\nE|----------------|--------2-2-2-2-|--0-0-0-0-0-0-0-|--0-0-0-0-------|\n   1 & 2 & 3 & 4 &  ×4  (fondamentales en croches ; la note d'approche La (A0) ajoutée en fin de mesure 4)",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|--2-2-2-2-2-4---|--5-5-5-5-5-7---|----------------|----------------|\nE|----------------|----------------|--2-2-2-2-2-4---|--0-0-0-0-0-4---|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Si→Do# | Ré→Mi | Fa#→Sol# | Mi→Sol# : le riff réel, note d'approche sur le dernier 'et')",
           "diagramme": "Principe du riff disco : fondamentale en croches + 1 note d'approche (ici La) qui 'tire' vers l'accord suivant. Cette note d'approche prépare la notion de chromatisme (semaine 16).",
           "tempo_depart": 85,
           "paliers": [

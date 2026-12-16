@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Starlight : ligne de fondamentales simplifiée sur la progression (Si-Sol#m-Mi-Fa#). DSMN : extrait simplifié du couplet. Lignes exactes à croiser avec les ressources vérifiées."
+    "note": "Starlight : progression réelle vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : Si-Do#m-Sol#m-Mi aux couplets, fondamentales pumpées en croches/doubles croches avec note d'approche en fin de mesure. DSMN : extrait simplifié du couplet. Lignes exactes croisées avec les ressources vérifiées."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff de Starlight à 90 BPM et la question-réponse composée.",
@@ -147,7 +147,7 @@
         {
           "nom": "2.1 — Starlight : ligne simplifiée",
           "description": "Jouer la progression en fondamentales avec respiration : entrée temps 1, tenue, silence temps 4, sur Si-Sol#m-Mi-Fa#. 4 tours.",
-          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|--2-------------|----------------|--------2-------|----------------|\nE|--------0-------|--4-------------|--0-------------|----2-----------|\n   1 2 3 4  ×4  (Si | Sol# | Mi | Fa#, tenues respirées)",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|--2-------------|--------4-------|----------------|----------------|\nE|----------------|----------------|--4-------------|--0-------------|\n   1 2 3 4  ×4  (Si | Do# | Sol# | Mi : fondamentales du couplet, tenues ici ; pumpées en croches dans le morceau)",
           "diagramme": "Fondamentales : Si (A2), Sol# (E4), Mi (E0), Fa# (E2).",
           "tempo_depart": 70,
           "paliers": [
@@ -163,7 +163,7 @@
         {
           "nom": "2.2 — Le motif de Starlight",
           "description": "Ajouter le motif caractéristique (répétition de la fondamentale en croches sur les temps 3-4). 4 tours.",
-          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--2-------2-2---|----------------|\nE|----------------|--4-------4-4---|\n   1 2 3 4 1 2 3 4  (fondamentale tenue puis doublée en croches)",
+          "tablature": "G|--------------------|\nD|--------------------|\nA|--2-2-2-2-2-2-2-4---|\nE|--------------------|\n   1 & 2 & 3 & 4 &    (Si pumpé en croches, Do# en approche sur le dernier 'et' — comme dans le morceau)",
           "diagramme": null,
           "tempo_depart": 75,
           "paliers": [
