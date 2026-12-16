@@ -298,27 +298,33 @@
     var html = "";
     w.morceau.ateliers.forEach(function (a) {
       html += '<div class="atelier">';
-      html += "<h4>🎧 " + esc(a.titre) + " — atelier riff <span class='chip accent'>" + a.bpm + " BPM</span></h4>";
-      html += "<p><strong>Riff principal réel</strong> (piste Songsterr : " + esc(a.source) + ") :</p>";
-      html += renderTab(a.riff_tab, a.bpm);
-      if (a.analyse_rythme) html += '<p class="small"><strong>Rythme analysé :</strong> ' + esc(a.analyse_rythme) + "</p>";
-      if (a.analyse_notes) html += '<p class="small"><strong>Notes analysées :</strong> ' + esc(a.analyse_notes) + "</p>";
-      html += "<details><summary>Rythme à nu — " + esc(CORDE_LABELS[a.rythme_corde] || a.rythme_corde) + " à vide</summary>";
-      html += renderTab(a.rythme_tab, a.bpm) + "</details>";
-      html += "<details><summary>Notes isolées — les hauteurs du riff en noires</summary>";
-      html += renderTab(a.notes_tab, 60) + "</details>";
+      html += "<h4>🎧 " + esc(a.titre) + " — atelier <span class='chip accent'>" + a.bpm + " BPM</span></h4>";
+      html += '<p class="small">Analyse de la piste basse Songsterr (' + esc(a.source) + "). " +
+        (a.repetitions ? "Riff principal répété " + a.repetitions + " fois dans le morceau. " : "") + "</p>";
+      if (a.analyse_rythme) html += '<p><strong>Rythme analysé :</strong> ' + esc(a.analyse_rythme) + "</p>";
+      if (a.analyse_notes) html += '<p><strong>Notes analysées :</strong> ' + esc(a.analyse_notes) + "</p>";
+      if (a.techniques && a.techniques.length) html += '<p class="small"><strong>Techniques détectées :</strong> ' + esc(a.techniques.join(", ")) + "</p>";
+      var hi = {};
+      (a.notes_cases || []).forEach(function (n, i) {
+        hi[n.corde + n.case] = i === 0 ? "#b05c2a" : "#2f6f9f";
+      });
+      html += '<div class="fretboard-wrap">' + fretboardSVG({ maxFret: 12, highlights: hi }) + "</div>";
+      html += '<p class="small">Sur le manche : tonique du riff en orange, autres notes du riff en bleu (corde × case).</p>';
+      if (a.exercices && a.exercices.length) {
+        html += "<p><strong>Exercices théoriques sur le morceau :</strong></p><ul>";
+        a.exercices.forEach(function (e) { html += "<li>" + esc(e) + "</li>"; });
+        html += "</ul>";
+      }
       if (a.plan && a.plan.length) {
-        html += "<p><strong>Plan de travail en 4 étapes :</strong></p><ol>";
+        html += "<p><strong>Plan de travail sur Songsterr :</strong></p><ol>";
         a.plan.forEach(function (p) { html += "<li>" + esc(p) + "</li>"; });
         html += "</ol>";
       }
-      if (a.url) html += '<p><a class="btn btn-small" href="' + esc(a.url) + '" target="_blank" rel="noopener">🎸 Ouvrir la tablature ' + esc(a.titre) + " sur Songsterr ↗</a></p>";
+      if (a.url) html += '<p><a class="btn btn-small" href="' + esc(a.url) + '" target="_blank" rel="noopener">🎸 Pratiquer ' + esc(a.titre) + " sur Songsterr ↗</a></p>";
       html += "</div>";
     });
     return html;
   }
-
-  var CORDE_LABELS = { G: "corde G (aiguë)", D: "corde D", A: "corde A", E: "corde E (grave)" };
 
   function renderSeance(id) {
     var found = seanceById(id);
@@ -484,7 +490,7 @@
       html += '<div class="card"><h3>🎵 ' + esc(w.morceau.nom) + "</h3>";
       html += "<p>" + chip("Catégorie " + w.morceau.categorie, "accent") + chip(w.morceau.type) +
         chip(w.morceau.confiance_tab, "blue") + "</p>";
-      if (w.morceau.riff_tab && /[GDAE]\|/.test(w.morceau.riff_tab)) {
+      if (w.morceau.ateliers && w.morceau.ateliers.length) {
         html += atelierMorceauHTML(w);
       }
       if (w.morceau.songsterr && w.morceau.songsterr.length) {

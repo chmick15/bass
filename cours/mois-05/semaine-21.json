@@ -20,7 +20,7 @@
     "nom": "Bill Withers — Lovely Day (extrait B)",
     "categorie": "B",
     "type": "extrait",
-    "confiance_tab": "riff-exact-songsterr",
+    "confiance_tab": "pratique-sur-songsterr",
     "note": "Extrait simplifié : ligne de fondamentales + quelques notes d'accords sur la progression soul. Croiser avec les ressources vérifiées.",
     "songsterr": [
       {
@@ -29,11 +29,6 @@
         "url": "https://www.songsterr.com/a/wsa/bill-withers-lovely-day-bass-tab-s498002"
       }
     ],
-    "riff_tab": "G|                                \nD|2   2     2     2           2 1 \nA|              2           2     \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
-    "riff_bpm": 98,
-    "riff_source": "John Rousseau",
-    "riff_url": "https://www.songsterr.com/a/wsa/bill-withers-lovely-day-bass-tab-s498002",
-    "riff_info": "Le riff attaque sur : 1, 1 &, 2 e, 2 a, 3, 4 e, 4 &, 4 a. Sous-division dominante : doubles croches. Tonalité probable du riff : E majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (D2) — Si (A2) — Ré# (D1).",
     "ateliers": [
       {
         "slug": "lovely-day",
@@ -41,17 +36,42 @@
         "titre_complet": "Bill Withers — Lovely Day",
         "bpm": 98,
         "source": "John Rousseau",
-        "riff_tab": "G|                                \nD|2   2     2     2           2 1 \nA|              2           2     \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
-        "rythme_tab": "G|                                \nD|0   0     0     0           0 0 \nA|              0           0     \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
-        "rythme_corde": "D",
-        "notes_tab": "G|                \nD|2       1       \nA|    2           \nE|                \n   1 & 2 & 3 & 4 &",
+        "decompte": "1 ; 1 & ; 2 e ; 2 a ; 3 ; 4 e ; 4 & ; 4 a",
+        "sous_division": "doubles croches",
+        "tonalite_probable": "E majeur",
+        "notes_cases": [
+          {
+            "nom": "Mi",
+            "corde": "D",
+            "case": 2
+          },
+          {
+            "nom": "Si",
+            "corde": "A",
+            "case": 2
+          },
+          {
+            "nom": "Ré#",
+            "corde": "D",
+            "case": 1
+          }
+        ],
+        "techniques": [
+          "notes courtes (staccato)"
+        ],
         "analyse_rythme": "Le riff attaque sur : 1, 1 &, 2 e, 2 a, 3, 4 e, 4 &, 4 a. Sous-division dominante : doubles croches.",
-        "analyse_notes": "Tonalité probable du riff : E majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (D2) — Si (A2) — Ré# (D1).",
+        "analyse_notes": "Tonalité probable du riff : E majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (corde D, case 2) — Si (corde A, case 2) — Ré# (corde D, case 1).",
+        "exercices": [
+          "Comptage du riff : énonce le décompte à voix haute (1 ; 1 & ; 2 e ; 2 a ; 3 ; 4 e ; 4 & ; 4 a) en battant le rythme du riff sur tes genoux, métronome à 60 BPM, sans la basse. Le rythme doit devenir automatique avant de toucher le manche.",
+          "Repérage des notes : retrouve les 3 notes du riff sur le manche (Mi (corde D case 2), Si (corde A case 2), Ré# (corde D case 1)). Pour chaque note, dis son nom et sa case ; joue-la, laisse sonner, compare avec la note suivante du riff sur Songsterr.",
+          "Gamme du morceau : joue la gamme de E majeur (Mi, Fa#, Sol#, La, Si, Do#, Ré#) en position, une note par temps à 60 BPM. Puis repère dans cette gamme toutes les notes utilisées par le riff (Mi, Ré#, Si) : le riff vit dans cette gamme, c'est pourquoi il « sonne juste » avec le morceau.",
+          "Oreille sur la piste : sur Songsterr, isole la piste basse seule et joue le riff mentalement avant de le jouer ; puis joue seulement la tonique du riff en suivant le morceau, et entends où elle change."
+        ],
         "plan": [
-          "Rythme à nu : joue la tablature « rythme seul » (une seule corde à vide) en suivant le décompte, à 60 BPM puis 80 BPM, sans manquer une attaque. La régularité passe avant tout.",
-          "Notes isolées : joue la tablature « notes seules » en noires, en repérant chaque case sur le manche ; reviens en position entre deux notes éloignées.",
-          "Assemblage lent : riff complet à 50 % puis 75 % du tempo réel (boutons ×0,5 et ×0,75 sous la tablature du riff).",
-          "Tempo réel (98 BPM) : boucle 🔁 sur la tablature, ou lance la piste Songsterr (lien ci-dessous) et joue le riff par-dessus, puis accompagne tout le morceau."
+          "Ouvre la tablature Songsterr (lien ci-dessous) et isole la piste basse : écoute le riff 2-3 fois en suivant la tête de lecture.",
+          "Compte : énonce le décompte du riff (1 ; 1 & ; 2 e ; 2 a ; 3 ; 4 e ; 4 & ; 4 a) en le réécoutant à tempo réduit (curseur de vitesse Songsterr à 50 %).",
+          "Apprends le riff sur Songsterr : boucle sur la section du riff (sélection de mesures), tempo 50 %, puis 75 %, puis 100 %. Songsterr montre le doigté et le rythme note par note.",
+          "Théorie et oreille : fais les exercices ci-dessous (comptage, repérage des notes, gamme), puis rejoue avec le morceau entier et repère où le riff change."
         ],
         "repetitions": 19,
         "nb_mesures_riff": 1,
@@ -203,7 +223,7 @@
         {
           "nom": "2.1 — La ligne",
           "description": "Jouer la ligne simplifiée de 8 mesures à 65 BPM : fondamentales + 3ce sur les temps faibles + 1 tenue à l'octave.",
-          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--------0-2-----|--------0-------|\nE|--0-------------|--3-------------|\n   1 2 3 4        (fondamentales + 3ce + tenue, sur la progression soul)",
+          "tablature": "Pratique sur Songsterr : Lovely Day — https://www.songsterr.com/a/wsa/lovely-day-bass-tab-s498002. Isole la piste basse, boucle sur le riff (sélection de mesures dans Songsterr), tempo réduit 50 % puis 75 % puis 100 %. Décompte du riff : 1 ; 1 & ; 2 e ; 2 a ; 3 ; 4 e ; 4 & ; 4 a.",
           "diagramme": "Progression soul (à vérifier avec la ressource) : fondamentale - 3ce - 5te sur la grille, avec des tenues qui laissent respirer.",
           "tempo_depart": 65,
           "paliers": [

@@ -19,7 +19,7 @@
     "nom": "Muse — Starlight (simplifié) + Queen — Don't Stop Me Now (simplifié)",
     "categorie": "A",
     "type": "extrait",
-    "confiance_tab": "riff-exact-songsterr",
+    "confiance_tab": "pratique-sur-songsterr",
     "note": "Starlight : progression réelle vérifiée en ligne (BigBassTabs, tab de Marcos Prieto) : Si-Do#m-Sol#m-Mi aux couplets, fondamentales pumpées en croches/doubles croches avec note d'approche en fin de mesure. DSMN : extrait simplifié du couplet. Lignes exactes croisées avec les ressources vérifiées.",
     "songsterr": [
       {
@@ -33,11 +33,6 @@
         "url": "https://www.songsterr.com/a/wsa/queen-dont-stop-me-now-bass-tab-s41082"
       }
     ],
-    "riff_tab": "G|                        \nD|                        \nA|14 14 14 14 14 14 14 16 \nE|                        \n   1  &  2  &  3  &  4  &",
-    "riff_bpm": 122,
-    "riff_source": "Chris Wolstenholme (Bass)",
-    "riff_url": "https://www.songsterr.com/a/wsa/muse-starlight-bass-tab-s8716",
-    "riff_info": "Le riff attaque sur : 1, 1 &, 2, 2 &, 3, 3 &, 4, 4 &. Sous-division dominante : croches. Tonalité probable du riff : B majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Si (A14) — Do# (A16).",
     "ateliers": [
       {
         "slug": "starlight",
@@ -45,17 +40,37 @@
         "titre_complet": "Muse — Starlight",
         "bpm": 122,
         "source": "Chris Wolstenholme (Bass)",
-        "riff_tab": "G|                        \nD|                        \nA|14 14 14 14 14 14 14 16 \nE|                        \n   1  &  2  &  3  &  4  &",
-        "rythme_tab": "G|                \nD|                \nA|0 0 0 0 0 0 0 0 \nE|                \n   1 & 2 & 3 & 4 &",
-        "rythme_corde": "A",
-        "notes_tab": "G|                        \nD|                        \nA|14    16                \nE|                        \n   1  &  2  &  3  &  4  &",
+        "decompte": "1 ; 1 & ; 2 ; 2 & ; 3 ; 3 & ; 4 ; 4 &",
+        "sous_division": "croches",
+        "tonalite_probable": "B majeur",
+        "notes_cases": [
+          {
+            "nom": "Si",
+            "corde": "A",
+            "case": 14
+          },
+          {
+            "nom": "Do#",
+            "corde": "A",
+            "case": 16
+          }
+        ],
+        "techniques": [
+          "glissandi"
+        ],
         "analyse_rythme": "Le riff attaque sur : 1, 1 &, 2, 2 &, 3, 3 &, 4, 4 &. Sous-division dominante : croches.",
-        "analyse_notes": "Tonalité probable du riff : B majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Si (A14) — Do# (A16).",
+        "analyse_notes": "Tonalité probable du riff : B majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Si (corde A, case 14) — Do# (corde A, case 16).",
+        "exercices": [
+          "Comptage du riff : énonce le décompte à voix haute (1 ; 1 & ; 2 ; 2 & ; 3 ; 3 & ; 4 ; 4 &) en battant le rythme du riff sur tes genoux, métronome à 60 BPM, sans la basse. Le rythme doit devenir automatique avant de toucher le manche.",
+          "Repérage des notes : retrouve les 2 notes du riff sur le manche (Si (corde A case 14), Do# (corde A case 16)). Pour chaque note, dis son nom et sa case ; joue-la, laisse sonner, compare avec la note suivante du riff sur Songsterr.",
+          "Gamme du morceau : joue la gamme de B majeur (Si, Do#, Ré#, Mi, Fa#, Sol#, La#) en position, une note par temps à 60 BPM. Puis repère dans cette gamme toutes les notes utilisées par le riff (Do#, Si) : le riff vit dans cette gamme, c'est pourquoi il « sonne juste » avec le morceau.",
+          "Oreille sur la piste : sur Songsterr, isole la piste basse seule et joue le riff mentalement avant de le jouer ; puis joue seulement la tonique du riff en suivant le morceau, et entends où elle change."
+        ],
         "plan": [
-          "Rythme à nu : joue la tablature « rythme seul » (une seule corde à vide) en suivant le décompte, à 60 BPM puis 80 BPM, sans manquer une attaque. La régularité passe avant tout.",
-          "Notes isolées : joue la tablature « notes seules » en noires, en repérant chaque case sur le manche ; reviens en position entre deux notes éloignées.",
-          "Assemblage lent : riff complet à 50 % puis 75 % du tempo réel (boutons ×0,5 et ×0,75 sous la tablature du riff).",
-          "Tempo réel (122 BPM) : boucle 🔁 sur la tablature, ou lance la piste Songsterr (lien ci-dessous) et joue le riff par-dessus, puis accompagne tout le morceau."
+          "Ouvre la tablature Songsterr (lien ci-dessous) et isole la piste basse : écoute le riff 2-3 fois en suivant la tête de lecture.",
+          "Compte : énonce le décompte du riff (1 ; 1 & ; 2 ; 2 & ; 3 ; 3 & ; 4 ; 4 &) en le réécoutant à tempo réduit (curseur de vitesse Songsterr à 50 %).",
+          "Apprends le riff sur Songsterr : boucle sur la section du riff (sélection de mesures), tempo 50 %, puis 75 %, puis 100 %. Songsterr montre le doigté et le rythme note par note.",
+          "Théorie et oreille : fais les exercices ci-dessous (comptage, repérage des notes, gamme), puis rejoue avec le morceau entier et repère où le riff change."
         ],
         "repetitions": 16,
         "nb_mesures_riff": 1,
@@ -67,17 +82,37 @@
         "titre_complet": "Queen — Don't Stop Me Now",
         "bpm": 90,
         "source": "John Deacon - Bass Guitar",
-        "riff_tab": "G|                                \nD|                                \nA|5   5   5   5   5   5   5       \nE|                            5   \n   1 e & a 2 e & a 3 e & a 4 e & a",
-        "rythme_tab": "G|                                \nD|                                \nA|0   0   0   0   0   0   0       \nE|                            0   \n   1 e & a 2 e & a 3 e & a 4 e & a",
-        "rythme_corde": "A",
-        "notes_tab": "G|                \nD|                \nA|5               \nE|    5           \n   1 & 2 & 3 & 4 &",
+        "decompte": "1 ; 1 & ; 2 ; 2 & ; 3 ; 3 & ; 4 ; 4 &",
+        "sous_division": "doubles croches",
+        "tonalite_probable": "D majeur",
+        "notes_cases": [
+          {
+            "nom": "Ré",
+            "corde": "A",
+            "case": 5
+          },
+          {
+            "nom": "La",
+            "corde": "E",
+            "case": 5
+          }
+        ],
+        "techniques": [
+          "glissandi"
+        ],
         "analyse_rythme": "Le riff attaque sur : 1, 1 &, 2, 2 &, 3, 3 &, 4, 4 &. Sous-division dominante : doubles croches.",
-        "analyse_notes": "Tonalité probable du riff : D majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Ré (A5) — La (E5).",
+        "analyse_notes": "Tonalité probable du riff : D majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Ré (corde A, case 5) — La (corde E, case 5).",
+        "exercices": [
+          "Comptage du riff : énonce le décompte à voix haute (1 ; 1 & ; 2 ; 2 & ; 3 ; 3 & ; 4 ; 4 &) en battant le rythme du riff sur tes genoux, métronome à 60 BPM, sans la basse. Le rythme doit devenir automatique avant de toucher le manche.",
+          "Repérage des notes : retrouve les 2 notes du riff sur le manche (Ré (corde A case 5), La (corde E case 5)). Pour chaque note, dis son nom et sa case ; joue-la, laisse sonner, compare avec la note suivante du riff sur Songsterr.",
+          "Gamme du morceau : joue la gamme de D majeur (Ré, Mi, Fa#, Sol, La, Si, Do#) en position, une note par temps à 60 BPM. Puis repère dans cette gamme toutes les notes utilisées par le riff (La, Ré) : le riff vit dans cette gamme, c'est pourquoi il « sonne juste » avec le morceau.",
+          "Oreille sur la piste : sur Songsterr, isole la piste basse seule et joue le riff mentalement avant de le jouer ; puis joue seulement la tonique du riff en suivant le morceau, et entends où elle change."
+        ],
         "plan": [
-          "Rythme à nu : joue la tablature « rythme seul » (une seule corde à vide) en suivant le décompte, à 60 BPM puis 80 BPM, sans manquer une attaque. La régularité passe avant tout.",
-          "Notes isolées : joue la tablature « notes seules » en noires, en repérant chaque case sur le manche ; reviens en position entre deux notes éloignées.",
-          "Assemblage lent : riff complet à 50 % puis 75 % du tempo réel (boutons ×0,5 et ×0,75 sous la tablature du riff).",
-          "Tempo réel (90 BPM) : boucle 🔁 sur la tablature, ou lance la piste Songsterr (lien ci-dessous) et joue le riff par-dessus, puis accompagne tout le morceau."
+          "Ouvre la tablature Songsterr (lien ci-dessous) et isole la piste basse : écoute le riff 2-3 fois en suivant la tête de lecture.",
+          "Compte : énonce le décompte du riff (1 ; 1 & ; 2 ; 2 & ; 3 ; 3 & ; 4 ; 4 &) en le réécoutant à tempo réduit (curseur de vitesse Songsterr à 50 %).",
+          "Apprends le riff sur Songsterr : boucle sur la section du riff (sélection de mesures), tempo 50 %, puis 75 %, puis 100 %. Songsterr montre le doigté et le rythme note par note.",
+          "Théorie et oreille : fais les exercices ci-dessous (comptage, repérage des notes, gamme), puis rejoue avec le morceau entier et repère où le riff change."
         ],
         "repetitions": 8,
         "nb_mesures_riff": 1,
@@ -210,7 +245,7 @@
         {
           "nom": "2.1 — Starlight : ligne simplifiée",
           "description": "Jouer la progression en fondamentales avec respiration : entrée temps 1, tenue, silence temps 4, sur Si-Sol#m-Mi-Fa#. 4 tours.",
-          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|--2-------------|--------4-------|----------------|----------------|\nE|----------------|----------------|--4-------------|--0-------------|\n   1 2 3 4  ×4  (Si | Do# | Sol# | Mi : fondamentales du couplet, tenues ici ; pumpées en croches dans le morceau)",
+          "tablature": "Pratique sur Songsterr : Starlight — https://www.songsterr.com/a/wsa/starlight-bass-tab-s8716. Isole la piste basse, boucle sur le riff (sélection de mesures dans Songsterr), tempo réduit 50 % puis 75 % puis 100 %. Décompte du riff : 1 ; 1 & ; 2 ; 2 & ; 3 ; 3 & ; 4 ; 4 &.",
           "diagramme": "Fondamentales : Si (A2), Sol# (E4), Mi (E0), Fa# (E2).",
           "tempo_depart": 70,
           "paliers": [
@@ -226,7 +261,7 @@
         {
           "nom": "2.2 — Le motif de Starlight",
           "description": "Ajouter le motif caractéristique (répétition de la fondamentale en croches sur les temps 3-4). 4 tours.",
-          "tablature": "G|--------------------|\nD|--------------------|\nA|--2-2-2-2-2-2-2-4---|\nE|--------------------|\n   1 & 2 & 3 & 4 &    (Si pumpé en croches, Do# en approche sur le dernier 'et' — comme dans le morceau)",
+          "tablature": "Pratique sur Songsterr : Starlight — https://www.songsterr.com/a/wsa/starlight-bass-tab-s8716. Isole la piste basse, boucle sur le riff (sélection de mesures dans Songsterr), tempo réduit 50 % puis 75 % puis 100 %. Décompte du riff : 1 ; 1 & ; 2 ; 2 & ; 3 ; 3 & ; 4 ; 4 &.",
           "diagramme": null,
           "tempo_depart": 75,
           "paliers": [

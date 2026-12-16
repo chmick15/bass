@@ -19,7 +19,7 @@
     "nom": "Red Hot Chili Peppers — Can't Stop (riff simplifié)",
     "categorie": "A",
     "type": "riff",
-    "confiance_tab": "riff-exact-songsterr",
+    "confiance_tab": "pratique-sur-songsterr",
     "note": "Riff moteur simplifié : motif répété en doubles croches sur la corde A (inspiré du riff original), simplifié en logique 'moteur'. La ligne exacte sera croisée avec les ressources vérifiées.",
     "songsterr": [
       {
@@ -28,11 +28,6 @@
         "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-cant-stop-bass-tab-s12"
       }
     ],
-    "riff_tab": "G|    7   9     7   7   9   9     \nD|                                \nA|7           7   7   7   7   7   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
-    "riff_bpm": 92,
-    "riff_source": "Flea | Fender Shell Pink Jazz | Bass",
-    "riff_url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-cant-stop-bass-tab-s12",
-    "riff_info": "Le riff attaque sur : 1, 1 &, 2, 2 &, 2 a, 3, 3 e, 3 &, 3 a, 4, 4 e, 4 &. Sous-division dominante : doubles croches. 10 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original). Tonalité probable du riff : E mineur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (A7) — Ré (G7) — Mi (G9).",
     "ateliers": [
       {
         "slug": "cant-stop",
@@ -40,17 +35,43 @@
         "titre_complet": "Red Hot Chili Peppers — Can't Stop",
         "bpm": 92,
         "source": "Flea | Fender Shell Pink Jazz | Bass",
-        "riff_tab": "G|    7   9     7   7   9   9     \nD|                                \nA|7           7   7   7   7   7   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
-        "rythme_tab": "G|    0   0     0   0   0   0     \nD|                                \nA|0           0   0   0   0   0   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
-        "rythme_corde": "A",
-        "notes_tab": "G|    7   9       \nD|                \nA|7               \nE|                \n   1 & 2 & 3 & 4 &",
-        "analyse_rythme": "Le riff attaque sur : 1, 1 &, 2, 2 &, 2 a, 3, 3 e, 3 &, 3 a, 4, 4 e, 4 &. Sous-division dominante : doubles croches. 10 note(s) décalée(s) de moins d'un 32e de temps pour la lecture (triolets ou syncopes de l'original).",
-        "analyse_notes": "Tonalité probable du riff : E mineur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (A7) — Ré (G7) — Mi (G9).",
+        "decompte": "1 ; 1 & ; 2 ; 2 & ; 2 a ; 3 ; 3 e ; 3 & ; 3 a ; 4 ; 4 e ; 4 &",
+        "sous_division": "doubles croches",
+        "tonalite_probable": "E mineur",
+        "notes_cases": [
+          {
+            "nom": "Mi",
+            "corde": "A",
+            "case": 7
+          },
+          {
+            "nom": "Ré",
+            "corde": "G",
+            "case": 7
+          },
+          {
+            "nom": "Mi",
+            "corde": "G",
+            "case": 9
+          }
+        ],
+        "techniques": [
+          "notes courtes (staccato)",
+          "glissandi"
+        ],
+        "analyse_rythme": "Le riff attaque sur : 1, 1 &, 2, 2 &, 2 a, 3, 3 e, 3 &, 3 a, 4, 4 e, 4 &. Sous-division dominante : doubles croches. 10 note(s) décalée(s) de moins d'un 32e de temps pour l'analyse (triolets ou syncopes de l'original).",
+        "analyse_notes": "Tonalité probable du riff : E mineur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (corde A, case 7) — Ré (corde G, case 7) — Mi (corde G, case 9).",
+        "exercices": [
+          "Comptage du riff : énonce le décompte à voix haute (1 ; 1 & ; 2 ; 2 & ; 2 a ; 3 ; 3 e ; 3 & ; 3 a ; 4 ; 4 e ; 4 &) en battant le rythme du riff sur tes genoux, métronome à 60 BPM, sans la basse. Le rythme doit devenir automatique avant de toucher le manche.",
+          "Repérage des notes : retrouve les 3 notes du riff sur le manche (Mi (corde A case 7), Ré (corde G case 7), Mi (corde G case 9)). Pour chaque note, dis son nom et sa case ; joue-la, laisse sonner, compare avec la note suivante du riff sur Songsterr.",
+          "Gamme du morceau : joue la gamme de E mineur (Mi, Fa#, Sol, La, Si, Do, Ré) en position, une note par temps à 60 BPM. Puis repère dans cette gamme toutes les notes utilisées par le riff (Mi, Ré) : le riff vit dans cette gamme, c'est pourquoi il « sonne juste » avec le morceau.",
+          "Oreille sur la piste : sur Songsterr, isole la piste basse seule et joue le riff mentalement avant de le jouer ; puis joue seulement la tonique du riff en suivant le morceau, et entends où elle change."
+        ],
         "plan": [
-          "Rythme à nu : joue la tablature « rythme seul » (une seule corde à vide) en suivant le décompte, à 60 BPM puis 80 BPM, sans manquer une attaque. La régularité passe avant tout.",
-          "Notes isolées : joue la tablature « notes seules » en noires, en repérant chaque case sur le manche ; reviens en position entre deux notes éloignées.",
-          "Assemblage lent : riff complet à 50 % puis 75 % du tempo réel (boutons ×0,5 et ×0,75 sous la tablature du riff).",
-          "Tempo réel (92 BPM) : boucle 🔁 sur la tablature, ou lance la piste Songsterr (lien ci-dessous) et joue le riff par-dessus, puis accompagne tout le morceau."
+          "Ouvre la tablature Songsterr (lien ci-dessous) et isole la piste basse : écoute le riff 2-3 fois en suivant la tête de lecture.",
+          "Compte : énonce le décompte du riff (1 ; 1 & ; 2 ; 2 & ; 2 a ; 3 ; 3 e ; 3 & ; 3 a ; 4 ; 4 e ; 4 &) en le réécoutant à tempo réduit (curseur de vitesse Songsterr à 50 %).",
+          "Apprends le riff sur Songsterr : boucle sur la section du riff (sélection de mesures), tempo 50 %, puis 75 %, puis 100 %. Songsterr montre le doigté et le rythme note par note.",
+          "Théorie et oreille : fais les exercices ci-dessous (comptage, repérage des notes, gamme), puis rejoue avec le morceau entier et repère où le riff change."
         ],
         "repetitions": 13,
         "nb_mesures_riff": 1,
@@ -201,7 +222,7 @@
         {
           "nom": "2.1 — Le motif isolé",
           "description": "Jouer le motif (A-A-C-D en doubles croches, puis 2 temps de tenue) 8 fois, à 65 BPM.",
-          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|--0-0-3-5-3-0---|\n   1 e & a 2 e & a  (riff : Mi-Mi-Sol-La-Sol-Mi en doubles croches)",
+          "tablature": "Pratique sur Songsterr : Can't Stop — https://www.songsterr.com/a/wsa/cant-stop-bass-tab-s12. Isole la piste basse, boucle sur le riff (sélection de mesures dans Songsterr), tempo réduit 50 % puis 75 % puis 100 %. Décompte du riff : 1 ; 1 & ; 2 ; 2 & ; 2 a ; 3 ; 3 e ; 3 & ; 3 a ; 4 ; 4 e ; 4 &.",
           "diagramme": "Motif pédagogique inspiré du riff : A-A-C-D (cases 0-0-2-3 de la corde A).",
           "tempo_depart": 60,
           "paliers": [
