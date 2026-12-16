@@ -1,0 +1,299 @@
+{
+  "semaine": 24,
+  "mois": 6,
+  "titre": "Tumbao et rock avancé : Hysteria",
+  "theme": "Tumbao simplifié (anticipation du temps 4), Hysteria (extrait B), slap sur tumbao (option), composition libre guidée",
+  "objectifs_semaine": [
+    "Jouer un tumbao simplifié sur une grille I-IV-V à 85 BPM",
+    "Jouer l'extrait de Hysteria à 100 BPM (extrait B)",
+    "Composer une ligne libre de 4 mesures sur 1 backing"
+  ],
+  "competences_semaine": ["Rythme : tumbao", "Répertoire : Muse", "Composition libre", "Slap : option latine"],
+  "morceau": {
+    "nom": "Muse — Hysteria (extrait B)",
+    "categorie": "C",
+    "type": "extrait",
+    "confiance_tab": "arrangement-pedagogique",
+    "note": "Extrait simplifié : riff d'intro / section principale au tempo réduit. Objectif long terme pour la version complète et rapide."
+  },
+  "bilan": null,
+  "enregistrement_hebdo": "Enregistrer le tumbao à 85 BPM et l'extrait de Hysteria à 100 BPM.",
+  "seances": [
+    {
+      "id": "S24-A1",
+      "titre": "Le tumbao simplifié",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "8 min", "exercices": "26 min", "enregistrement": "8 min" },
+      "objectif": "Jouer un tumbao simplifié sur I-IV-V à 85 BPM.",
+      "competence": "Rythme : tumbao (latin)",
+      "explication": "Le tumbao est le pattern de basse des musiques cubaines : la fondamentale sonne sur le '4-et' (anticipation du temps 1 suivant) et sur le temps 2, avec la 5te (ou l'octave) sur le temps 4-et. Le secret : l'anticipation. La basse 'pousse' le temps 1 depuis le contretemps qui le précède, créant cette propulsion latine. On le simplifie : fondamentale sur 4-et et 2, silence sur 1 et 3 (l'espace du conga).",
+      "position_mains": "Fondamentales I-IV-V en position ; anticipation = jouer sur le '4-et' en laissant sonner jusqu'au temps 2.",
+      "echauffement": [
+        { "nom": "Contretemps", "contenu": "E0 sur les contretemps (2-et, 4-et) à 70 BPM, 2 min.", "duree": "2 min" },
+        { "nom": "Anticipation", "contenu": "E0 sur 4-et qui tient jusqu'à 2, à 70 BPM, 2 min.", "duree": "3 min" },
+        { "nom": "Clave", "contenu": "Clave frappée 4 fois.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — Le pattern de base",
+          "description": "Jouer le tumbao sur un seul accord (E) : silence sur 1-3, fondamentale sur 2 et 4-et (qui tient). 8 mesures à 70 BPM.",
+          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|----0-------0---|  (1 - - 2 - 3 - 4-et) : fondamentale sur 2 et sur 4-et\n   1 2 3 4 &        (le 4-et tient jusqu'au temps 2 suivant : anticipation)",
+          "diagramme": "Pattern : 1 (silence) & (silence) 2 (fondamentale) & (silence) 3 (silence) & (silence) 4 (silence) & (fondamentale qui anticipe).",
+          "tempo_depart": 70,
+          "paliers": [70, 75, 80, 85],
+          "repetitions": "8 mesures × 3",
+          "critere_reussite": "Pattern régulier à 80 BPM."
+        },
+        {
+          "nom": "1.2 — Tumbao sur I-IV-V",
+          "description": "Tumbao sur la grille E-A-B (I-IV-V), la fondamentale changeant sur l'anticipation. 8 mesures à 75 BPM.",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|--------0-------|\nE|----0-------0---|----5-------7---|\n   1 2 3 4 &  (E | A | B : anticipation du changement d'accord sur le 4-et)",
+          "diagramme": "La clé : quand l'accord change, la nouvelle fondamentale arrive sur le 4-et (ANTICIPÉE), pas sur le temps 1.",
+          "tempo_depart": 70,
+          "paliers": [70, 75, 80, 85],
+          "repetitions": "8 mesures × 3",
+          "critere_reussite": "Tumbao I-IV-V à 85 BPM (critère semaine)."
+        },
+        {
+          "nom": "1.3 — Avec backing latin",
+          "description": "Jouer le tumbao avec un backing latin : se laisser porter, ne pas contredire la clave.",
+          "tablature": "pattern ci-dessus",
+          "diagramme": null,
+          "tempo_depart": 85,
+          "paliers": [],
+          "repetitions": "2 tours",
+          "critere_reussite": "Tumbao qui s'installe dans le groove (2 tours)."
+        }
+      ],
+      "tempo_depart": 70,
+      "paliers_seance": [70, 75, 80, 85],
+      "erreurs_frequentes": [
+        { "erreur": "Jouer le temps 1 (tumbao 'droit')", "solution": "Masquer le temps 1 : frapper le 1 du pied SANS jouer, jusqu'à ce que le silence devienne naturel." },
+        { "erreur": "Anticipation trop courte (le 4-et ne tient pas)", "solution": "Laisser la note sonner jusqu'au temps 2 : la longueur de note crée la propulsion." }
+      ],
+      "criteres_reussite": [
+        "Tumbao I-IV-V à 85 BPM",
+        "2 tours avec backing"
+      ],
+      "application": "Le tumbao complète la palette rythmique (rock, funk, disco, reggae, blues, latin).",
+      "variantes": {
+        "facile": "Pattern sur 1 seul accord à 70 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Tumbao avec la 5te sur le temps 2 (pattern complet) à 85 BPM."
+      },
+      "ressource": { "titre": "Bass Jam Tracks — latin", "auteur": "Bass Jam Tracks", "url": "https://www.youtube.com/@BassJamTracks" }
+    },
+    {
+      "id": "S24-A2",
+      "titre": "Hysteria (extrait B)",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "morceau": "25 min", "enregistrement": "7 min", "notes": "5 min" },
+      "objectif": "Jouer l'extrait simplifié de Hysteria à 100 BPM.",
+      "competence": "Répertoire : rock avancé ; endurance",
+      "explication": "Hysteria (Muse, avec Chris Wolstenholme) est un objectif de long terme (catégorie C) : la ligne complète est un marathon de doubles croches. L'extrait travaillé : la cellule principale, simplifiée et au tempo réduit, qui capture l'énergie du morceau sans exiger l'endurance complète. La technique : gallop simplifié (notes répétées en croches/mixtes), synchronisation main droite-main gauche, puissance contrôlée.",
+      "position_mains": "Cellule sur E/A selon l'extrait ; main droite à 2 doigts (I-M), attaque ferme mais relâchée.",
+      "echauffement": [
+        { "nom": "Alternance I-M", "contenu": "E0 en croches à 90 BPM, 2 min.", "duree": "2 min" },
+        { "nom": "Cellule lente", "contenu": "L'extrait 1 tour à 80 BPM.", "duree": "6 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — La cellule",
+          "description": "Jouer la cellule principale simplifiée (4 mesures) à 85 BPM : alternance de fondamentales et d'octaves, rythme mixte.",
+          "tablature": "G|----------------|----------------|\nD|----------------|--------2-2-2-2-|\nA|--------2-2-2-2-|--0-0-0---------|\nE|--0-0-0---------|----------------|\n   1 & 2 & 3 & 4 &  (cellule type : fondamentales + octaves, à caler sur la ressource)",
+          "diagramme": "Cellule simplifiée : la logique du riff (fondamentale qui monte vers l'octave) est conservée, le rythme est simplifié.",
+          "tempo_depart": 80,
+          "paliers": [80, 85, 90, 95, 100],
+          "repetitions": "4 tours × 3",
+          "critere_reussite": "Cellule propre à 100 BPM (critère semaine)."
+        },
+        {
+          "nom": "2.2 — Endurance",
+          "description": "Jouer la cellule 8 tours de suite à 95 BPM sans pause : c'est un test d'endurance, pas de vitesse.",
+          "tablature": "cellule ci-dessus",
+          "diagramme": null,
+          "tempo_depart": 95,
+          "paliers": [95],
+          "repetitions": "8 tours",
+          "critere_reussite": "8 tours sans chute de tempo ni tension."
+        },
+        {
+          "nom": "2.3 — Avec le morceau",
+          "description": "Jouer 1 tour avec le morceau (la vraie vitesse) : rester si possible, sinon revenir à 100 BPM au métronome.",
+          "tablature": "cellule ci-dessus",
+          "diagramme": null,
+          "tempo_depart": 100,
+          "paliers": [],
+          "repetitions": "1 tour",
+          "critere_reussite": "Essai avec le morceau (réussite non obligatoire : c'est un objectif long terme)."
+        }
+      ],
+      "tempo_depart": 80,
+      "paliers_seance": [80, 85, 90, 95, 100],
+      "erreurs_frequentes": [
+        { "erreur": "Tension de l'avant-bras droit (grip trop fort)", "solution": "Détendre la prise : le médiât tient la basse, les doigts pincent sans serrer. Pauses toutes les 4 mesures." },
+        { "erreur": "Synchronisation perdue (main gauche en retard)", "solution": "Ralentir à 85 BPM et vérifier : chaque note de la main droite doit avoir sa note de main gauche prête AVANT." }
+      ],
+      "criteres_reussite": [
+        "Cellule à 100 BPM",
+        "8 tours d'endurance à 95 BPM"
+      ],
+      "application": "Objectif long terme : la ligne complète à tempo original.",
+      "variantes": {
+        "facile": "Cellule en croches régulières à 90 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Cellule 12 tours à 100 BPM."
+      },
+      "ressource": { "titre": "Songsterr — Hysteria", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+    },
+    {
+      "id": "S24-A3",
+      "titre": "Slap sur tumbao (option) + lecture",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "slap_tumbao": "20 min", "lecture": "14 min", "enregistrement": "5 min" },
+      "objectif": "Jouer le tumbao en slap (optionnel) ; lire une partition latine simple.",
+      "competence": "Slap : fusion funk-latin ; lecture",
+      "explication": "Fusionner les 2 acquis du mois : le tumbao (rythme) et le slap (attaque). Le thumb remplace les doigts sur les fondamentales, les pops habillent les anticipations. C'est un exercice avancé, optionnel : si la coordination résiste, rester au tumbao aux doigts. En lecture : une partition latine simple (4 mesures, tumbao écrit en notation), pour consolider la lecture au service du groove.",
+      "position_mains": "Slap : thumb sur les fondamentales, pop sur les anticipations (optionnel).",
+      "echauffement": [
+        { "nom": "Tumbao doigts", "contenu": "1 tour à 80 BPM.", "duree": "3 min" },
+        { "nom": "Thumb lent", "contenu": "E0 en thumb à 70 BPM, 2 min.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — Tumbao en slap",
+          "description": "Jouer le pattern de tumbao avec le thumb sur les fondamentales et un pop léger sur le 4-et. À 70 puis 80 BPM.",
+          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|----T-------T-p-|  (1 - 2 - 3 - 4-& : thumb sur 2, thumb + pop sur 4-et)\n   1 2 3 4 &",
+          "diagramme": null,
+          "tempo_depart": 70,
+          "paliers": [70, 75, 80],
+          "repetitions": "8 mesures × 2",
+          "critere_reussite": "Pattern slap régulier à 75 BPM (optionnel : si trop difficile, valider en doigts)."
+        },
+        {
+          "nom": "3.2 — Lecture latine",
+          "description": "Lire une partition de 8 mesures : tumbao simplifié écrit (silences, anticipations, fondamentales I-IV-V).",
+          "tablature": "(partition 8 mesures, tumbao I-IV-V, silences sur 1 et 3)",
+          "diagramme": "Partition : clef de Fa, fondamentales en noires sur 2 et croches pointées sur 4-et, silences écrits.",
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75],
+          "repetitions": "3 lectures",
+          "critere_reussite": "Partition lue en 3 essais max."
+        },
+        {
+          "nom": "3.3 — Lecture avec tempo",
+          "description": "Même partition jouée en doigts puis (option) en slap, à 75 BPM.",
+          "tablature": "partition ci-dessus",
+          "diagramme": null,
+          "tempo_depart": 75,
+          "paliers": [75],
+          "repetitions": "2 lectures",
+          "critere_reussite": "Ligne jouée avec le tumbao respecté (silences inclus)."
+        }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70, 75, 80],
+      "erreurs_frequentes": [
+        { "erreur": "Slap sur tumbao : coordination perdue", "solution": "C'est un exercice OPTIONNEL : revenir au tumbao aux doigts sans culpabilité, le slap latin se construira après la formation." },
+        { "erreur": "Lecture : oublier les silences", "solution": "Les silences sont des notes : les compter comme telles (1 sil - 2 note - 3 sil...)." }
+      ],
+      "criteres_reussite": [
+        "Tumbao slap OU doigts validé à 75 BPM",
+        "2 partitions lues"
+      ],
+      "application": "La lecture latine prépare la lecture de la composition finale (S25).",
+      "variantes": {
+        "facile": "Tumbao doigts seulement + partition à 65 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Tumbao slap à 85 BPM + partition jouée de mémoire."
+      },
+      "ressource": { "titre": "StudyBass — Reading Music", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+    },
+    {
+      "id": "S24-A4",
+      "titre": "Composition libre guidée",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "composition": "30 min", "enregistrement": "12 min" },
+      "objectif": "Composer une ligne libre de 4 mesures sur 1 backing, avec au moins 3 techniques différentes.",
+      "competence": "Composition : autonomie",
+      "explication": "Première composition vraiment libre : le choix du backing, du style, des techniques, des silences. Seule contrainte : 4 mesures, au moins 3 techniques parmi (fondamentales, octaves, 3ce/5te, ghosts, notes de passage, approches chromatiques, glissando, vibrato, slap). C'est la synthèse de 6 mois : la ligne doit dire quelque chose.",
+      "position_mains": "Libre.",
+      "echauffement": [
+        { "nom": "Choix du backing", "contenu": "Écouter 3 backings et en choisir 1.", "duree": "4 min" },
+        { "nom": "Palette", "contenu": "Rejouer rapidement 3 techniques (octaves, ghosts, approche).", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — Esquisse",
+          "description": "Improviser 3 prises de 4 mesures sur le backing choisi : noter ce qui revient (les phrases qui plaisent).",
+          "tablature": "libre",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "3 prises",
+          "critere_reussite": "1 phrase retenue."
+        },
+        {
+          "nom": "4.2 — Fixation",
+          "description": "Fixer la ligne : l'écrire (tab ou partition), la jouer 5 fois de suite identique, avec les techniques choisies.",
+          "tablature": "à composer par l'élève",
+          "diagramme": "Contraintes : 4 mesures, 3 techniques min., 1 silence d'au moins 1 temps, 1 fin de phrase claire.",
+          "tempo_depart": 70,
+          "paliers": [70, 75, 80],
+          "repetitions": "5 fois",
+          "critere_reussite": "Ligne stable jouée 5 fois."
+        },
+        {
+          "nom": "4.3 — Enregistrement",
+          "description": "Enregistrer la composition avec le backing, 2 prises.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 prises",
+          "critere_reussite": "Enregistrement archivé : 'Composition n°9 — libre'."
+        }
+      ],
+      "tempo_depart": 70,
+      "paliers_seance": [70, 75, 80],
+      "erreurs_frequentes": [
+        { "erreur": "Surcomposition (trop d'idées en 4 mesures)", "solution": "Une ligne de 4 mesures porte 1-2 idées maximum : simplifier jusqu'à ce que la ligne respire." },
+        { "erreur": "Ne pas fixer (tout improviser)", "solution": "Écrire la ligne : la composition devient répertoire jouable." }
+      ],
+      "criteres_reussite": [
+        "Composition libre de 4 mesures enregistrée",
+        "3 techniques audibles"
+      ],
+      "application": "Cette composition sera présentée au bilan final (S26) comme démonstration de création.",
+      "variantes": {
+        "facile": "2 techniques minimum, à 65 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Composition de 8 mesures avec forme Q-R (question-réponse)."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S24-F",
+      "titre": "Séance facultative — Consolidation",
+      "duree_min": 40,
+      "repartition": { "reprise": "20 min", "tumbao": "10 min", "ecoute": "10 min" },
+      "objectif": "Atteindre les critères manquants ; consolider le tumbao.",
+      "competence": "Consolidation",
+      "explication": "Reprise ciblée + 10 min de tumbao lent + écoute d'un morceau avec tumbao.",
+      "position_mains": "Normale.",
+      "echauffement": [ { "nom": "Tumbao", "contenu": "1 tour à 75 BPM.", "duree": "4 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 70, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
+        { "nom": "F.2 — Écoute tumbao", "description": "Écouter 1 morceau latin : repérer le tumbao (silences, anticipation).", "tablature": null, "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "1 morceau", "critere_reussite": "Anticipation repérée à l'écoute." }
+      ],
+      "tempo_depart": 70,
+      "paliers_seance": [70, 75, 80],
+      "erreurs_frequentes": [ { "erreur": "Grinder le tumbao sans écouter", "solution": "Alterner : 4 mesures de jeu, 4 mesures d'écoute du backing seul." } ],
+      "criteres_reussite": [ "Critères manquants atteints", "Tumbao confortable à 80 BPM" ],
+      "application": "Consigner le morceau écouté.",
+      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Tumbao à 90 BPM avec 5te sur le temps 2." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

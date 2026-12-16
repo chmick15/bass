@@ -1,0 +1,299 @@
+{
+  "semaine": 10,
+  "mois": 3,
+  "titre": "Tierces et Otherside",
+  "theme": "Tierces majeure/mineure sur le manche, accords majeurs et mineurs (R-3-5), riff et couplets d'Otherside, oreille : distinguer M/m",
+  "objectifs_semaine": [
+    "Jouer les tierces majeure et mineure de E, A, D, G (2 formes chacune)",
+    "Distinguer 5 accords majeurs/mineurs à l'oreille (5/5)",
+    "Jouer le riff d'Otherside à 80 BPM et la ligne de fondamentales des couplets",
+    "Composer une ligne R-3-5 sur une grille simple"
+  ],
+  "competences_semaine": ["Intervalles : tierces", "Accords : R-3-5 M/m", "Oreille : majeur/mineur", "Répertoire : Otherside"],
+  "morceau": {
+    "nom": "Red Hot Chili Peppers — Otherside",
+    "categorie": "A",
+    "type": "riff + extrait",
+    "confiance_tab": "exact-simplifie",
+    "note": "Riff principal simplifié + ligne de fondamentales sur la progression du couplet (Fa#m-Ré-La-Mi). La ligne de couplet, basée sur les fondamentales, est l'application directe de la théorie de la semaine."
+  },
+  "bilan": null,
+  "enregistrement_hebdo": "Enregistrer le riff d'Otherside à 80 BPM et la ligne R-3-5 composée.",
+  "seances": [
+    {
+      "id": "S10-A1",
+      "titre": "La tierce : la note qui décide du caractère",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "10 min", "exercices": "22 min", "application": "5 min", "notes": "5 min" },
+      "objectif": "Jouer les tierces majeure (4 cases) et mineure (3 cases) de E, A, D, G, en 2 formes, et comprendre leur rôle.",
+      "competence": "Intervalles : tierces ; fondement des accords",
+      "explication": "La tierce est LA note qui donne son caractère à un accord : tierce majeure = 4 cases au-dessus de la fondamentale (son 'joyeux'), tierce mineure = 3 cases (son 'sombre'). Sur le manche : forme 'corde suivante vers l'aigu' — la tierce majeure est 1 case plus haut que la mineure. Exemples depuis E : tierce mineure G (corde A, case 10, ou corde G à vide... attention : G est la 3ce mineure de E) ; tierce majeure G# (corde E case 4, ou corde A case 11). On privilégie la forme 'même corde +3/+4' et la forme 'corde suivante -2/-1' (plus économique quand on est déjà en position). Comparer E→G et E→G# à l'oreille à chaque exercice : c'est le cœur de la semaine.",
+      "position_mains": "Formes enseignées : tierce mineure = même corde +3 cases, ou corde suivante 2 cases plus bas ; tierce majeure = même corde +4 cases, ou corde suivante 1 case plus bas. Le pouce reste derrière le manche pendant les décalages.",
+      "echauffement": [
+        { "nom": "Contretemps révision", "contenu": "Exercice 1.2 (S9) à 75 BPM.", "duree": "4 min" },
+        { "nom": "Quintes", "contenu": "R-5 dans 4 tonalités à 80 BPM.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — Tierces mineures puis majeures",
+          "description": "Jouer, en noires, pour chaque fondamentale : E→G (min), E→G# (maj), A→C (min), A→C# (maj), D→F (min), D→F# (maj), G→Bb (min), G→B (maj). Même corde +3/+4. Nommer 'mineure' ou 'majeure' à chaque fois.",
+          "tablature": "G|------------------------|\nD|--------------------3-4-|\nA|------------3-4---------|\nE|--3-4-------------------|\n   1 2 3 4 1 2 3 4 1 2 3 4  (E→G min, E→G# maj ; puis A, D, G sur les mesures suivantes)",
+          "diagramme": "Tierces depuis une fondamentale (même corde) : mineure = +3 cases, majeure = +4 cases. Depuis E : G (min) et G# (maj). Depuis A : C et C#. Depuis D : F et F#. Depuis G : Bb et B.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "2 tours complets × 2",
+          "critere_reussite": "2 tours sans fausse note à 70 BPM, en nommant le caractère."
+        },
+        {
+          "nom": "1.2 — Forme économique (corde suivante)",
+          "description": "Mêmes tierces, autre forme : la note de tierce sur la corde du dessous (vers le grave), 2 cases plus bas (mineure) ou 1 case plus bas (majeure). Ex. : E (corde A, case 7) → G (corde E, case 3) et G# (corde E, case 4).",
+          "tablature": "G|--------|--------|\nD|--------|--------|\nA|--7-----|--7-----|\nE|----3---|----4---|\n   1 2 3 4  1 2 3 4  (E→G min puis E→G# maj, forme économique)",
+          "diagramme": "Forme économique : tierce sur la corde du grave, 2 cases plus bas (mineure) ou 1 case plus bas (majeure) par rapport à la fondamentale.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "2 tours",
+          "critere_reussite": "2 tours propres à 70 BPM."
+        },
+        {
+          "nom": "1.3 — Bascule min ↔ maj",
+          "description": "Jouer 8 fois : E→G (min) puis E→G# (maj), en alternance, à l'oreille. Puis A→C / A→C#. Écouter le changement de couleur.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--3-4---|\n   1 2 3 4  (G puis G#, alternés)",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 70],
+          "repetitions": "8 alternances × 2 tonalités",
+          "critere_reussite": "Entendre et décrire à voix haute la différence de caractère."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70, 75],
+      "erreurs_frequentes": [
+        { "erreur": "Confondre tierce mineure (+3) et majeure (+4)", "solution": "Règle mnémotechnique : majeure = 1 case de plus = 'un degré de lumière en plus'. Vérifier au son à chaque exercise." },
+        { "erreur": "Doigt étouffe la corde voisine sur les formes économiques", "solution": "Arquer davantage le doigt qui reste sur la fondamentale." }
+      ],
+      "criteres_reussite": [
+        "8 tierces jouées en 2 formes à 70 BPM",
+        "Bascule min/maj entendue et décrite"
+      ],
+      "application": "Ces tierces sont les briques des accords R-3-5 (séance 3) et de la grille d'Otherside.",
+      "variantes": {
+        "facile": "Tierces depuis E et A seulement, à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Bascule min/maj à 80 BPM en croches, 4 tonalités."
+      },
+      "ressource": { "titre": "StudyBass — Major and Minor Thirds", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+    },
+    {
+      "id": "S10-A2",
+      "titre": "Otherside : riff et ligne de couplet",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "objectif": "Jouer le riff d'Otherside à 80 BPM et la ligne de fondamentales du couplet (Fa#m-Ré-La-Mi).",
+      "competence": "Répertoire ; application des fondamentales",
+      "explication": "Otherside combine un riff identifiable et des couplets qui suivent la progression Fa#m - Ré - La - Mi. Le riff se joue principalement sur la corde A ; la ligne de couplet est un travail de fondamentales : exactement ce qu'un bassiste fait en premier quand il découvre une chanson. Deux compétences en une : le riff (précision) et le suivi de grille (lecture harmonique).",
+      "position_mains": "Riff : corde A, cases 0-4 environ, doigts 1-3. Ligne de couplet : Fa# (corde E case 2), Ré (corde D à vide), La (corde A à vide), Mi (corde E à vide).",
+      "echauffement": [
+        { "nom": "Tierces", "contenu": "Exercice 1.3 à 70 BPM.", "duree": "4 min" },
+        { "nom": "Fondamentales de la grille", "contenu": "Jouer Fa#-Ré-La-Mi en boucle, 4 fois, en noires, en nommant.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — Ligne de fondamentales du couplet",
+          "description": "Jouer la progression Fa#m-Ré-La-Mi en fondamentales tenues, 1 mesure par accord, en boucle. C'est la base des couplets.",
+          "tablature": "G|--------|--------|--------|--------|\nD|--------|--0-----|--------|--------|\nA|--------|--------|--0-----|--------|\nE|--2-----|--------|--------|--0-----|\n   1 2 3 4  1 2 3 4  1 2 3 4  1 2 3 4  (Fa# Ré La Mi, tenues)",
+          "diagramme": "Fondamentales : Fa# = corde E case 2 ; Ré = corde D à vide ; La = corde A à vide ; Mi = corde E à vide.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75, 80],
+          "repetitions": "Boucle de 4 mesures × 4",
+          "critere_reussite": "Boucle sans fausse note à 75 BPM."
+        },
+        {
+          "nom": "2.2 — Le riff d'Otherside",
+          "description": "Apprendre le riff principal (simplifié) sur la corde A, en noires et croches, 8 répétitions.",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--0-0-3-0-2-0---|--0-0-3-0-2-0---|\nE|----------------|----------------|\n   1 & 2 & 3 & 4 & |1 & 2 & 3 & 4 &  (riff simplifié, motif répété)",
+          "diagramme": "Riff simplifié (motif répété) : A-A-C-A-B-A. Doigté : index case 0, majeur case 2, annulaire case 3.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75, 80],
+          "repetitions": "8 répétitions × 3",
+          "critere_reussite": "Riff en boucle à 80 BPM (critère semaine)."
+        },
+        {
+          "nom": "2.3 — Riff + ligne dans le morceau",
+          "description": "Écouter le morceau : repérer où passe le riff et où passe la ligne de couplet. Jouer alternativement l'un puis l'autre avec la chanson (volume bas).",
+          "tablature": "les 2 supports appris",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 passages",
+          "critere_reussite": "Basculer du riff à la ligne au bon moment au moins une fois."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70, 75, 80],
+      "erreurs_frequentes": [
+        { "erreur": "Fausses fondamentales dans la grille (Ré sur corde A case 5 au lieu de D à vide)", "solution": "Les 2 options sont justes ; choisir la plus économique (cordes à vide) et s'y tenir." },
+        { "erreur": "Riff d'Otherside : le motif se déforme à chaque répétition", "solution": "Le riff est un motif FIXE : le rejouer à l'identique. Se filmer pour vérifier." }
+      ],
+      "criteres_reussite": [
+        "Ligne de fondamentales à 75 BPM",
+        "Riff en boucle à 80 BPM"
+      ],
+      "application": "La grille Fa#m-Ré-La-Mi servira de support à la composition R-3-5 (séance 4).",
+      "variantes": {
+        "facile": "Seulement la ligne de fondamentales, à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter la quinte sous chaque fondamentale du couplet (Fa#-Do#, Ré-La, La-Mi, Mi-Si)."
+      },
+      "ressource": { "titre": "Songsterr — Otherside (basse, consultation gratuite)", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+    },
+    {
+      "id": "S10-A3",
+      "titre": "Accords R-3-5 + oreille majeur/mineur",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "theorie": "16 min", "oreille": "18 min", "enregistrement": "5 min" },
+      "objectif": "Construire et jouer les triades majeures et mineures (R-3-5) ; distinguer 5 accords M/m à l'oreille.",
+      "competence": "Théorie : triades ; oreille : accords",
+      "explication": "Un accord majeur = R + tierce majeure + quinte. Un accord mineur = R + tierce mineure + quinte. Une seule note change (la tierce), et tout le caractère bascule. Sur la basse, on 'arpège' l'accord : on joue ses notes l'une après l'autre (R, 3, 5, R octave). C'est le fondement de tout le mois 4 : les lignes de basse sont construites sur ces notes d'accord. À l'oreille : un accord majeur sonne 'lumineux', un mineur 'sombre' — l'exercice du jour automatise cette reconnaissance.",
+      "position_mains": "Arpèges : R (corde A), 3 (corde A ou E), 5 (corde D ou A). Forme de base en position : R = corde A case X, 3 = corde A case X+4 (maj) ou X+3 (min), 5 = corde D case X+2.",
+      "echauffement": [
+        { "nom": "Tierces", "contenu": "Exercice 1.1 à 70 BPM, 1 tour.", "duree": "3 min" },
+        { "nom": "Otherside", "contenu": "Ligne de fondamentales, 1 boucle à 75 BPM.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — Arpèges majeurs et mineurs",
+          "description": "Jouer les arpèges R-3-5-R(octave) de E majeur, E mineur, A majeur, A mineur, en noires, 2 fois chacun, en nommant chaque note.",
+          "tablature": "E majeur : R=E(0) 3=G#(4 corde E) 5=B(A2) oct=E(A7)\nG|--------|--------|\nD|--2-----|--------|\nA|----2---|--2---7-|\nE|--0-4---|--0-----|\n   1 2 3 4  1 2 3 4  (E G# B E | E B G# E, arpège aller-retour)",
+          "diagramme": "Forme en position (root sur corde A, case X) : 3ce maj = corde A case X+4 ; 3ce min = X+3 ; quinte = corde D case X+2 ; octave = corde D case X+7 (ou corde G X+2).",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "2 arpèges × 4 accords",
+          "critere_reussite": "4 arpèges (Em, E, Am, A) joués sans fausse note, notes nommées."
+        },
+        {
+          "nom": "3.2 — TEST oreille : majeur ou mineur ?",
+          "description": "5 accords joués (par un proche ou enregistrés au préalable) : dire majeur ou mineur. Utiliser la basse pour vérifier (rejouer l'arpège de la tonalité entendue).",
+          "tablature": null,
+          "diagramme": "Stratégie : chanter la 3ce entendue ; si elle sonne 'sombre', chercher la 3ce mineure sur le manche et vérifier.",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "5 essais",
+          "critere_reussite": "5/5."
+        },
+        {
+          "nom": "3.3 — Bascule à l'oreille sur la basse",
+          "description": "Jouer E mineur (arpège), puis E majeur, alternativement, en fermant les yeux à chaque 2e tour : ancrer le LIEN entre la sensation et la note (la tierce).",
+          "tablature": "Em : E-G-B-E | E : E-G#-B-E",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [],
+          "repetitions": "4 paires",
+          "critere_reussite": "Décrire la différence à voix haute : 'la tierce monte d'une case et tout s'éclaire'."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "Arpège qui mélange majeur et mineur", "solution": "Écrire les notes de chaque accord AVANT : Em = E-G-B ; E = E-G#-B. Une seule note diffère." },
+        { "erreur": "Reconnaissance des accords au hasard", "solution": "Chanter la tierce entendue avant de répondre : la tierce porte la réponse." }
+      ],
+      "criteres_reussite": [
+        "4 arpèges propres, notes nommées",
+        "5/5 au test majeur/mineur"
+      ],
+      "application": "Retrouver à l'oreille si Othersside est en majeur ou en mineur (réponse : mineur — la Fa#m), en arpégeant les hypothèses.",
+      "variantes": {
+        "facile": "Arpèges de Em et E seulement, à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Test d'oreille avec 8 accords, arpèges en croches à 75 BPM."
+      },
+      "ressource": { "titre": "teoria.com — Tutorials : Triads", "auteur": "José Rodríguez Alvira", "url": "https://www.teoria.com/" }
+    },
+    {
+      "id": "S10-A4",
+      "titre": "Composition : ligne R-3-5 sur grille",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "objectif": "Composer une ligne R-3-5 sur la grille Fa#m-Ré-La-Mi et l'enregistrer.",
+      "competence": "Composition : ligne sur notes d'accord",
+      "explication": "Première ligne construite sur les notes d'accord : pour chaque mesure, on joue au minimum la fondamentale, et on 'habille' avec la tierce et/ou la quinte. Contrainte structurante : chaque mesure commence par la fondamentale de l'accord (c'est le rôle premier de la basse), le reste de la mesure utilise les notes de CET accord. Deux mesures identiques sur le même accord doivent se varier légèrement.",
+      "position_mains": "Arpèges des 4 accords : Fa#m (Fa#-La-Do#), Ré (Ré-Fa#-La), La (La-Do#-Mi), Mi (Mi-Sol#-Si).",
+      "echauffement": [
+        { "nom": "Fondamentales", "contenu": "Grille en fondamentales, 2 boucles à 75 BPM.", "duree": "4 min" },
+        { "nom": "Arpèges express", "contenu": "Arpège de Fa#m puis de Ré, 2 fois chacun.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — Modèle guidé",
+          "description": "Jouer ce modèle 4 fois : mesure 1 = Fa#-La-Do#-Fa# (arpège) ; mesure 2 = Ré-Fa#-La-Ré ; mesure 3 = La-Do#-Mi-La ; mesure 4 = Mi-Sol#-Si-Mi.",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|--------------4-|--7-------------|--------------2-|--7-------------|\nA|------4-7-------|--------5-7-----|------7---------|--------6-9-----|\nE|--2-------------|----------------|--0-------------|----------------|\n   1 2 3 4  (Fa#m: F#-A-C#-F# | Ré: D-F#-A-D | La: A-C#-E-A | Mi: E-G#-B-E)",
+          "diagramme": "Notes d'accord : Fa#m = Fa#-La-Do# ; Ré = Ré-Fa#-La ; La = La-Do#-Mi ; Mi = Mi-Sol#-Si.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "4 répétitions",
+          "critere_reussite": "Modèle joué 4 fois sans fausse note."
+        },
+        {
+          "nom": "4.2 — Composition personnelle",
+          "description": "Composer sa ligne sur la même grille : chaque mesure commence par la fondamentale ; notes autorisées = celles de l'accord de la mesure ; mes. 3 avec un rythme différent de la mes. 1. Écrire, répéter 4 fois.",
+          "tablature": "G|--------|--------|--------|--------|\nD|--------|--------|--------|--------|\nA|--------|--------|--------|--------|\nE|--------|--------|--------|--------|\n   (à composer : 1 mesure par accord, fondamentales en temps 1)",
+          "diagramme": "Contraintes : m1 et m3 = rythmes différents ; chaque mesure = notes de son accord uniquement.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "Boucle × 4",
+          "critere_reussite": "Ligne personnelle jouée 4 fois à l'identique."
+        },
+        {
+          "nom": "4.3 — Enregistrement",
+          "description": "Enregistrer la ligne personnelle (2 prises) + vérifier le critère d'oreille de la semaine.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 prises",
+          "critere_reussite": "Enregistrement archivé."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70, 75],
+      "erreurs_frequentes": [
+        { "erreur": "Notes d'accord mélangées entre les mesures (tierce de Ré jouée sur la mesure de La)", "solution": "Écrire les 3 notes de chaque accord en tête de mesure et s'y référer en jouant." },
+        { "erreur": "Fondamentale absente au temps 1", "solution": "La fondamentale au temps 1 est la règle d'or du bassiste : la verifier sur chaque mesure." }
+      ],
+      "criteres_reussite": [
+        "Modèle guidé joué sans faute",
+        "Ligne personnelle écrite, répétée, enregistrée"
+      ],
+      "application": "Jouer sa ligne avec le morceau Otherside (couplets) : les fondamentales devraient 'coller' à la chanson.",
+      "variantes": {
+        "facile": "Ligne = fondamentales + 1 note d'accord par mesure.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter l'octave de la fondamentale en fin de mesure 2 et 4."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S10-F",
+      "titre": "Séance facultative — Consolidation",
+      "duree_min": 40,
+      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "objectif": "Atteindre les critères manquants ; consolider tierces et arpèges.",
+      "competence": "Consolidation",
+      "explication": "Reprise ciblée + arpèges joués lentement les yeux fermés (mémorisation des formes).",
+      "position_mains": "Normale.",
+      "echauffement": [ { "nom": "Arpèges lents", "contenu": "Em et E, 2 fois chacun, à 60 BPM.", "duree": "4 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
+        { "nom": "F.2 — Arpèges aveugles", "description": "Em, E, Am, A les yeux fermés, à 60 BPM.", "tablature": "4 arpèges", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "4", "critere_reussite": "4/4 sans fausse case." }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [ { "erreur": "Confusion des formes d'arpèges M/m", "solution": "Les jouer dos à dos en disant 'la tierce monte ou non'." } ],
+      "criteres_reussite": [ "Critères manquants atteints", "Formes d'arpèges mémorisées" ],
+      "application": "Consigner les scores de la semaine.",
+      "variantes": { "facile": "2 arpèges (Em, E).", "normale": "Programme décrit.", "difficile": "Arpèges aveugles à 75 BPM." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

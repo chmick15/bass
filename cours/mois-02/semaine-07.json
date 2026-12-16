@@ -1,0 +1,302 @@
+{
+  "semaine": 7,
+  "mois": 2,
+  "titre": "Quinte et déplacements",
+  "theme": "La quinte juste (2 positions), intervalles R-5, changements de position économiques, croches sur 2 cordes, ligne sur pédale",
+  "objectifs_semaine": [
+    "Jouer la quinte juste de E, A, D, G dans 2 positions différentes, à 80 BPM",
+    "Reconnaître la quinte à l'oreille (8/10)",
+    "Enchaîner des croches sur 2 cordes à 85 BPM sans dérapage",
+    "Composer une ligne sur pédale utilisant fondamentale et quinte"
+  ],
+  "competences_semaine": ["Intervalles : quinte", "Déplacements de position", "Rythme : croches sur 2 cordes", "Composition : R-5"],
+  "morceau": {
+    "nom": "Riff original R4 (pédale + quinte)",
+    "categorie": "A",
+    "type": "composition",
+    "confiance_tab": "arrangement-pedagogique",
+    "note": "Semaine d'outillage harmonique : le R-5 ('power') prépare les grilles d'accords du mois 4 et le jeu sur backing track."
+  },
+  "bilan": null,
+  "enregistrement_hebdo": "Enregistrer l'exercice R-5 dans 4 tonalités et la composition sur pédale.",
+  "seances": [
+    {
+      "id": "S07-A1",
+      "titre": "La quinte juste : la note compagne",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "10 min", "exercices": "22 min", "application": "5 min", "notes": "5 min" },
+      "objectif": "Jouer la quinte juste au-dessus de E, A, D et G, en 2 positions différentes chacune, proprement à 80 BPM.",
+      "competence": "Intervalles : quinte ; formes de manche",
+      "explication": "La quinte est la note la plus stable après la fondamentale : elle la 'soutient'. C'est la base du jeu rock ('power') et le premier outil d'habillage d'une ligne. Deux formes de quinte au-dessus : 1) même corde, 7 cases plus haut (fonctionne partout) ; 2) corde suivante vers l'aigu, 2 cases plus haut (la forme 'power', valable quand la fondamentale est sur les cordes E ou A). Exemples : E (corde E, case 0) → quinte B : corde E case 7, ou corde A case 2 ; A (corde A, case 0) → quinte E : corde A case 7, ou corde D case 2. La forme 'corde suivante + 2' est la plus économique : c'est elle qu'on automatisera.",
+      "position_mains": "Forme 'corde suivante + 2' : l'index reste sur la fondamentale, l'annulaire (ou le majeur) descend d'une corde et monte de 2 cases. La main ne pivote pas : les doigts s'arquent au-dessus des cordes.",
+      "echauffement": [
+        { "nom": "Pentatonique", "contenu": "Aller-retour à 80 BPM.", "duree": "4 min" },
+        { "nom": "Riff BJ", "contenu": "1 boucle à 75 BPM.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — R-5, la forme économique",
+          "description": "Jouer fondamentale puis quinte, 8 fois, pour E, A, D, G (en noires) : E(0)→B (corde A, case 2, forme 'power') ; A(0)→E (corde D, case 2, forme 'power') ; D(0)→A (corde A à vide : la quinte de D est en dessous, sur la corde du grave à vide) ; G(0)→D (corde D à vide, même principe).",
+          "tablature": "G|--------|--------|--------|--------|\nD|--------|--2-----|--0-----|--------|\nA|--2-----|--------|--------|--0-----|\nE|--0-----|--0-----|--------|--------|\n   1 2 3 4  1 2 3 4  1 2 3 4  1 2 3 4  (E-B, A-E, D-A, G-D)",
+          "diagramme": "Formes de la quinte au-dessus : même corde +7 cases (toujours valable) ; corde suivante vers l'aigu +2 cases ('power', pour roots sur cordes E et A). Pour D et G à vide, la quinte se joue sur la corde du dessous (vers le grave) à vide : D→A (corde A, case 0), G→D (corde D, case 0). À ne pas confondre avec l'octave (corde suivante +7 depuis une corde à vide, ou 2 cordes vers l'aigu +2 cases).",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75, 80],
+          "repetitions": "8 fois par tonalité × 2 tours",
+          "critere_reussite": "4 tonalités enchaînées sans chercher, à 80 BPM."
+        },
+        {
+          "nom": "1.2 — R-5, forme longue (même corde +7)",
+          "description": "Mêmes quintes mais sur la même corde : E(0)→B(7), A(0)→E(7), D(0)→A(7). Écouter : même intervalle, position différente. En croches, 4 fois chacune.",
+          "tablature": "G|----------------|\nD|------------7-7-|\nA|------7-7-------|\nE|--0-0-----------|\n   1 & 2 & 3 & 4 &  (E→B même corde, puis A→E, puis D→A)",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "4 fois par tonalité",
+          "critere_reussite": "Forme longue jouée proprement ; le lien sonore R→5 est identique dans les deux formes."
+        },
+        {
+          "nom": "1.3 — Croix de quintes",
+          "description": "En croches, jouer le motif : E-B-E-B puis A-E-A-E puis D-A-D-A. L'alternance i-m et le muting inter-cordes travaillent ensemble.",
+          "tablature": "G|----------------|----------------|----------------|\nD|----------------|--2-2-----------|----------------|\nA|--------2-2-----|--------0-0-----|--------0-0-----|\nE|--0-0-----------|----------------|--0-0-----------|\n   1 & 2 & 3 & 4 & |1 & 2 & 3 & 4 & |1 & 2 & 3 & 4 &",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75, 80, 85],
+          "repetitions": "3 tours complets",
+          "critere_reussite": "3 tours sans note parasite à 80 BPM (85 en critère semaine)."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70, 75, 80, 85],
+      "erreurs_frequentes": [
+        { "erreur": "Confondre quinte (R-5) et octave sur le manche", "solution": "Jouer E→B (quinte, corde A case 2) puis E→E (octave, corde A case 7) dos à dos, 10 fois : écouter la différence ET mémoriser la distance des doigts. Le doigt apprend avant la théorie." },
+        { "erreur": "Résonances parasites lors des croisements de cordes rapides", "solution": "Paume de la main droite posée près du chevalet + étouffement par le doigt qui a fini de jouer." },
+        { "erreur": "Déplacement saccadé vers la corde du dessous", "solution": "Le coude se rapproche légèrement du corps pour descendre d'une corde ; mouvement du bras entier, pas du poignet seul." }
+      ],
+      "criteres_reussite": [
+        "4 quintes en 2 formes, sans chercher, à 80 BPM",
+        "Croix de quintes à 85 BPM sans résonance parasite"
+      ],
+      "application": "Reprendre le riff de Billie Jean et remplacer une note par sa quinte : entendre la couleur 'plus pleine'.",
+      "variantes": {
+        "facile": "Forme économique seulement, à 65 BPM, en noires.",
+        "normale": "Programme décrit.",
+        "difficile": "Croix de quintes à 85 BPM + quinte de la case 3 (G) : G→D (D0) et G(3)→D(10 même corde)."
+      },
+      "ressource": { "titre": "StudyBass — Intervals on the Bass", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+    },
+    {
+      "id": "S07-A2",
+      "titre": "Déplacements et croches sur 2 cordes",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "application": "7 min", "enregistrement": "3 min" },
+      "objectif": "Déplacer sa position en gardant le tempo : croches continues sur 2 cordes avec décalages de cases.",
+      "competence": "Main gauche : changements de position fluides",
+      "explication": "Le changement de position est le moment où tout dérape si on n'a pas de méthode. Règle des 3 temps : 1) anticiper — pendant la dernière note de la position, le regard et les doigts se préparent ; 2) glisser — le pouce ET la main se déplacent ensemble, comme un bloc ; 3) ancrer — le premier doigt de la nouvelle position se pose avec assurance (pas de tâtonnement). On répète le déplacement seul, sans jouer de note : le geste se mémorise comme un mouvement, pas comme une suite de cases.",
+      "position_mains": "Pouce collé derrière le manche (il se déplace avec la main), doigts au-dessus de leurs cases, épaules basses.",
+      "echauffement": [
+        { "nom": "Quintes", "contenu": "Exercice 1.3 à 80 BPM, 1 tour.", "duree": "4 min" },
+        { "nom": "Déplacements à sec", "contenu": "Position cases 1-4 → glisser en position 5-8 → revenir. Sans jouer. 10 fois.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — Glissando de position",
+          "description": "Jouer 2 croches sur E case 3, glisser la main (sans quitter la corde) jusqu'à la case 7, jouer 2 croches, revenir. Le glissando s'entend : c'est normal et musical.",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|----------------|\nE|--3-3-/7-7-/3-3-|--3-3-/7-7-/3-3-|\n   1 & 2 & 3 & 4 &  |1 & 2 & 3 & 4 &",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "6 tours",
+          "critere_reussite": "Le glissando arrive exactement sur le temps, à 70 BPM."
+        },
+        {
+          "nom": "2.2 — Croches sur 2 cordes avec décalage",
+          "description": "Jouer en croches continues : E case 3 (4 croches) puis A case 3 (4 croches), puis E case 3, A case 5 (décalage +2), puis E case 3, A case 1 (décalage -2). La régularité prime sur la vitesse.",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|--------3-3-3-3-|--------3-3-3-3-|--------5-5-5-5-|--------1-1-1-1-|\nE|--3-3-3-3-------|--3-3-3-3-------|--3-3-3-3-------|--3-3-3-3-------|\n   1 & 2 & 3 & 4 & |1 & 2 & 3 & 4 & |1 & 2 & 3 & 4 & |1 & 2 & 3 & 4 &",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75, 80, 85],
+          "repetitions": "2 tours complets × 3",
+          "critere_reussite": "Croches continues sans trou au changement de corde, à 80 BPM (85 en critère semaine)."
+        },
+        {
+          "nom": "2.3 — R-5 avec déplacements",
+          "description": "En croches : E(0)-B(A2) 1 mesure, puis descendre d'un ton : D(0)-A(A0) 1 mesure, puis G(0)-D(D0) 1 mesure. Les fondamentales descendent, les formes restent identiques.",
+          "tablature": "G|----------------|----------------|----------------|\nD|----------------|--------0-0-0-0-|----------------|\nA|--------2-2-2-2-|--------0-0-0-0-|--------0-0-0-0-|\nE|--0-0-0-0-0-0-0-|--0-0-0-0-------|--------0-0-0-0-|\n   1 & 2 & 3 & 4 & |1 & 2 & 3 & 4 & |1 & 2 & 3 & 4 &  (E-B, D-A, G-D... vérifier G: G0→D = D0 corde D)",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "3 tours",
+          "critere_reussite": "3 tours sans fausse note à 70 BPM."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70, 75, 80, 85],
+      "erreurs_frequentes": [
+        { "erreur": "Le pouce 'saute' pendant le déplacement (il se détache du manche)", "solution": "Le pouce glisse en restant en contact : c'est lui qui guide la main." },
+        { "erreur": "Trou rythmique au changement de position", "solution": "Le déplacement se prépare pendant la note précédente : on bouge AVANT d'avoir fini de jouer." },
+        { "erreur": "Tension de l'épaule pendant les glissements", "solution": "Secouer l'épaule entre les séries ; vérifier que la sangle/basse est à bonne hauteur (basse pas trop basse)." }
+      ],
+      "criteres_reussite": [
+        "Glissando de position pile sur le temps à 70 BPM",
+        "Croches sur 2 cordes sans trou à 85 BPM (critère semaine)"
+      ],
+      "application": "Ces déplacements serviront dès la semaine 8 (riff de Another One Bites the Dust, cases 0-7 de la corde E).",
+      "variantes": {
+        "facile": "Exercice 2.2 sans les décalages (case 3 partout), à 65 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Exercice 2.2 avec décalages ±4 cases, à 80 BPM."
+      },
+      "ressource": { "titre": "TalkingBass — Position Shifting (leçons gratuites)", "auteur": "Mark J Smith", "url": "https://www.talkingbass.net/" }
+    },
+    {
+      "id": "S07-A3",
+      "titre": "Oreille : la quinte + théorie des intervalles",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "oreille": "20 min", "theorie": "14 min", "enregistrement": "5 min" },
+      "objectif": "Reconnaître la quinte à l'oreille (8/10) ; comprendre les intervalles simples (R, 2de, 3ce, 4te, 5te, octave).",
+      "competence": "Oreille : quinte ; théorie : intervalles",
+      "explication": "La quinte sonne 'pleine' et stable : c'est l'intervalle des hymnes et des débuts de chansons héroïques. Astuce de reconnaissance : chanter 'Twinkle Twinkle' (ou 'Ah ! vous dirai-je maman') — les deux premières notes montent d'une quinte. Un intervalle = une distance entre 2 notes, comptée en demi-tons (cases) : 2 cases = 2de, 4 cases = 3ce majeure, 5 cases = 4te, 7 cases = 5te, 12 cases = octave. Sur le manche : on peut compter les cases, mais on mémorise surtout les FORMES (déjà vues : octave, quinte).",
+      "position_mains": "Normale.",
+      "echauffement": [
+        { "nom": "Quintes chantées", "contenu": "Jouer R-5 (E-B) et le chanter, 8 fois.", "duree": "3 min" },
+        { "nom": "Riff BJ", "contenu": "1 boucle à 75 BPM.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — Reconnaître la quinte",
+          "description": "20 paires : tantôt unisson, tantôt octave, tantôt quinte (mélangées). Dire laquelle. Utiliser l'astuce de la chanson.",
+          "tablature": "paires générées : root (case 0 ou 3) + 2de note (même note / +7 cases / octave)",
+          "diagramme": "Astuces chantées : unisson = même note ; quinte = début de 'Twinkle Twinkle' ; octave = 'Somewhere Over the Rainbow' (les 2 premières notes).",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "20 essais",
+          "critere_reussite": "8/10 sur les quintes ; 16/20 global."
+        },
+        {
+          "nom": "3.2 — Jouer l'interval demandé",
+          "description": "On donne une fondamentale (E, A, D ou G) et un intervalle (quinte ou octave) : le jouer immédiatement, dans la forme la plus économique. 12 essais.",
+          "tablature": "ex. : 'quinte de D' → D(0) + A(A0 ou D7)",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "12 essais",
+          "critere_reussite": "10/12 joués sans chercher plus de 2 s."
+        },
+        {
+          "nom": "3.3 — Théorie : la carte des intervalles",
+          "description": "Tracer la carte : corde E, cases 0-12, en notant le nom de l'intervalle par rapport à E (unisson 0, 2de 2, 3ce 4, 4te 5, 5te 7, octave 12). Vérifier en jouant.",
+          "tablature": "E|--0---2---4---5---7--------12--\n     R   2de 3ce 4te 5te       oct",
+          "diagramme": "Intervalles depuis E (corde E, cases 0-12) : 0=R, 2=2de (F#), 4=3ce (G#), 5=4te (A), 7=5te (B), 12=octave (E).",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 tours de vérification",
+          "critere_reussite": "Carte complète et jouée sans erreur."
+        }
+      ],
+      "tempo_depart": null,
+      "paliers_seance": [],
+      "erreurs_frequentes": [
+        { "erreur": "Confondre 4te et 5te à l'oreille", "solution": "La 5te sonne 'stable/pleine', la 4te sonne 'en attente' (comme une question). Comparer E→A et E→B dix fois de suite." },
+        { "erreur": "Compter les cases en partant de 1", "solution": "La fondamentale est la case 0 : la quinte est 7 cases PLUS HAUT, donc à la case 7." }
+      ],
+      "criteres_reussite": [
+        "8/10 quintes reconnues",
+        "10/12 intervalles joués à la demande",
+        "Carte des intervalles complétée"
+      ],
+      "application": "Repérer une quinte dans un morceau écouté (les riffs 'héroïques' en abondent).",
+      "variantes": {
+        "facile": "Test sur unisson/octave/quinte seulement, 10 essais.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter la 4te au test et à la carte."
+      },
+      "ressource": { "titre": "teoria.com — Exercises : Intervals", "auteur": "José Rodríguez Alvira", "url": "https://www.teoria.com/" }
+    },
+    {
+      "id": "S07-A4",
+      "titre": "Composition : ligne sur pédale avec R et 5",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "objectif": "Composer une ligne de 4 mesures sur pédale E utilisant uniquement fondamentale et quinte, à enregistrer.",
+      "competence": "Composition : langage R-5",
+      "explication": "Avec seulement 2 notes (R et 5), on peut déjà faire un groove : la variété vient du RYTHME. C'est la leçon de la semaine : la richesse d'une ligne vient d'abord du rythme, ensuite des notes. Structure imposée : 4 mesures sur pédale E, où la quinte B apparaît au moins 4 fois, avec au moins 2 rythmes différents.",
+      "position_mains": "E à vide, B sur corde A case 2 (forme économique).",
+      "echauffement": [
+        { "nom": "Croix de quintes", "contenu": "Exercice 1.3 à 80 BPM, 1 tour.", "duree": "4 min" },
+        { "nom": "Groove R-5", "contenu": "Jouer ce groove modèle 4 fois : E(tenue) B B E(tenue) B(tenue).", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — Groove modèle",
+          "description": "Jouer ce groove R-5 en boucle, 4 fois : c'est le point de départ rythmique.",
+          "tablature": "G|--------|--------|\nD|--------|--------|\nA|------2-|------2-|\nE|--0-----|--0-0---|\n   1 2 3 4  1 2 3 4  (E tenue, B B | E tenue, E courte + B)",
+          "diagramme": null,
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75],
+          "repetitions": "4 boucles × 2",
+          "critere_reussite": "Groove régulier à 75 BPM."
+        },
+        {
+          "nom": "4.2 — Composition R4",
+          "description": "Composer 4 mesures sur pédale E : uniquement E et B ; B joué au moins 4 fois ; au moins 2 figures rythmiques différentes ; fin sur E. Écrire puis répéter 4 fois.",
+          "tablature": "G|--------|--------|--------|--------|\nD|--------|--------|--------|--------|\nA|--------|--------|--------|--------|\nE|--------|--------|--------|--------|\n   (à composer : uniquement E et B, 4 mesures)",
+          "diagramme": "Contraintes : notes E (corde E à vide) et B (corde A case 2) ; mes. 1-3 libres ; mes. 4 finit sur E.",
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75, 80],
+          "repetitions": "Boucle × 4",
+          "critere_reussite": "R4 joué 4 fois à l'identique au meilleur tempo."
+        },
+        {
+          "nom": "4.3 — Enregistrement + tests",
+          "description": "Enregistrer R4 + vérifier le critère d'oreille de la semaine (quintes) si pas encore atteint.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 prises",
+          "critere_reussite": "Enregistrement archivé ; tests complétés."
+        }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70, 75, 80],
+      "erreurs_frequentes": [
+        { "erreur": "Ligne monotone (toujours le même rythme)", "solution": "Piocher dans ses rythmes déjà écrits (S2, S4, S6) : recycler, c'est composer." },
+        { "erreur": "Quinte jouée avec hesitation entre A2 et E7", "solution": "Décider d'UNE forme pour cette composition (A2 recommandée) et s'y tenir." }
+      ],
+      "criteres_reussite": [
+        "R4 écrit, répété, enregistré",
+        "Critères d'oreille de la semaine validés"
+      ],
+      "application": "Jouer R4 sur un backing track ou drone de E : la ligne tient-elle 2 minutes sans s'ennuyer ? Si oui, elle est bonne.",
+      "variantes": {
+        "facile": "2 mesures au lieu de 4, à 65 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter l'octave de B (corde D case 9 ou corde G case 4) comme 3e note autorisée."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S07-F",
+      "titre": "Séance facultative — Consolidation",
+      "duree_min": 40,
+      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "objectif": "Atteindre les critères manquants ; consolider les formes R-5.",
+      "competence": "Consolidation",
+      "explication": "Reprise ciblée habituelle + travail des formes R-5 les yeux fermés (mémorisation tactile).",
+      "position_mains": "Normale.",
+      "echauffement": [ { "nom": "Quintes lentes", "contenu": "R-5 dans 4 tonalités à 65 BPM, les yeux fermés.", "duree": "5 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
+        { "nom": "F.2 — Formes tactiles", "description": "R-5 et octave dans 4 tonalités, les yeux fermés, alternées au hasard.", "tablature": "formes R-5 et octave", "diagramme": null, "tempo_depart": 65, "paliers": [], "repetitions": "8 formes", "critere_reussite": "8/8 sans fausse case." }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [ { "erreur": "Confusion octave/quinte en jeu aveugle", "solution": "Les jouer dos à dos 10 fois : la main mémorise la différence de distance (octave = +2 cases corde suivante ; quinte = même case corde suivante — vérifier au son à chaque fois)." } ],
+      "criteres_reussite": [ "Critères manquants atteints", "Formes R-5/octave automatiques" ],
+      "application": "Consigner le meilleur tempo des croix de quintes.",
+      "variantes": { "facile": "Formes en noires, à 60 BPM.", "normale": "Programme décrit.", "difficile": "Formes en croches à 80 BPM, les yeux fermés." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

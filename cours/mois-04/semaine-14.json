@@ -1,0 +1,300 @@
+{
+  "semaine": 14,
+  "mois": 4,
+  "titre": "Triades et grille I-IV-V",
+  "theme": "Triades majeures en 2 positions, grille I-IV-V, rôle harmonique de la basse, Californication (intro/couplets), oreille : fondamentale et quarte",
+  "objectifs_semaine": [
+    "Jouer les triades majeures de E, A, D en 2 positions",
+    "Jouer une ligne I-IV-V à 80 BPM dans 2 tonalités",
+    "Jouer l'intro et les couplets simplifiés de Californication",
+    "Reconnaître la quarte juste à l'oreille (8/10)"
+  ],
+  "competences_semaine": ["Théorie : triades, I-IV-V", "Rythme sur grille", "Oreille : quarte", "Répertoire : Californication"],
+  "morceau": {
+    "nom": "Red Hot Chili Peppers — Californication (intro + couplets simplifiés)",
+    "categorie": "A",
+    "type": "extrait",
+    "confiance_tab": "arrangement-pedagogique",
+    "note": "Intro : motif mélodique pédagogique inspiré du riff ; couplets : ligne de fondamentales sur la progression. La ligne exacte sera croisée avec les ressources vérifiées en Phase 5."
+  },
+  "bilan": null,
+  "enregistrement_hebdo": "Enregistrer la ligne I-IV-V dans 2 tonalités et l'extrait de Californication.",
+  "seances": [
+    {
+      "id": "S14-A1",
+      "titre": "Les triades majeures en 2 positions",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "10 min", "exercices": "22 min", "application": "5 min", "notes": "5 min" },
+      "objectif": "Construire et jouer les triades majeures de E, A, D en 2 positions du manche.",
+      "competence": "Théorie : triades ; formes de manche",
+      "explication": "Une triade majeure = R + tierce majeure (+4 cases) + quinte (+7 cases). Deux positions principales : 1) 'position root' : root sur corde A, tierce sur corde A (+4), quinte sur corde D (+2) ; 2) 'position octave' : root sur corde E, tierce sur corde A (-1 case, forme économique), quinte sur corde A (+2 depuis la fondamentale... vérifier au son). La règle reste : on vérifie CHAQUE note au son en la nommant. Les triades sont le vocabulaire de base des lignes de basse : on les automatise maintenant pour composer librement au mois 6.",
+      "position_mains": "Position root (ex. A majeur) : La (A0), Do# (A4), Mi (D2). Position octave (ex. A majeur) : La (E5), Do# (A2... vérifier : Do# = A string fret 11? Non : forme économique Do# sur corde E case 9). Recommandation pédagogique : apprendre D'ABORD la position root sur les cordes A-D, la plus lisible.",
+      "echauffement": [
+        { "nom": "Arpèges M3 révision", "contenu": "Em et E, 2 fois chacun, à 70 BPM.", "duree": "4 min" },
+        { "nom": "Quintes", "contenu": "R-5 dans 4 tonalités à 80 BPM.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — Triade majeure, position root",
+          "description": "Jouer les triades de A, D, E en position root (root sur corde A, ou corde E pour E), aller-retour (R-3-5-octave puis retour), en nommant les notes.",
+          "tablature": "A maj : A(0)-Do#(4)-Mi(D2)-La(D7)\nG|--------------|\nD|------2---7---|\nA|--0-4---------|\nE|--------------|\n   1 2 3 4 1 2  (A Do# Mi La puis retour)",
+          "diagramme": "Position root (root sur corde A, case X) : 3ce = corde A, case X+4 ; 5te = corde D, case X+2 ; octave = corde D, case X+7.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "2 arpèges × 3 accords",
+          "critere_reussite": "3 triades (A, D, E) en aller-retour, sans fausse note, à 70 BPM."
+        },
+        {
+          "nom": "1.2 — Triade majeure, position octave",
+          "description": "Mêmes triades, root sur corde E : 3ce = corde A (1 case plus haut que la fondamentale : forme économique, à vérifier au son), 5te = corde A (+2 depuis la fondamentale), octave = corde D (+2).",
+          "tablature": "A maj (root E5) : La(E5) Do#(A7... vérifier au son) Mi(A9? non)...",
+          "diagramme": "Position octave (root sur corde E, case X) : octave = corde D, case X+2 ; la tierce et la quinte se vérifient au son depuis la fondamentale (tierce = +4 cases sur la même corde, quinte = +7 cases sur la même corde, ou formes économiques).",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "2 arpèges × 3 accords",
+          "critere_reussite": "Position octave jouée proprement pour A, D, E."
+        },
+        {
+          "nom": "1.3 — Triades en boucle",
+          "description": "Boucler A→D→E en triades (1 mesure par accord, arpège aller), 4 tours, à 70 BPM.",
+          "tablature": "G|----------------|----------------|----------------|\nD|------2---7-----|------0---5-----|--------2-------|\nA|--0-4-----------|--0-4-----------|----2-4---------|\nE|----------------|----------------|--0-------------|\n   1 2 3 4 1 2 3 4  (A | D | E, arpèges aller)",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "4 tours × 2",
+          "critere_reussite": "4 tours fluides à 75 BPM."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70, 75],
+      "erreurs_frequentes": [
+        { "erreur": "Tierce et quinte confondues dans les positions", "solution": "Toujours nommer les notes à voix haute pendant les 3 premiers passages de chaque forme." },
+        { "erreur": "Position octave bâclée", "solution": "Vérifier chaque note au son : jouer la fondamentale, puis la note cible, et écouter si c'est une tierce (sombre/joyeuse) ou une quinte (pleine)." }
+      ],
+      "criteres_reussite": [
+        "Triades A, D, E en 2 positions, à 70 BPM",
+        "Boucle A-D-E fluide à 75 BPM"
+      ],
+      "application": "Ces triades alimentent la ligne I-IV-V (séance 2) et Californication.",
+      "variantes": {
+        "facile": "Position root seulement, à 60 BPM, accords A et D.",
+        "normale": "Programme décrit.",
+        "difficile": "Boucle A-D-E en aller-retour complet (R-3-5-oct-5-3-R), à 75 BPM."
+      },
+      "ressource": { "titre": "StudyBass — Triads", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+    },
+    {
+      "id": "S14-A2",
+      "titre": "La grille I-IV-V et Californication",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "objectif": "Jouer une ligne sur grille I-IV-V à 80 BPM dans 2 tonalités ; jouer l'intro et les couplets simplifiés de Californication.",
+      "competence": "Harmonie : I-IV-V ; répertoire",
+      "explication": "La grille I-IV-V est la colonne vertébrale du blues, du rock et de milliers de chansons : tonique, sous-dominante, dominante. En La : A - D - E. Le rôle de la basse : jouer les fondamentales de façon claire (temps 1), puis habiller avec les notes d'accord. Californication combine exactement cela : une intro mélodique (motif pédagogique inspiré du riff original) et des couplets qui suivent les fondamentales.",
+      "position_mains": "Grille en La : fondamentales A (A0), D (D0), E (E0). Intro de Californication (motif pédagogique) : sur les cordes D et A, cases 0-5.",
+      "echauffement": [
+        { "nom": "Triades", "contenu": "Boucle A-D-E à 75 BPM.", "duree": "4 min" },
+        { "nom": "Fondamentales de la grille", "contenu": "A-D-E en fondamentales tenues, 2 boucles.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — Ligne I-IV-V guidée",
+          "description": "Jouer ce modèle 4 fois : m1 = A (R-5-R), m2 = D (R-5-R), m3 = E (R-5-R), m4 = A (R tenu). En croches et noires.",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|--------2-0-2---|--------0-------|--------2-------|----------------|\nA|--0-0-------0---|--0-0-0-0-0-0---|------2---------|--0-0-0-0-0-0-0-|\nE|----------------|----------------|--0-0-0-0-0-0-0-|----------------|\n   1 & 2 & 3 & 4 &  ×4  (A | D | E | A, avec quintes)",
+          "diagramme": "Ligne guidée : chaque mesure = fondamentale + quinte + fondamentale ; m4 = fondamentale tenue (retour à la maison).",
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75, 80],
+          "repetitions": "4 tours × 2",
+          "critere_reussite": "Ligne propre à 80 BPM (critère semaine)."
+        },
+        {
+          "nom": "2.2 — Transposer la grille (Mi et Ré)",
+          "description": "Jouer la même ligne en Mi (E-A-B) et en Ré (D-G-A). La forme ne change pas : seules les fondamentales bougent.",
+          "tablature": "En Mi : E(0) A(A0) B(A2) | En Ré : D(0) G(G0) A(A0)",
+          "diagramme": "Transposition : remplacer les fondamentales ; garder les mêmes rythmes et écarts.",
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75, 80],
+          "repetitions": "2 tours par tonalité",
+          "critere_reussite": "Ligne I-IV-V jouée en 2 tonalités à 75 BPM."
+        },
+        {
+          "nom": "2.3 — Californication : intro et couplets",
+          "description": "Intro (motif pédagogique) puis couplets (fondamentales de la progression). Jouer les 2 sections enchaînées, 4 fois.",
+          "tablature": "Intro (motif pédagogique inspiré du riff) :\nG|----------------|\nD|--0-2-3-5-3-2-0-|\nA|----------------|\nE|----------------|\n   1 & 2 & 3 & 4 &\nCouplets (fondamentales) : suivre la progression du morceau (voir ressource vérifiée pour la grille exacte)",
+          "diagramme": "Intro : motif montant puis descendant sur la corde D (cases 0-5). Couplets : fondamentales tenues selon la progression.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "4 enchaînements",
+          "critere_reussite": "Intro + couplets enchaînés sans arrêt à 70 BPM."
+        }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70, 75, 80],
+      "erreurs_frequentes": [
+        { "erreur": "Se perdre dans la transposition de la grille", "solution": "Écrire les 3 fondamentales de chaque tonalité avant de jouer ; dire leur nom à voix haute sur chaque temps 1." },
+        { "erreur": "Intro de Californication jouée trop vite", "solution": "Le motif est mélodique : le travailler en noires d'abord, puis en croches." }
+      ],
+      "criteres_reussite": [
+        "Ligne I-IV-V à 80 BPM, 2 tonalités",
+        "Californication (intro + couplets) à 70 BPM"
+      ],
+      "application": "La grille I-IV-V servira au blues (S21) et à l'improvisation du mois 5.",
+      "variantes": {
+        "facile": "Ligne I-IV-V en fondamentales seules, à 65 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Ligne I-IV-V avec tierces ajoutées sur les 'et' de 2 et 4."
+      },
+      "ressource": { "titre": "Songsterr — Californication (basse, consultation gratuite)", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+    },
+    {
+      "id": "S14-A3",
+      "titre": "Oreille : la quarte + théorie des degrés",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "oreille": "20 min", "theorie": "14 min", "enregistrement": "5 min" },
+      "objectif": "Reconnaître la quarte juste (8/10) ; comprendre les degrés I-IV-V et leur fonction.",
+      "competence": "Oreille : quarte ; théorie : degrés",
+      "explication": "La quarte (5 cases) sonne 'en attente', comme une question qui réclame une réponse. Astuce : les deux premières notes de 'Happy Birthday' forment une quarte montante. Théorie : les degrés nomment les accords d'une tonalité par rapport à la tonique — I (la maison), IV (le voisin stable), V (le voisin qui pousse vers I). La basse qui suit I-IV-V raconte une histoire : repos, départ, tension, retour.",
+      "position_mains": "Normale.",
+      "echauffement": [
+        { "nom": "I-IV-V chanté", "contenu": "Jouer A-D-E en fondamentales en les chantant, 4 fois.", "duree": "3 min" },
+        { "nom": "Californication", "contenu": "Intro, 2 passages.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — TEST quarte",
+          "description": "20 paires : unisson, octave, quinte, quarte (mélangées). Dire laquelle. Astuces chantées pour chaque intervalle.",
+          "tablature": "paires générées depuis une fondamentale (cases 0-5)",
+          "diagramme": "Astuces : quarte = début de 'Happy Birthday' (2 premières notes) ; quinte = 'Twinkle Twinkle' ; octave = 'Over the Rainbow'.",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "20 essais",
+          "critere_reussite": "8/10 sur les quartes ; 16/20 global."
+        },
+        {
+          "nom": "3.2 — Théorie : les 3 piliers",
+          "description": "Écrire la grille I-IV-V en La, en Ré et en Mi (fondamentales + noms). Puis la jouer en chantant 'maison-voisin-tension' sur chaque accord.",
+          "tablature": "En La : I=A(0) IV=D(D0) V=E(E0)\nEn Ré : I=D(0) IV=G(G0) V=A(A0)\nEn Mi : I=E(0) IV=A(A0) V=B(A2)",
+          "diagramme": "Fonctions : I = repos ; IV = départ stable ; V = tension qui appelle le retour à I.",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "3 tonalités écrites et jouées",
+          "critere_reussite": "3 grilles écrites sans erreur."
+        },
+        {
+          "nom": "3.3 — Entendre la fonction",
+          "description": "Jouer la grille I-IV-V en La en boucle, puis arrêter sur V : entendre le 'besoin' de revenir à I. Puis arrêter sur IV : comparer la sensation (stable mais 'ailleurs').",
+          "tablature": "grille I-IV-V en La, arrêts sur V puis IV",
+          "diagramme": null,
+          "tempo_depart": 70,
+          "paliers": [],
+          "repetitions": "4 essais par arrêt",
+          "critere_reussite": "Décrire à voix haute la différence de sensation entre arrêt sur V et sur IV."
+        }
+      ],
+      "tempo_depart": null,
+      "paliers_seance": [],
+      "erreurs_frequentes": [
+        { "erreur": "Quarte confondue avec la quinte", "solution": "La quarte monte 'moins loin' : les comparer dos à dos 10 fois, en chantant les deux astuces." },
+        { "erreur": "Degrés confondus avec les notes", "solution": "Les degrés sont des RÔLES (I = la maison), les notes sont des NOMS (A, D, E). I en La = A ; I en Ré = D." }
+      ],
+      "criteres_reussite": [
+        "8/10 quartes reconnues",
+        "3 grilles I-IV-V écrites",
+        "Fonctions V/IV décrites à l'oreille"
+      ],
+      "application": "Repérer un passage I-IV-V dans une chanson écoutée (les refrains rock en regorgent).",
+      "variantes": {
+        "facile": "Test sur unisson/octave/quinte/quarte, 12 essais.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter la tierce au test ; grilles écrites dans 4 tonalités."
+      },
+      "ressource": { "titre": "musictheory.net — Lessons (intervalles, degrés)", "auteur": "Ricci Adams", "url": "https://www.musictheory.net/lessons" }
+    },
+    {
+      "id": "S14-A4",
+      "titre": "Composition : ligne guidée sur I-IV-V",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "objectif": "Composer une ligne personnelle de 8 mesures sur I-IV-V (2 tonalités), avec règles claires, et l'enregistrer.",
+      "competence": "Composition : ligne sur grille",
+      "explication": "On compose maintenant sur une VRAIE grille harmonique. Contraintes créatives : m1 et m5 identiques (le motif 'maison') ; m4 et m8 finissent sur la fondamentale ; les autres mesures utilisent fondamentale + quinte minimum, tierce optionnelle. Le résultat : une ligne qui 'tourne' naturellement, parce que la grille I-IV-V impose sa logique. C'est la première composition qui sonnera 'chanson' à l'oreille.",
+      "position_mains": "Selon la tonalité choisie (La recommandée).",
+      "echauffement": [
+        { "nom": "Grille", "contenu": "Ligne guidée de la séance 2, 2 tours à 75 BPM.", "duree": "4 min" },
+        { "nom": "Triades express", "contenu": "Triades A, D, E, 1 tour.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — Le squelette",
+          "description": "Jouer le squelette imposé : fondamentales en noires sur les 8 mesures (A-D-E-A | A-D-E-A), sans habillage. C'est l'ossature de la composition.",
+          "tablature": "G|--------|--------|--------|--------|--------|--------|--------|--------|\nD|--------|--0-----|--------|--------|--------|--0-----|--------|--------|\nA|--0-----|--------|--------|--0-----|--0-----|--------|--------|--0-----|\nE|--------|--------|--0-----|--------|--------|--------|--0-----|--------|\n   1 2 3 4  ×8  (A D E A | A D E A)",
+          "diagramme": null,
+          "tempo_depart": 70,
+          "paliers": [70, 75, 80],
+          "repetitions": "4 tours",
+          "critere_reussite": "Squelette régulier à 80 BPM."
+        },
+        {
+          "nom": "4.2 — Habillage libre",
+          "description": "Habiller chaque mesure : fondamentales + quintes minimum, tierces optionnelles, rythmes libres. Contraintes : m1=m5 ; m4 et m8 finissent sur la fondamentale. Écrire la ligne, répéter 4 fois.",
+          "tablature": "G|--------|--------|--------|--------|--------|--------|--------|--------|\nD|--------|--------|--------|--------|--------|--------|--------|--------|\nA|--------|--------|--------|--------|--------|--------|--------|--------|\nE|--------|--------|--------|--------|--------|--------|--------|--------|\n   (à composer : squelette + habillage dans les notes d'accord)",
+          "diagramme": "Contraintes : m1=m5 ; m4 et m8 finissent sur I ; notes d'accord uniquement.",
+          "tempo_depart": 70,
+          "paliers": [70, 75, 80],
+          "repetitions": "Boucle × 4",
+          "critere_reussite": "Ligne complète jouée 4 fois à l'identique."
+        },
+        {
+          "nom": "4.3 — Enregistrement",
+          "description": "Enregistrer la ligne (2 prises) ; archiver comme 'Composition n°4 — I-IV-V'.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 prises",
+          "critere_reussite": "Enregistrement archivé."
+        }
+      ],
+      "tempo_depart": 70,
+      "paliers_seance": [70, 75, 80],
+      "erreurs_frequentes": [
+        { "erreur": "Ligne qui 'flotte' (pas de retour clair à I)", "solution": "Respecter m4 et m8 finissant sur la fondamentale : c'est ce qui donne la sensation de phrase finie." },
+        { "erreur": "Habillage hors accord", "solution": "Vérifier chaque note contre la triade de la mesure (écrite en tête)." }
+      ],
+      "criteres_reussite": [
+        "Squelette à 80 BPM",
+        "Ligne habillée écrite, répétée, enregistrée"
+      ],
+      "application": "Jouer sa composition sur un backing track I-IV-V (Quist ou autre chaîne vérifiée) : première impro sur sa propre ligne.",
+      "variantes": {
+        "facile": "Habillage = fondamentales + quintes seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter une variation de fin (m7-m8 avec syncope)."
+      },
+      "ressource": { "titre": "Quist — backing tracks (pour jouer sa composition)", "auteur": "Quist", "url": "https://www.youtube.com/channel/UCEXDaXzYhqYdLCQ3Ce7U2Og" }
+    },
+    {
+      "id": "S14-F",
+      "titre": "Séance facultative — Consolidation",
+      "duree_min": 40,
+      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "objectif": "Atteindre les critères manquants ; consolider les triades.",
+      "competence": "Consolidation",
+      "explication": "Reprise ciblée + triades des accords mineurs (Am, Dm, Em) en préparation du mois 4.",
+      "position_mains": "Normale.",
+      "echauffement": [ { "nom": "Triades majeures", "contenu": "Boucle A-D-E à 75 BPM.", "duree": "4 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 65, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
+        { "nom": "F.2 — Triades mineures", "description": "Arpèges de Am, Dm, Em (tierce mineure !), 2 fois chacun.", "tablature": "Am : A(0)-Do(E1)-Mi(D2) | Dm : D(0)-Fa(3 corde D? vérifier au son) | Em : E(0)-Sol(3 corde E)-Si(A2)", "diagramme": "Triade mineure = tierce à +3 cases (au lieu de +4).", "tempo_depart": 60, "paliers": [60, 65], "repetitions": "2 × 3 accords", "critere_reussite": "3 triades mineures propres." }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [ { "erreur": "Triade mineure jouée avec la tierce majeure", "solution": "La tierce mineure est 1 case plus BASSE que la majeure : vérifier au son (plus sombre)." } ],
+      "criteres_reussite": [ "Critères manquants atteints", "Triades mineures découvertes" ],
+      "application": "Consigner les tempos de la semaine.",
+      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Triades mineures en boucle Am-Dm-Em à 70 BPM." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

@@ -1,0 +1,300 @@
+{
+  "semaine": 23,
+  "mois": 6,
+  "titre": "Disco complet et latines : mode dorian, clave",
+  "theme": "Good Times (extrait), Chan Chan (extrait), mode dorian, rythme clave, montée finale du tempo",
+  "objectifs_semaine": [
+    "Jouer l'extrait de Good Times à 100-110 BPM",
+    "Jouer l'extrait de Chan Chan à 90 BPM",
+    "Jouer une gamme doriane dans 2 positions",
+    "Comprendre et frapper le rythme clave (son)"
+  ],
+  "competences_semaine": ["Répertoire : Chic, Buena Vista Social Club", "Modes : dorian", "Rythme : clave", "Groove latin"],
+  "morceau": {
+    "nom": "Chic — Good Times (extrait) + Buena Vista Social Club — Chan Chan (extrait)",
+    "categorie": "B (Good Times) / A (Chan Chan)",
+    "type": "extrait",
+    "confiance_tab": "arrangement-pedagogique",
+    "note": "Good Times : ligne disco emblématique simplifiée (croches + octaves). Chan Chan : ligne bucolique sur Em-G, un des morceaux les plus accessibles du répertoire."
+  },
+  "bilan": null,
+  "enregistrement_hebdo": "Enregistrer Good Times à 105 BPM et Chan Chan à 90 BPM.",
+  "seances": [
+    {
+      "id": "S23-A1",
+      "titre": "Good Times (extrait)",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "morceau": "30 min", "enregistrement": "12 min" },
+      "objectif": "Jouer l'extrait simplifié de Good Times à 100-110 BPM.",
+      "competence": "Répertoire : disco ; octaves",
+      "explication": "Good Times (Chic, 1979, avec Bernard Edwards) est LA ligne disco par excellence : une cellule de 2 mesures en croches avec octaves, répétée à l'infini, qui a servi de base à 'Rapper's Delight'. La technique : les octaves disco (fondamentale + octave avec la même cellule), déjà travaillées, montées au tempo disco. Le défi : la légèreté. Edwards joue léger et précis, jamais lourd.",
+      "position_mains": "Octaves sur E et A : fondamentale au pouce/main gauche, octave 2 cordes au-dessus +2 cases ; doigts 1 (fondamentale) et 3 (octave), parfois 4 pour les déplacements.",
+      "echauffement": [
+        { "nom": "Octaves", "contenu": "E-E-E-E (octaves) à 90 BPM, 2 min.", "duree": "2 min" },
+        { "nom": "Ghost notes", "contenu": "Croches + ghosts à 95 BPM.", "duree": "3 min" },
+        { "nom": "Cellule", "contenu": "La cellule de Good Times 1 tour lent.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — La cellule",
+          "description": "Jouer la cellule de 2 mesures : fondamentale en croches avec octave sur les temps 2 et 4, à 80 BPM.",
+          "tablature": "G|--------7-------|--------7-------|\nD|----------------|----------------|\nA|----------------|----------------|\nE|--0-0-x-0-0-x-x-|--0-0-x-0-0-x-x-|\n   1 & 2 & 3 & 4 &  (E0 en croches + octaves sur 2 et 4, ghosts de remplissage)",
+          "diagramme": "Octave disco : E0 (corde E) + E aigu (corde D case 2) ; A2 + A aigu (corde G case 2).",
+          "tempo_depart": 80,
+          "paliers": [80, 85, 90, 95, 100, 105, 110],
+          "repetitions": "4 mesures × 3",
+          "critere_reussite": "Cellule propre à 105 BPM (critère semaine)."
+        },
+        {
+          "nom": "1.2 — La ligne complète",
+          "description": "La ligne complète de l'extrait (4 mesures avec les changements de fondamentale), à 90 BPM puis 105.",
+          "tablature": "G|--------7-------|--------7-------|--------7-------|--------7-------|\nD|----------------|----------------|----------------|----------------|\nA|----------------|--------0-------|----------------|--------2-------|\nE|--0-0-x-0-0-x-x-|----------------|--5-5-x-5-5-x-x-|----------------|\n   1 & 2 & 3 & 4 &  (E | A | D | E : cellule transposée, à vérifier avec la ressource)",
+          "diagramme": null,
+          "tempo_depart": 90,
+          "paliers": [90, 95, 100, 105, 110],
+          "repetitions": "4 tours × 2",
+          "critere_reussite": "Ligne complète à 105 BPM."
+        },
+        {
+          "nom": "1.3 — Avec le morceau",
+          "description": "Jouer 2 tours avec le morceau : se caler sur le groove disco, rester léger.",
+          "tablature": "ligne ci-dessus",
+          "diagramme": null,
+          "tempo_depart": 110,
+          "paliers": [],
+          "repetitions": "2 tours",
+          "critere_reussite": "Rester avec le morceau sur 2 tours."
+        }
+      ],
+      "tempo_depart": 80,
+      "paliers_seance": [80, 85, 90, 95, 100, 105, 110],
+      "erreurs_frequentes": [
+        { "erreur": "Jouer trop fort (disco lourd)", "solution": "Réduire l'attaque de moitié : le groove disco vit dans la précision, pas dans la puissance." },
+        { "erreur": "Octaves ratées en montée de tempo", "solution": "Isoler : jouer les octaves seules à 105 BPM pendant 2 min, puis réintégrer la cellule." }
+      ],
+      "criteres_reussite": [
+        "Cellule à 105 BPM",
+        "2 tours avec le morceau"
+      ],
+      "application": "Cette cellule est la base du groove slap disco de la séance 3.",
+      "variantes": {
+        "facile": "Cellule sans octaves à 95 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter les slides d'octave (montée en glissando sur le temps 4)."
+      },
+      "ressource": { "titre": "Songsterr — Good Times", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+    },
+    {
+      "id": "S23-A2",
+      "titre": "Chan Chan et le mode dorian",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "theorie_dorian": "14 min", "morceau": "20 min", "enregistrement": "5 min" },
+      "objectif": "Jouer la gamme doriane dans 2 positions et l'extrait de Chan Chan à 90 BPM.",
+      "competence": "Modes : dorian ; répertoire : latin",
+      "explication": "Le mode dorian est la gamme mineure naturelle avec la 6te majeure (sur Mi : E-F#-G-A-B-C#-D) : cette 6te majeure lui donne sa couleur douce et chantante, typique des musiques latines, du funk (So What) et du jazz modal. Chan Chan (Buena Vista Social Club) est construit sur une suite qui utilise cette couleur : la ligne de basse, très accessible, accompagne le motif de guitare. C'est un des morceaux les plus gratifiants pour un débutant : simple, magnifique, et complet.",
+      "position_mains": "Dorian Mi position 1 : E0 (1), F#2 (3), G3 (4), A5 (1), B7 (3), C#9 (1 sur A? non : corde A case 4), D10 — à décomposer clairement sur le diagramme. Chan Chan : fondamentales Em et G, ligne épurée.",
+      "echauffement": [
+        { "nom": "Dorian mi", "contenu": "Gamme montée/descendue à 75 BPM, 2 fois.", "duree": "3 min" },
+        { "nom": "Ligne Chan Chan", "contenu": "1 tour lent.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — Dorian : la construction",
+          "description": "Jouer la mineure naturelle de Mi (E-F-G-A-B-C-D) puis le dorian (E-F#-G-A-B-C#-D) : entendre la différence (6te majeure). 4 fois chacune.",
+          "tablature": "G|----------------7-9-10-|  (dorian)\nD|----------------7-9----|\nA|--------5-7-9----------|\nE|--0-2-3----------------|\n   1 2 3 4  5 6 7 8  (E F# G A B C# D : 6te et 7me majeures)",
+          "diagramme": "Dorian = mineure naturelle avec 6te Majeure (case 9 sur la corde A au lieu de 8). Position 1 : E0(1) F#2(2) G3(3) A5(1) B7(3) C#9(4) D10(4) puis octave D12(1) E15(1)...",
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75, 80],
+          "repetitions": "4 × 2",
+          "critere_reussite": "Différence dorian/mineur entendue et gamme jouée à 75 BPM."
+        },
+        {
+          "nom": "2.2 — Chan Chan : la ligne",
+          "description": "Jouer la ligne simplifiée de Chan Chan (Em-G) à 75 BPM : fondamentales + quelques notes de la gamme.",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|--------5-7-----|\nE|--0-0-0---0-0-0-|--3-3-3---------|\n   1 2 3 4        (Em : E répété | G : G + passage A-B, ligne bucolique à affiner avec la ressource)",
+          "diagramme": "Chan Chan : alternance Em / G, ligne qui suit le chant, avec des tenues et des silences.",
+          "tempo_depart": 75,
+          "paliers": [75, 80, 85, 90],
+          "repetitions": "4 tours × 3",
+          "critere_reussite": "Ligne propre à 90 BPM (critère semaine)."
+        },
+        {
+          "nom": "2.3 — Avec le morceau",
+          "description": "Jouer 2 tours avec le morceau : suivre la guitare et le chant, laisser respirer.",
+          "tablature": "ligne ci-dessus",
+          "diagramme": null,
+          "tempo_depart": 90,
+          "paliers": [],
+          "repetitions": "2 tours",
+          "critere_reussite": "Rester avec le morceau sur 2 tours."
+        }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70, 75, 80, 85, 90],
+      "erreurs_frequentes": [
+        { "erreur": "Confondre dorian et mineur naturel (jouer Do au lieu de Do#)", "solution": "Chanter la 6te (Do#) avant de jouer : la couleur dorian vient de cette note." },
+        { "erreur": "Chan Chan trop appuyé (groove rock)", "solution": "Le groove latin est léger et roulé : réduire l'attaque, laisser sonner les cordes." }
+      ],
+      "criteres_reussite": [
+        "Dorian dans 2 positions à 75 BPM",
+        "Chan Chan à 90 BPM"
+      ],
+      "application": "Le dorian servira l'impro latin de la séance 4.",
+      "variantes": {
+        "facile": "Chan Chan en fondamentales seules à 80 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Chan Chan avec la ligne complète (notes de passage et tenues) à 90 BPM."
+      },
+      "ressource": { "titre": "StudyBass — Modes", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+    },
+    {
+      "id": "S23-A3",
+      "titre": "Rythme clave + slap disco",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "clave": "16 min", "slap_disco": "18 min", "enregistrement": "5 min" },
+      "objectif": "Frapper le rythme clave (son 3-2) ; jouer la cellule disco en slap à 90 BPM.",
+      "competence": "Rythme : clave ; slap : disco",
+      "explication": "La clave est le rythme organisateur des musiques afro-cubaines : 5 accents répartis sur 2 mesures (son clave 3-2 : 3 accents dans la 1re mesure, 2 dans la 2e). Le bassiste ne la joue pas nécessairement, mais il doit la SENTIR pour ne jamais la contredire. On l'apprend en la frappant sur les cuisses en chantant les temps. Ensuite, retour au slap : la cellule de Good Times jouée au pouce (thumb sur les fondamentales, pops sur les octaves), à 90 BPM.",
+      "position_mains": "Slap : thumb sur E/A, pops sur D/G (octaves).",
+      "echauffement": [
+        { "nom": "Dorian", "contenu": "1 montée/descente à 75 BPM.", "duree": "3 min" },
+        { "nom": "Octaves slap", "contenu": "E0 + octave en slap lent, 2 min.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — La clave",
+          "description": "Frapper la clave 3-2 sur les cuisses en chantant les temps : 8 répétitions. Puis frapper les temps en chantant la clave : 8 répétitions.",
+          "tablature": "Clave son 3-2 :\n  Mesure 1 : X - - X - - X - - - - - - - - -\n  Mesure 2 : - - - - X - - - - X - - - - - -\n  (sur 16 doubles croches par mesure : 1, 4, 7 | 11, 14)",
+          "diagramme": "Clave son 3-2 : accents sur les temps 1, 2& (croche 2e paire), 3& ; puis 1 de la mesure 2 et 3&. À frapper en chantant '1 2 3 4'.",
+          "tempo_depart": 70,
+          "paliers": [70, 80, 90],
+          "repetitions": "16 répétitions",
+          "critere_reussite": "Clave frappée sans compter à voix haute (le corps l'a)."
+        },
+        {
+          "nom": "3.2 — Slap disco : la cellule",
+          "description": "Jouer la cellule de Good Times en slap : thumb sur les fondamentales, pop sur les octaves, ghosts au pouce. À 80 puis 90 BPM.",
+          "tablature": "G|--------p-------|--------p-------|\nD|----------------|----------------|\nA|----------------|----------------|\nE|--T-T-x-T-T-x-x-|--T-T-x-T-T-x-x-|\n   1 & 2 & 3 & 4 &  (thumb sur E0, pop sur l'octave D2, ghosts au pouce)",
+          "diagramme": null,
+          "tempo_depart": 70,
+          "paliers": [70, 75, 80, 85, 90],
+          "repetitions": "4 mesures × 3",
+          "critere_reussite": "Cellule slap propre à 90 BPM."
+        },
+        {
+          "nom": "3.3 — Slap sur clave",
+          "description": "Jouer le slap disco en gardant la clave en tête (frappée du pied sur le temps 1 des mesures 1 et 2) : le groove ne doit pas contredire les accents.",
+          "tablature": "cellule ci-dessus + clave frappée du pied",
+          "diagramme": null,
+          "tempo_depart": 80,
+          "paliers": [80, 85, 90],
+          "repetitions": "4 mesures × 2",
+          "critere_reussite": "Slap et clave cohabitent sans conflit."
+        }
+      ],
+      "tempo_depart": 70,
+      "paliers_seance": [70, 75, 80, 85, 90],
+      "erreurs_frequentes": [
+        { "erreur": "Clave mécanique (sans swing)", "solution": "Écouter un exemple de son cubain avant de frapper : la clave vit, elle ne compte pas." },
+        { "erreur": "Pops trop forts dans le slap disco", "solution": "Le pop disco est un accent léger : réduire de moitié." }
+      ],
+      "criteres_reussite": [
+        "Clave intégrée",
+        "Slap disco à 90 BPM"
+      ],
+      "application": "La clave prépare le tumbao de la séance 4.",
+      "variantes": {
+        "facile": "Clave seule (sans slap).",
+        "normale": "Programme décrit.",
+        "difficile": "Clave frappée + slap disco simultanés (pied et main droite)."
+      },
+      "ressource": { "titre": "Bass Jam Tracks — latin", "auteur": "Bass Jam Tracks", "url": "https://www.youtube.com/@BassJamTracks" }
+    },
+    {
+      "id": "S23-A4",
+      "titre": "Impro sur dorian + composition latine",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "impro": "20 min", "composition": "12 min", "enregistrement": "10 min" },
+      "objectif": "Improviser sur un backing dorian ; composer une ligne latine de 4 mesures.",
+      "competence": "Impro : mode dorian ; composition",
+      "explication": "Sur un backing dorian (un seul accord, comme So What), le dorian offre une couleur stable et douce : l'impro peut rester modal, en exploitant la 6te majeure comme note signature. La composition latine : une ligne de 4 mesures sur Em-G, en suivant la clave, avec fondamentales + notes de la gamme, et un espace pour respirer.",
+      "position_mains": "Dorian Mi + dorian Ré (positions connues).",
+      "echauffement": [
+        { "nom": "Dorian", "contenu": "2 positions, 1 aller-retour chacune à 80 BPM.", "duree": "4 min" },
+        { "nom": "Clave", "contenu": "Clave frappée 4 fois.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — Impro dorian",
+          "description": "Impro de 2 minutes sur 1 backing dorian : rester dans la gamme, exploiter la 6te majeure, 1 phrase qui finit sur la fondamentale.",
+          "tablature": "libre",
+          "diagramme": "Conseil : l'impro modale vit dans l'espace. Peu de notes, beaucoup de tenues, la 6te comme couleur.",
+          "tempo_depart": 70,
+          "paliers": [70, 80],
+          "repetitions": "2 prises",
+          "critere_reussite": "1 prise continue dans la gamme."
+        },
+        {
+          "nom": "4.2 — Composition latine",
+          "description": "Composer une ligne de 4 mesures sur Em-G, en suivant la clave (fondamentale sur les temps, notes de passage sur les contretemps).",
+          "tablature": "à composer par l'élève",
+          "diagramme": "Contraintes : 4 mesures, Em-G, clave respectée, 1 espace (silence) d'au moins 1 temps.",
+          "tempo_depart": 75,
+          "paliers": [75, 80, 85],
+          "repetitions": "Boucle × 4",
+          "critere_reussite": "Ligne composée jouée 4 fois."
+        },
+        {
+          "nom": "4.3 — Enregistrement",
+          "description": "Enregistrer l'impro dorian et la composition latine.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 prises",
+          "critere_reussite": "2 enregistrements archivés : 'Impro S23 dorian' et 'Composition n°8 — latine'."
+        }
+      ],
+      "tempo_depart": 70,
+      "paliers_seance": [70, 80],
+      "erreurs_frequentes": [
+        { "erreur": "Impro dorian trop rapide (surcharge)", "solution": "L'impro modale se construit comme un paysage : peu de notes, tenues, silences." },
+        { "erreur": "Composition qui ignore la clave", "solution": "Frapper la clave en jouant la ligne : si le conflit s'entend, déplacer 1 note." }
+      ],
+      "criteres_reussite": [
+        "Impro dorian réussie",
+        "Composition latine enregistrée"
+      ],
+      "application": "La composition latine s'ajoute au portfolio (8 compositions à ce stade).",
+      "variantes": {
+        "facile": "Impro sur 1 octave seulement du dorian.",
+        "normale": "Programme décrit.",
+        "difficile": "Impro avec 1 double-stop dorian par phrase + composition de 8 mesures."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S23-F",
+      "titre": "Séance facultative — Consolidation",
+      "duree_min": 40,
+      "repartition": { "reprise": "20 min", "ecoute": "10 min", "notes": "10 min" },
+      "objectif": "Atteindre les critères manquants ; écoute latine active.",
+      "competence": "Consolidation",
+      "explication": "Reprise ciblée + écoute d'un morceau latin (Buena Vista, ou autre) : repérer la clave, la basse, la structure.",
+      "position_mains": "Normale.",
+      "echauffement": [ { "nom": "Chan Chan", "contenu": "1 tour à 85 BPM.", "duree": "4 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 75, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
+        { "nom": "F.2 — Écoute latine", "description": "Écouter 1 morceau latin : repérer la clave (frapper), la fondamentale de la tonalité, la structure.", "tablature": null, "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "1 morceau", "critere_reussite": "Clave repérée à l'écoute." }
+      ],
+      "tempo_depart": 75,
+      "paliers_seance": [75, 80, 85],
+      "erreurs_frequentes": [ { "erreur": "Écoute passive", "solution": "Frapper la clave en écoutant : l'écoute active ancre le rythme." } ],
+      "criteres_reussite": [ "Critères manquants atteints", "Clave identifiée à l'écoute" ],
+      "application": "Consigner le morceau écouté.",
+      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Transcrire la ligne de basse du morceau écouté (fondamentales)." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

@@ -1,0 +1,322 @@
+{
+  "semaine": 8,
+  "mois": 2,
+  "titre": "Premier slap + Consolidation 2",
+  "theme": "Introduction du slap (thumb isolé sur cordes à vide), consolidation du mois 2, bilan M2, riff de Another One Bites the Dust",
+  "objectifs_semaine": [
+    "Jouer 8 mesures de thumb slap en croches à 60 BPM, régulier et sans tension",
+    "Jouer le riff de Another One Bites the Dust à 70 BPM",
+    "Valider le bilan M2 : riff Billie Jean 75-80, pentatonique 90, oreille, fondamentale",
+    "Transformer une ligne existante en motif personnel"
+  ],
+  "competences_semaine": ["Slap : thumb isolé", "Consolidation", "Répertoire : ABTD", "Bilan mensuel"],
+  "morceau": {
+    "nom": "Queen — Another One Bites the Dust (riff)",
+    "categorie": "A",
+    "type": "riff",
+    "confiance_tab": "exact-simplifie",
+    "note": "Riff principal simplifié sur la corde E : E-E-E-E-G-A-Bb-B (0-0-0-0-3-5-6-7), rythme simplifié. La ligne originale inclut des notes étouffées qui seront ajoutées en semaine 10."
+  },
+  "bilan": {
+    "type": "bilan-mensuel",
+    "mois": 2,
+    "tests": [
+      { "nom": "Test pentatonique", "protocole": "Aller-retour Em position 1, meilleur tempo propre, filmé.", "objectif": "90 BPM." },
+      { "nom": "Test riff Billie Jean", "protocole": "Boucle de 4 tours, meilleur tempo avec silences nets.", "objectif": "75-80 BPM." },
+      { "nom": "Test oreille", "protocole": "10 essais : fondamentale (5), dictées rythmiques (5).", "objectif": "8/10." },
+      { "nom": "Test slap (découverte)", "protocole": "8 mesures de thumb à 60 BPM : régularité et absence de tension (jugées sur vidéo).", "objectif": "Régulier et relâché (pas de critère de vitesse au premier bilan)." }
+    ],
+    "regle_progression": "Comme au bilan M1 : critère non atteint = objectif prioritaire de la séance facultative suivante. Le slap n'est poursuivi que si le jeu aux doigts reste prioritaire dans la répartition du temps."
+  },
+  "enregistrement_hebdo": "Enregistrement de bilan M2 : pentatonique au meilleur tempo + riff ABTD + thumb slap 8 mesures. Comparer au bilan M1.",
+  "seances": [
+    {
+      "id": "S08-A1",
+      "titre": "Premier slap : le thumb",
+      "duree_min": 50,
+      "repartition": { "echauffement_doigts": "12 min", "explication_slap": "10 min", "exercices_slap": "18 min", "retour_aux_doigts": "5 min", "notes": "5 min" },
+      "objectif": "Produire un premier son de thumb slap net et régulier sur les cordes E et A, à 50-60 BPM, sans aucune tension.",
+      "competence": "Slap : thumb (coup de pouce), phase 1",
+      "explication": "Le slap : le pouce frappe la corde près du bout du manche (au niveau de la dernière case) et rebondit immédiatement — comme une corde de contrebasse pincée, ou comme on frapperait une porte à peine entrouverte : le pouce entre et RESSORT. Le mouvement vient du poignet, pas du bras ni de l'épaule. Trois règles de sécurité et d'efficacité : 1) le pouce est relâché entre chaque coup (il ne reste jamais appuyé sur la corde) ; 2) le poignet reste souple et dans l'axe ; 3) si une douleur apparaît au pouce, au poignet ou à l'avant-bras : STOP, revoir le geste. Le slap des premiers mois est un assaisonnement : le plat principal reste le jeu aux doigts. Cette semaine : cordes à vide uniquement, croches lentes.",
+      "position_mains": "Main droite : pouce levé vers le haut (comme pour monter un pouce), la jointure du pouce frappe la corde E près du bout du manche. Le reste de la main est relâché ; l'index et le majeur restent disponibles (ils serviront plus tard pour le pop). Alternative si l'angle est inconfortable : tourner légèrement le poignet (position 'thumb up' à la Larry Graham). Main gauche : étouffe les cordes non jouées.",
+      "echauffement": [
+        { "nom": "Retour au jeu aux doigts (obligatoire avant tout slap)", "contenu": "Pentatonique aller-retour à 80 BPM + riff BJ en boucle à 75 BPM.", "duree": "12 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — Le rebond, isolé",
+          "description": "Sans métronome : frapper la corde E avec le pouce et laisser REBONDIR (le pouce ressort de lui-même). Écouter : le son doit être rond et percussif à la fois. 20 coups, très lentement.",
+          "tablature": "G|----|\nD|----|\nA|----|\nE|--0-|\n (coups isolés, sans tempo)",
+          "diagramme": "Placement : la jointure du pouce frappe la corde au niveau de la dernière case du manche (ou juste avant le micro manche). Le pouce frappe et ressort : jamais posé sur la corde.",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "20 coups lents + 20 sur la corde A",
+          "critere_reussite": "20 coups nets et ronds, poignet souple, zéro douleur."
+        },
+        {
+          "nom": "1.2 — Thumb en noires",
+          "description": "Corde E à vide, thumb sur chaque temps, à 50 BPM, en comptant à voix haute. Le pouce doit retomber relâché entre chaque coup.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--0-0-0-|\n   1 2 3 4  (thumb, un coup par temps)",
+          "diagramme": null,
+          "tempo_depart": 50,
+          "paliers": [50, 55, 60],
+          "repetitions": "8 mesures × 3 paliers",
+          "critere_reussite": "8 mesures régulières à 60 BPM, sans tension (vérifier sur vidéo)."
+        },
+        {
+          "nom": "1.3 — Thumb en croches",
+          "description": "Corde E puis corde A à vide, thumb en croches à 50-60 BPM. Le défi : garder le même son sur les deux cordes.",
+          "tablature": "G|--------|\nD|--------|\nA|--0-0-0-|\nE|--0-0-0-|\n   1 & 2 & 3 & 4 &  (2 mesures E, puis 2 mesures A)",
+          "diagramme": null,
+          "tempo_depart": 50,
+          "paliers": [50, 55, 60],
+          "repetitions": "8 mesures × 3 paliers",
+          "critere_reussite": "8 mesures en croches à 60 BPM, son régulier sur E et A."
+        },
+        {
+          "nom": "1.4 — Retour immédiat aux doigts",
+          "description": "Terminer par 4 mesures de jeu aux doigts (croches, corde A) : le réflexe à ancrer est 'slap = assaisonnement, doigts = base'.",
+          "tablature": "G|--------|\nD|--------|\nA|--0-0-0-|\nE|--------|\n   1 & 2 & 3 & 4 &",
+          "diagramme": null,
+          "tempo_depart": 75,
+          "paliers": [],
+          "repetitions": "4 mesures",
+          "critere_reussite": "Régularité identique à celle du début de séance."
+        }
+      ],
+      "tempo_depart": 50,
+      "paliers_seance": [50, 55, 60],
+      "erreurs_frequentes": [
+        { "erreur": "Le pouce reste collé à la corde après le coup (son étouffé)", "solution": "Ralentir exagérément et exagérer le rebond : frapper puis lever le pouce de 3 cm, comme une grenouille." },
+        { "erreur": "Le coup vient du bras entier (épaules tendues)", "solution": "Poser l'avant-bras sur le corps de la basse, ne bouger QUE le poignet. Filmer pour vérifier." },
+        { "erreur": "Douleur au pouce ou au poignet", "solution": "STOP immédiat. Vérifier l'angle (pouce vers le haut, poignet droit), réduire à 3 minutes de slap par séance, et ne reprendre que sans douleur. Ne jamais 'forcer le mouvement'." },
+        { "erreur": "Les cordes non jouées résonnent", "solution": "Main gauche étouffe les 3 autres cordes (pose légère des doigts à plat)." }
+      ],
+      "criteres_reussite": [
+        "8 mesures de thumb en croches à 60 BPM, régulières et relâchées",
+        "Aucune douleur (auto-vérification après séance)"
+      ],
+      "application": "Écouter Higher Ground (Stevie Wonder) ou ABTD en repérant les passages 'percussifs' de la basse : c'est le monde qu'on ouvre.",
+      "variantes": {
+        "facile": "Thumb en noires uniquement, à 50 BPM, corde E seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Thumb en croches alternées E/A à 60 BPM, puis 8 mesures sans regarder la main droite."
+      },
+      "ressource": { "titre": "BassBuzz — How to Slap Bass (7 Stupidly Simple Steps)", "auteur": "Josh Fossgreen", "url": "https://www.youtube.com/watch?v=UfdG9gsAGlI" }
+    },
+    {
+      "id": "S08-A2",
+      "titre": "Another One Bites the Dust : le riff",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "objectif": "Jouer le riff de ABTD (simplifié) à 70 BPM, avec les déplacements sur la corde E (cases 0 à 7).",
+      "competence": "Répertoire : riff rock/funk ; déplacements",
+      "explication": "Le riff de ABTD est une leçon d'économie : une seule corde (E), 4 notes (E-G-A-Bb-B), un rythme qui respire. Les notes Bb (case 6) et B (case 7) forment le petit 'chromatisme' final qui donne tout le caractère du riff. Doigté conseillé : index case 3, annulaire case 5, auriculaire (ou déplacement) cases 6-7. Le rythme simplifié de cette semaine : notes sur les temps et un motif rapide Bb-B en fin de phrase.",
+      "position_mains": "Main gauche : index sur case 3 (corde E), annulaire case 5, puis déplacement léger pour 6-7. Main droite : alternance i-m, notes tenues, coupures nettes sur les silences.",
+      "echauffement": [
+        { "nom": "Pentatonique", "contenu": "Aller-retour à 85 BPM (objectif M2).", "duree": "4 min" },
+        { "nom": "Cases 3-5-6-7", "contenu": "Corde E : jouer 3-5-6-7 puis 7-6-5-3, en noires, 4 fois. Mémoriser les doigts.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — Le motif chromatique final",
+          "description": "Isoler la fin du riff : Bb-B (cases 6-7) en croches, joué 12 fois. C'est le moment le plus délicat.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|----6-7-|\n   3 & 4 &  (Bb B en croches)",
+          "diagramme": "Doigtés : case 6 = auriculaire en extension depuis la position index-3/annulaire-5, ou petit déplacement de la main. Choisir UNE option et s'y tenir.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "12 répétitions × 3",
+          "critere_reussite": "12 répétitions propres à 70 BPM, sans grésillement."
+        },
+        {
+          "nom": "2.2 — Le riff complet",
+          "description": "Jouer le riff simplifié en boucle : E-E-E-E (noires et croches) puis G-A-Bb-B. Compter à voix haute.",
+          "tablature": "G|--------------------|--------------------|\nD|--------------------|--------------------|\nA|--------------------|--------------------|\nE|--0-0-0-0-3-5-6-7---|--0-0-0-0-3-5-6-7---|\n   1 & 2 & 3 & 4 & 1 & |1 & 2 & 3 & 4 & 1 &  (E E E E G A | Bb B, en boucle, version simplifiée)",
+          "diagramme": "Notes : E (à vide) G (3) A (5) Bb (6) B (7). Rythme pédagogique simplifié : l'original joue avec des notes étouffées, ajoutées en semaine 10.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "Boucle de 4 tours × 3",
+          "critere_reussite": "Boucle de 4 tours à 70 BPM sans fausse note."
+        },
+        {
+          "nom": "2.3 — Avec le morceau",
+          "description": "Jouer le riff avec le morceau original (volume bas) : le tempo réel du morceau est plus rapide que 70 ; l'objectif est de RESTER avec la chanson sur 8 mesures, même en simplifiant.",
+          "tablature": "riff déjà appris",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "3 tentatives",
+          "critere_reussite": "Rester avec le morceau pendant 8 mesures (même si quelques notes sautent)."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "Cases 6-7 grésillent (auriculaire tendu)", "solution": "Essayer le petit déplacement de main plutôt que l'extension : index va en 4, majeur 5, annulaire 6, auriculaire 7." },
+        { "erreur": "Le riff accélère sur le motif G-A-Bb-B", "solution": "Ce motif est joué en croches : compter '3 et 4 et 1 et' et marquer le temps 1 de la mesure suivante." },
+        { "erreur": "Notes tenues qui débordent sur les silences", "solution": "Étouffer avec le doigt main droite à la fin de chaque durée (travail de la semaine 2, toujours d'actualité)." }
+      ],
+      "criteres_reussite": [
+        "Boucle de 4 tours à 70 BPM",
+        "Rester avec le morceau 8 mesures"
+      ],
+      "application": "Ce riff prépare le jeu avec notes étouffées (S10) et l'endurance disco (S11).",
+      "variantes": {
+        "facile": "Riff sans le motif Bb-B (finir sur A), à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Riff à 75 BPM + ajouter une note étouffée sur le temps 4 de chaque mesure."
+      },
+      "ressource": { "titre": "Tutoriel Another One Bites the Dust avec TAB (vérifié)", "auteur": "YouTube", "url": "https://www.youtube.com/watch?v=-y0DL8Rwx4w" }
+    },
+    {
+      "id": "S08-A3",
+      "titre": "Bilan M2 : oreille et théorie",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "test_oreille": "20 min", "revision_theorie": "14 min", "notes": "5 min" },
+      "objectif": "Mesurer l'oreille du mois 2 et réviser la pentatonique, les intervalles et la transposition.",
+      "competence": "Écoute : synthèse M2 ; théorie : révision active",
+      "explication": "Révision active du mois : expliquer sans notes — la pentatonique (ses 5 notes, sa forme, pourquoi elle marche), la fondamentale (méthode de recherche), la quinte (2 formes), la transposition (déplacer une forme). Puis tests d'oreille : fondamentales et dictées rythmiques.",
+      "position_mains": "Libre.",
+      "echauffement": [
+        { "nom": "Pentatonique", "contenu": "Aller-retour à 85 BPM.", "duree": "3 min" },
+        { "nom": "Quintes", "contenu": "R-5 dans 4 tonalités, à 80 BPM.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — TEST oreille M2",
+          "description": "10 essais : fondamentale d'un extrait (5, avec morceaux de la semaine), dictées rythmiques 1 mesure (5).",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "10 essais",
+          "critere_reussite": "8/10."
+        },
+        {
+          "nom": "3.2 — Révision active à voix haute",
+          "description": "Expliquer sans notes : 1) les 5 notes de la pentatonique Em et sa forme ; 2) comment transposer la forme en A ; 3) les 2 formes de quinte ; 4) pourquoi la pentatonique fonctionne presque partout.",
+          "tablature": null,
+          "diagramme": "Carte de synthèse M2 : pentatonique Em (0-3/0-2/0-2/0-2), transposition en A, formes de quinte (même corde +7 ; power = corde suivante +2).",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "4 explications",
+          "critere_reussite": "4 explications claires."
+        },
+        {
+          "nom": "3.3 — Transposition express",
+          "description": "Jouer la pentatonique de A (forme déplacée) puis le riff de Billie Jean tel quel : vérifier que le réflexe 'forme déplaçable' est installé.",
+          "tablature": "G|--------------|\nD|------0-2-----|\nA|--0-3---------|\nE|--------------|\n   1 & 2 & 3 &  (pentatonique de A)",
+          "diagramme": null,
+          "tempo_depart": 70,
+          "paliers": [70, 75],
+          "repetitions": "2 allers-retours",
+          "critere_reussite": "Pentatonique de A propre à 75 BPM."
+        }
+      ],
+      "tempo_depart": null,
+      "paliers_seance": [],
+      "erreurs_frequentes": [
+        { "erreur": "Confondre pentatonique de E et de A en jouant", "solution": "Avant chaque jeu, dire la tonalité à voix haute et regarder où tombe le premier doigt." }
+      ],
+      "criteres_reussite": [
+        "8/10 au test d'oreille M2",
+        "4 explications théoriques claires",
+        "Pentatonique de A à 75 BPM"
+      ],
+      "application": "Consigner les scores du bilan M2 dans le tableau de bord, à côté de M1.",
+      "variantes": {
+        "facile": "Test sur 8 essais.",
+        "normale": "Programme décrit.",
+        "difficile": "Transposer la pentatonique en D (cordes D et G) à l'improviste."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S08-A4",
+      "titre": "Bilan M2 : enregistrement et transformation de motif",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "tests_joues": "17 min", "transformation_motif": "15 min", "enregistrement_bilan": "10 min" },
+      "objectif": "Enregistrer le bilan M2 complet ; transformer une ligne existante (BJ ou ABTD) en motif personnel.",
+      "competence": "Auto-évaluation ; composition : transformation",
+      "explication": "Le bilan M2 se joue et s'enregistre en une prise par test. Ensuite, exercice de composition : prendre un riff connu (Billie Jean) et le transformer en MOTIF PERSONNEL : changer 2 notes maximum, changer 1 élément de rythme, et ajouter une variation en fin de boucle. C'est le pont entre 'jouer des riffs' et 'composer' : on part d'un matériau connu, on le rend sien.",
+      "position_mains": "Libre.",
+      "echauffement": [
+        { "nom": "ABTD", "contenu": "2 passages à 65 BPM.", "duree": "4 min" },
+        { "nom": "Thumb", "contenu": "4 mesures de thumb à 55 BPM (échauffement doux).", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — TESTS joués (prise unique chacun)",
+          "description": "Enregistrer dans l'ordre : pentatonique au meilleur tempo ; riff BJ en boucle (meilleur tempo avec silences nets) ; ABTD en boucle ; thumb 8 mesures à 60 BPM.",
+          "tablature": "les 4 supports déjà appris",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "1 prise par test",
+          "critere_reussite": "4 enregistrements archivés avec leur tempo."
+        },
+        {
+          "nom": "4.2 — Transformer Billie Jean en motif personnel",
+          "description": "Modifier 2 notes max (dans la pentatonique !) + 1 élément de rythme + une variation de fin de boucle. Écrire, répéter, enregistrer.",
+          "tablature": "G|----------------|----------------|\nD|--------0-------|--------0-------|\nA|------2-----2---|------2-----2---|\nE|--0-------------|--0-------------|\n   1 2 3 4 1 2 3 4  |1 2 3 4 1 2 3 4  (base BJ : à transformer)",
+          "diagramme": "Contraintes : notes de la pentatonique Em uniquement (E-G-A-B-D) ; riff toujours reconnaissable ; variation audible en fin de boucle.",
+          "tempo_depart": 70,
+          "paliers": [70, 75],
+          "repetitions": "Boucle de 4 tours",
+          "critere_reussite": "Motif transformé joué en boucle et enregistré."
+        },
+        {
+          "nom": "4.3 — Bilan écrit M2",
+          "description": "Écrire : 1) progression la plus marquante depuis M1 ; 2) point faible n°1 pour le mois 3 ; 3) avis sur le premier slap (confort ? tension ?) ; 4) décision pour le mois 3.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "1 fois",
+          "critere_reussite": "4 réponses écrites, consignées."
+        }
+      ],
+      "tempo_depart": null,
+      "paliers_seance": [],
+      "erreurs_frequentes": [
+        { "erreur": "Ré-enregistrer les tests en boucle jusqu'à la prise parfaite", "solution": "1 prise, comme prévu : le bilan doit rester honnête." },
+        { "erreur": "Motif transformé méconnaissable", "solution": "Revenir à 2 notes changées maximum ; la reconnaissance est le critère." }
+      ],
+      "criteres_reussite": [
+        "Bilan M2 enregistré (4 tests)",
+        "Motif transformé archivé",
+        "Bilan écrit complété"
+      ],
+      "application": "Le motif transformé devient l'échauffement du mois 3.",
+      "variantes": {
+        "facile": "Transformer seulement 1 note, sans variation de fin.",
+        "normale": "Programme décrit.",
+        "difficile": "Transformer ABTD au lieu de BJ (même contraintes)."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S08-F",
+      "titre": "Séance facultative — Consolidation de bilan",
+      "duree_min": 45,
+      "repartition": { "reprise": "30 min", "ecoute": "10 min", "notes": "5 min" },
+      "objectif": "Réparer le(s) critère(s) manquant(s) du bilan M2 ; écoute comparative M1→M2.",
+      "competence": "Consolidation",
+      "explication": "Le point faible noté en séance 4 reçoit 30 minutes de travail en 3 blocs progressifs. Puis écoute comparative : bilans M1 et M2 côte à côte.",
+      "position_mains": "Selon le point faible.",
+      "echauffement": [ { "nom": "Tour des acquis", "contenu": "Pentatonique + riff BJ + ABTD, 1 passage chacun.", "duree": "8 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Point faible (3 blocs)", "description": "Tempo -10, -5, nominal sur l'exercice ciblé.", "tablature": "selon le point faible", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3 blocs", "critere_reussite": "Propre au tempo nominal." },
+        { "nom": "F.2 — Écoute comparative", "description": "Bilans M1 vs M2 : noter 3 progrès concrets et 1 point de vigilance.", "tablature": null, "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "1 fois", "critere_reussite": "3 progrès notés." }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [ { "erreur": "Retravailler le slap s'il a causé de la tension", "solution": "En cas de tension ressentie au bilan : PAS de slap cette semaine, reprise la semaine suivante à 50 BPM, 3 minutes maximum." } ],
+      "criteres_reussite": [ "Point faible du bilan réparé", "Écoute comparative commentée" ],
+      "application": "Le point faible ouvre le mois 3 comme premier échauffement.",
+      "variantes": { "facile": "F.1 seulement, tempo -10.", "normale": "Programme décrit.", "difficile": "Ajouter : reprendre la composition n°1 de mémoire." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

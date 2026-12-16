@@ -1,0 +1,303 @@
+{
+  "semaine": 1,
+  "mois": 1,
+  "titre": "Premiers sons",
+  "theme": "Prise en main : posture, accordage, alternance index-majeur sur cordes à vide, noires au métronome",
+  "objectifs_semaine": [
+    "Accorder sa basse seul avec un accordeur et vérifier à l'oreille",
+    "Jouer 8 mesures de noires régulières à 75 BPM en alternance index-majeur sans dérapage",
+    "Nommer les 4 cordes à vide (E-A-D-G, de la plus grave à la plus aiguë)",
+    "Enregistrer un premier motif de 2 notes composé par l'élève"
+  ],
+  "competences_semaine": ["Position et relâchement", "Alternance i-m", "Métronome noires", "Écoute grave/aigu"],
+  "morceau": {
+    "nom": "Riff original R1 (notes à vide)",
+    "categorie": "A",
+    "type": "composition",
+    "confiance_tab": "arrangement-pedagogique",
+    "note": "Aucun morceau connu cette semaine : on construit d'abord le son. R1 sera composé par l'élève en séance 4."
+  },
+  "bilan": null,
+  "enregistrement_hebdo": "Enregistrer (audio ou vidéo) les 8 mesures de noires à 75 BPM et le motif R1. Conserver : c'est le bilan initial de référence pour les 6 mois.",
+  "seances": [
+    {
+      "id": "S01-A1",
+      "titre": "Posture, accordage et premiers sons",
+      "duree_min": 50,
+      "repartition": { "echauffement": "5 min", "explication_et_mise_en_place": "10 min", "exercices": "25 min", "application": "5 min", "enregistrement_et_bilan": "5 min" },
+      "objectif": "Produire un son propre et régulier sur chaque corde à vide, en alternance index-majeur, sans tension.",
+      "competence": "Position des mains, alternance i-m, attaque du son",
+      "explication": "La basse se joue avec deux doigts de la main droite, l'index (i) et le majeur (m), qui se relaient exactement comme on marche : un pas chaque doigt, toujours dans le même ordre. On dit que i 'prépare' la note suivante : pendant que i joue, m est déjà posé au-dessus de la corde. Le son doit partir du poids du doigt, pas d'un mouvement brusque du poignet. Cette semaine, tout se joue sur les cordes à vide (sans main gauche) pour isoler la main droite : c'est la fondation de tout le reste de la formation.",
+      "position_mains": "Main droite : avant-bras posé sur le corps de la basse, poignet droit et souple. Les doigts i et m se posent perpendiculairement sur la corde, entre le micro manche et le micro chevalet. Le pouce peut reposer sur le micro (au début) ou sur le rebord du chevalet. Main gauche : cette semaine elle se contente d'étouffer légèrement les cordes inutiles si besoin ; le pouce derrière le manche, à mi-hauteur, main détendue.",
+      "echauffement": [
+        { "nom": "Relâchement des épaules", "contenu": "Sans la basse : hausser les épaules 3 s, relâcher 5 s, 5 fois. Puis secouer les mains 10 s.", "duree": "2 min" },
+        { "nom": "Réveil des doigts", "contenu": "Poser i puis m sur la corde E sans jouer, sentir le poids du doigt, 5 fois par corde.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — Alternance sur la corde E",
+          "description": "Jouer la corde E à vide en noires, i puis m puis i puis m, en comptant à voix haute 1-2-3-4. 4 mesures, 3 fois. Le son doit être net, chaque note identique à la précédente.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--0-0-0-|\n   1 2 3 4",
+          "diagramme": "Cordes à vide (grave → aigu) : E (la plus épaisse) — A — D — G (la plus fine). Repères : la corde E est la plus haute sur la basse jouée assis.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "3 séries de 4 mesures, 10 s de repos entre chaque",
+          "critere_reussite": "8 mesures consécutives où toutes les notes ont le même volume et le même timbre, à 75 BPM."
+        },
+        {
+          "nom": "1.2 — Tour des 4 cordes",
+          "description": "E pendant 1 mesure, A pendant 1 mesure, D pendant 1 mesure, G pendant 1 mesure, sans s'arrêter. L'alternance i-m continue de fonctionner à travers le changement de corde (i sur le temps 1 de chaque nouvelle mesure si possible).",
+          "tablature": "G|--------------------|\nD|--------------0-0-0-|\nA|--------0-0-0-------|\nE|--0-0-0-------------|\n   1 2 3 4 1 2 3 4 1 2 3 4 1 2 3 4",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "2 fois de suite sans arrêt",
+          "critere_reussite": "Aucune note manquée au changement de corde pendant les 2 tours complets."
+        },
+        {
+          "nom": "1.3 — Contrôle du volume",
+          "description": "Rejouer l'exercice 1.1 en trois niveaux : doux (comme une berceuse), moyen, appuyé (sans jamais forcer). Le volume change, la régularité ne change jamais.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--0-0-0-|\n   1 2 3 4",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 70],
+          "repetitions": "3 niveaux × 4 mesures",
+          "critere_reussite": "Le rythme reste strictement régulier dans les trois niveaux de volume."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70, 75],
+      "erreurs_frequentes": [
+        { "erreur": "Le poignet plie ou 'nage' à chaque note", "solution": "Reposer l'avant-bras sur le corps de la basse, jouer avec le mouvement du doigt seul, redémarrer à 60 BPM." },
+        { "erreur": "Les notes sont inégales (une plus forte sur deux)", "solution": "C'est l'alternance qui dérape : vérifier que l'ordre i-m-i-m ne s'inverse jamais ; compter à voix haute aide à stabiliser." },
+        { "erreur": "Le pouce de la main droite serre le micro", "solution": "Le pouce sert d'appui léger, pas de point d'ancrage forcé : il doit pouvoir se soulever à tout instant." }
+      ],
+      "criteres_reussite": [
+        "8 mesures de noires régulières à 75 BPM sur la corde E",
+        "Tour des 4 cordes sans note manquée",
+        "Épaules et poignet relâchés pendant tout l'exercice (vérifier sur vidéo)"
+      ],
+      "application": "Mettre un enregistrement de basse simple (ou juste le métronome) et jouer les noires sur la corde E pendant 1 minute : c'est le premier 'rôle de bassiste' — tenir le pouls.",
+      "variantes": {
+        "facile": "Exercices à 60 BPM, 2 mesures par corde au lieu d'1.",
+        "normale": "Programme décrit ci-dessus.",
+        "difficile": "Ajouter une mesure de silence (ne rien jouer, compter quand même) entre chaque corde, sans déraper au retour."
+      },
+      "ressource": { "titre": "StudyBass — Get Started: Playing the Bass (section technique main droite)", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+    },
+    {
+      "id": "S01-A2",
+      "titre": "Le métronome, ton premier partenaire",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "22 min", "application": "5 min", "enregistrement": "3 min" },
+      "objectif": "Jouer en place avec le métronome : la note tombe exactement sur le clic, sans devancer ni suivre.",
+      "competence": "Jeu au métronome, régularité, comptage",
+      "explication": "Le métronome est le professeur le plus honnête du musicien : il ne flatte pas, il ne se fatigue pas. Règle d'or : on n'accélère jamais tant que le jeu n'est pas propre. Le clic représente chaque temps : si ta note arrive avant le clic, tu devances ; après, tu suis. L'objectif est que l'on ne puisse pas distinguer ta note du clic. On compte toujours à voix haute au début : 1-2-3-4, en frappant le pied sur chaque temps pour ancrer le pouls dans le corps.",
+      "position_mains": "Mêmes positions que la séance 1. La basse repose sur la cuisse droite (droitier) ou gauche (gaucher), manche légèrement incliné vers le haut, dos droit, les deux avant-bras libres.",
+      "echauffement": [
+        { "nom": "Retour alternance", "contenu": "Refaire l'exercice 1.2 à 70 BPM, 2 tours.", "duree": "4 min" },
+        { "nom": "Comptage parlé", "contenu": "Compter 1-2-3-4 avec le métronome à 60 pendant 8 mesures, sans la basse, en frappant le pied.", "duree": "2 min" },
+        { "nom": "Tapé main", "contenu": "Frapper la corde E sur chaque clic avec un seul doigt, pour sentir la place exacte du clic.", "duree": "2 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — Noires avec le clic",
+          "description": "Jouer la corde E en noires, une note par clic, en comptant 1-2-3-4 à voix haute. Si une note dérape, s'arrêter, baisser de 5 BPM, reprendre.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--0-0-0-|\n   1 2 3 4",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "4 mesures × 4 paliers",
+          "critere_reussite": "8 mesures où notes et clic sont indiscernables."
+        },
+        {
+          "nom": "2.2 — La mesure de silence",
+          "description": "1 mesure jouée, 1 mesure de silence (on continue à compter et à frapper le pied), 1 mesure jouée… L'erreur classique est de perdre le tempo dans le silence : le comptage parle continue sans interruption.",
+          "tablature": "G|--------|--------|--------|\nD|--------|--------|--------|\nA|--------|--------|--------|\nE|--0-0-0-|--------|--0-0-0-|\n   1 2 3 4 1 2 3 4 1 2 3 4",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 70, 75],
+          "repetitions": "3 blocs de 6 mesures",
+          "critere_reussite": "La note du temps 1 revient exactement sur le clic après chaque mesure de silence, 3 fois de suite."
+        },
+        {
+          "nom": "2.3 — Changement de corde sur le clic",
+          "description": "2 noires sur E, 2 noires sur A, 2 noires sur D, 2 noires sur G, puis on redescend. Le changement de corde se prépare pendant la note précédente : le doigt suivant est déjà au-dessus de sa corde.",
+          "tablature": "G|--------------0---0---|\nD|----------0---0-------|\nA|------0---0-----------|\nE|--0---0---------------|\n   1 & 2 & 3 & 4 & 1 & 2 &",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "3 fois (montée + descente = 1 fois)",
+          "critere_reussite": "Chaque nouvelle corde attaque pile sur son temps, sans précipitation."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70, 75],
+      "erreurs_frequentes": [
+        { "erreur": "Accélérer progressivement sans s'en rendre compte", "solution": "Se filmer 30 s : si on dérive, revenir 10 BPM en dessous et y rester jusqu'à propreté totale." },
+        { "erreur": "S'arrêter à la moindre erreur et tout recommencer depuis le début", "solution": "Mieux : isoler la mesure fautive, la jouer seule 3 fois correctement, puis reprendre le bloc." },
+        { "erreur": "Compter seulement avec le pied et non à voix haute", "solution": "La voix stabilise le pouls mieux que le pied ; compter à voix haute obligatoire cette semaine." }
+      ],
+      "criteres_reussite": [
+        "8 mesures de noires à 75 BPM indiscernables du clic",
+        "3 blocs de l'exercice 2.2 sans perte de tempo"
+      ],
+      "application": "Mettre une chanson dont le tempo est proche de 75-90 BPM et jouer une noire par temps sur la corde E : on découvre concrètement le rôle de la basse.",
+      "variantes": {
+        "facile": "60 BPM partout, mesure de silence remplacée par une mesure jouée très doucement.",
+        "normale": "Programme décrit.",
+        "difficile": "Exercice 2.2 à 85 BPM, puis jouer les silences en frappant la corde étouffée (son 'chack') au lieu de ne rien jouer."
+      },
+      "ressource": { "titre": "Musicca — Métronome en ligne (interface en français)", "auteur": "Musicca", "url": "https://www.musicca.com/fr/metronome" }
+    },
+    {
+      "id": "S01-A3",
+      "titre": "Oreille n°1 : grave/aigu et les 4 cordes",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices_oreille": "20 min", "theorie": "7 min", "enregistrement": "3 min" },
+      "objectif": "Reconnaître à l'oreille les 4 cordes à vide (grave → aigu) et les nommer ; comprendre la logique E-A-D-G.",
+      "competence": "Écoute active, reconnaissance grave/aigu, culture instrumentale",
+      "explication": "L'oreille se muscle comme les doigts, et dès la première semaine. Premier réflexe : comparer. La corde E est la plus grave (la plus épaisse, son le plus bas), G la plus aiguë. La logique du nom des cordes : accordée à vide, la basse donne E-A-D-G, du grave à l'aigu. Chaque corde à vide a une 'couleur' sonore : la E ronronne et vibre longuement, la G est claire et courte. Fermer les yeux et écouter ces couleurs est le premier exercice d'oreille de la formation — et il servira tout au long des 26 semaines pour se repérer sans regarder.",
+      "position_mains": "Identique aux séances précédentes. Pour l'exercice d'oreille, on joue les cordes à vide les yeux fermés.",
+      "echauffement": [
+        { "nom": "Tour des cordes", "contenu": "Exercice 2.3 à 65 BPM, 2 fois.", "duree": "5 min" },
+        { "nom": "Écoute des couleurs", "contenu": "Jouer chaque corde à vide 5 fois, les yeux fermés, en écoutant sa 'couleur'.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — Quiz des cordes (auto-généré)",
+          "description": "Un proche joue une corde à vide au hasard (ou l'élève se filme en jouant une corde, puis rejoue la vidéo sans regarder l'image) : deviner laquelle. 10 essais, noter le score.",
+          "tablature": "G|--0---|\nD|--0---|\nA|--0---|\nE|--0---|\n (une seule corde à la fois, au hasard)",
+          "diagramme": "Corde à vide = case 0. En partant du grave : E (corde du haut, la plus épaisse), A, D, G (corde du bas, la plus fine).",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "10 essais, 2 tours si score < 8/10",
+          "critere_reussite": "8/10 minimum."
+        },
+        {
+          "nom": "3.2 — Grave ou aigu ?",
+          "description": "Jouer 2 cordes à vide l'une après l'autre : dire laquelle est plus grave. Puis avec des notes tenues : jouer la corde E case 3 puis la corde A case 5 : laquelle est plus grave ? (Réponse : on ne peut pas trancher sans écouter — c'est l'objectif.)",
+          "tablature": "G|--------|--------|\nD|--------|--------|\nA|--5-----|--------|\nE|--------|--3-----|\n   1 2 3 4 1 2 3 4",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [],
+          "repetitions": "8 paires de notes",
+          "critere_reussite": "7/8 paires correctement ordonnées du grave à l'aigu."
+        },
+        {
+          "nom": "3.3 — Théorie : la carte des cordes",
+          "description": "Écrire (ou tracer) le nom des 4 cordes à vide sur un schéma du manche vierge : E en bas (corde grave), A, D, G en haut. Mémoriser la phrase : 'Émile Achète Des Guitares' (E-A-D-G, du grave à l'aigu).",
+          "tablature": "G|--G (aiguë, fine)\nD|--D\nA|--A\nE|--E (grave, épaisse)",
+          "diagramme": "Manche vu de face, tête à gauche. Corde du haut = G (fine), corde du bas = E (épaisse). Le dos du manche se tient avec le pouce de la main gauche, à mi-hauteur.",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "Réciter E-A-D-G 5 fois de mémoire, cordes en main",
+          "critere_reussite": "Nommer chaque corde touchée à l'aveugle, 4/4."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "Confondre A et D à l'oreille", "solution": "Comparer les deux cordes dos à dos 10 fois : A est plus 'ronde', D plus 'claire'. Puis refaire le quiz." },
+        { "erreur": "Regarder la main droite pendant le quiz", "solution": "Jouer les yeux fermés, ou faire jouer quelqu'un d'autre / se filmer." }
+      ],
+      "criteres_reussite": [
+        "8/10 au quiz des cordes",
+        "Réciter E-A-D-G de mémoire et pointer chaque corde correctement"
+      ],
+      "application": "Écouter une chanson connue et repérer le moment où la basse devient évidente : essayer de dire si elle sonne 'ronde' (grave) ou 'claire' (aiguë).",
+      "variantes": {
+        "facile": "Quiz avec 2 cordes seulement (E et G), puis 3, puis 4.",
+        "normale": "Programme décrit.",
+        "difficile": "Quiz en jouant aussi les cases 1, 3 et 5 de chaque corde (la note change, la corde se devine au timbre)."
+      },
+      "ressource": { "titre": "Musicca — Exercices d'oreille (en français)", "auteur": "Musicca", "url": "https://www.musicca.com/fr/exercices-oreille" }
+    },
+    {
+      "id": "S01-A4",
+      "titre": "Première composition : le motif R1",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition_guidée": "25 min", "enregistrement": "10 min" },
+      "objectif": "Imiter puis créer un motif de 2 notes sur cordes à vide, l'enregistrer : première pierre de la composition.",
+      "competence": "Création guidée, écoute de soi, enregistrement",
+      "explication": "Composer commence par imiter, puis modifier. Cette semaine : un motif = une petite phrase musicale de 2 notes qui revient. On le joue, on le répète, on l'enregistre. Une composition, même minuscule, a trois qualités : elle est répétée (on la reconnaît), elle a un rythme clair, elle tient dans la mesure. L'enregistrement hebdomadaire commence cette semaine : c'est lui qui prouvera les progrès dans 6 mois.",
+      "position_mains": "Main droite en alternance i-m. Main gauche libre (aucune note à fretter cette semaine).",
+      "echauffement": [
+        { "nom": "Noires au métronome", "contenu": "Corde E, 8 mesures à 70 BPM.", "duree": "4 min" },
+        { "nom": "Tour des cordes", "contenu": "Exercice 2.3 à 65 BPM, 2 fois.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — Imiter",
+          "description": "Jouer ce motif (E sur les temps 1 et 3) et le répéter 8 fois sans erreur : c'est le modèle à imiter.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--0---0-|\n   1 2 3 4",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 70],
+          "repetitions": "8 répétitions × 2",
+          "critere_reussite": "8 répétitions identiques et régulières."
+        },
+        {
+          "nom": "4.2 — Modifier (E et A)",
+          "description": "Même motif, mais la 2e note passe sur la corde A. Jouer 8 fois. Puis essayer la 2e note sur D, puis sur G : écouter ce que chaque version raconte.",
+          "tablature": "G|--------|--------|--------|\nD|--------|--------|--0---0-|\nA|--------|--0---0-|--------|\nE|--0---0-|--0-----|--0-----|\n   1 2 3 4  1 2 3 4  1 2 3 4",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 70],
+          "repetitions": "3 versions × 8 répétitions",
+          "critere_reussite": "Les 3 versions jouées proprement, puis dire à voix haute laquelle on préfère et pourquoi."
+        },
+        {
+          "nom": "4.3 — Composer R1",
+          "description": "Créer son propre motif de 2 notes à vide (cordes libres, rythme libre dans la mesure) et le répéter 4 fois en boucle. Contraintes : maximum 2 notes différentes, motif rejoué à l'identique.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--0-----|\n   1 2 3 4  (exemple : à remplacer par le motif de l'élève)",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "Boucle de 4 mesures, jouée 3 fois",
+          "critere_reussite": "Le motif est rejoué à l'identique 4 fois de suite, en place au métronome."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "Changer le motif à chaque répétition sans s'en apercevoir", "solution": "Écrire le motif sur papier (nom des cordes + placement dans la mesure) avant de le jouer." },
+        { "erreur": "Motif trop compliqué pour être régulier", "solution": "Simplifier : 2 notes, temps forts uniquement. La régularité vaut mieux que la virtuosité." }
+      ],
+      "criteres_reussite": [
+        "R1 enregistré (audio ou vidéo), 4 répétitions propres",
+        "Enregistrement hebdomadaire archivé : c'est le bilan initial"
+      ],
+      "application": "Ce motif R1 redeviendra l'échauffement des semaines suivantes — on le reconnaîtra comme 'sa' première phrase musicale.",
+      "variantes": {
+        "facile": "Motif joué uniquement sur les temps 1 et 3, à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Motif de 2 notes + 1 note étouffée ('chack') sur le temps 4, à 70 BPM."
+      },
+      "ressource": { "titre": "StudyBass — The Study Guide (parcours structuré)", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+    },
+    {
+      "id": "S01-F",
+      "titre": "Séance facultative — Consolidation et écoute active",
+      "duree_min": 40,
+      "repartition": { "reprise": "20 min", "ecoute": "15 min", "notes": "5 min" },
+      "objectif": "Renforcer le point le plus fragile de la semaine et installer l'habitude d'écoute active.",
+      "competence": "Consolidation, écoute active",
+      "explication": "La séance facultative n'introduit rien de nouveau : elle répare et elle nourrit. On reprend l'exercice où le critère de réussite n'a pas été atteint, 15 minutes, lentement. Puis on écoute de la musique en suivant la basse — pas en la cherchant des yeux, en l'écoutant : elle se cache sous le chant, souvent sur les notes graves répétées.",
+      "position_mains": "Comme en séance 1.",
+      "echauffement": [ { "nom": "Alternance douce", "contenu": "Corde E, 4 mesures à 60 BPM.", "duree": "3 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Reprise ciblée", "description": "Reprendre l'exercice de la semaine dont le critère n'est pas atteint, à 5 BPM sous le palier raté. 3 tentatives.", "tablature": "reprendre la tablature de l'exercice ciblé", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3 tentatives", "critere_reussite": "Critère de la semaine atteint, même lentement." },
+        { "nom": "F.2 — Écoute active", "description": "Écouter 2 chansons au choix ; à chaque fois : 1) repérer quand la basse est audible, 2) dire si elle joue beaucoup de notes ou peu, 3) battre le tempo du morceau au pied.", "tablature": null, "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "2 chansons", "critere_reussite": "Pour chaque chanson : tempo battu sans se tromper pendant 30 s." }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [ { "erreur": "Utiliser la séance facultative pour accélérer le programme", "solution": "Non : c'est une séance de consolidation. La vitesse vient de la propreté, jamais l'inverse." } ],
+      "criteres_reussite": [ "Le critère manquant de la semaine est atteint", "Notes d'écoute consignées dans le tableau de bord" ],
+      "application": "Noter dans le tableau de bord : ce qui a été facile, ce qui a résisté, le tempo le plus haut atteint.",
+      "variantes": { "facile": "Seulement l'exercice F.1.", "normale": "Programme décrit.", "difficile": "Ajouter : rejouer R1 en frappant le pied ET en comptant à voix haute." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

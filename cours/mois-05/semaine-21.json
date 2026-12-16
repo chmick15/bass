@@ -1,0 +1,297 @@
+{
+  "semaine": 21,
+  "mois": 5,
+  "titre": "Blues et soul : la gamme blues, Lovely Day",
+  "theme": "Shuffle et triplet, gamme blues sur 12 mesures, Lovely Day (extrait B), impro 2 chorus, glissandos",
+  "objectifs_semaine": [
+    "Jouer un shuffle régulier à 90 BPM (triplets)",
+    "Jouer la gamme blues dans 2 positions et l'utiliser sur une grille 12 mesures",
+    "Jouer l'extrait simplifié de Lovely Day à 80 BPM",
+    "Improviser 2 chorus sur 12 mesures avec glissandos et vibrato"
+  ],
+  "competences_semaine": ["Rythme : shuffle/triplet", "Gamme blues", "Répertoire : Bill Withers", "Impro : chorus", "Techniques : glissando"],
+  "morceau": {
+    "nom": "Bill Withers — Lovely Day (extrait B)",
+    "categorie": "B",
+    "type": "extrait",
+    "confiance_tab": "arrangement-pedagogique",
+    "note": "Extrait simplifié : ligne de fondamentales + quelques notes d'accords sur la progression soul. Croiser avec les ressources vérifiées."
+  },
+  "bilan": null,
+  "enregistrement_hebdo": "Enregistrer le shuffle à 90 BPM, la gamme blues et un chorus d'impro sur 12 mesures.",
+  "seances": [
+    {
+      "id": "S21-A1",
+      "titre": "Shuffle et gamme blues",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "8 min", "exercices": "26 min", "enregistrement": "8 min" },
+      "objectif": "Jouer un shuffle régulier (triplets) à 90 BPM ; jouer la gamme blues dans 2 positions.",
+      "competence": "Rythme : shuffle ; gamme blues",
+      "explication": "Le shuffle remplace les croches égales par des triplets : on joue '1-2-3' sur chaque temps mais on omet le '2', ce qui donne un balancement 'doublement-temps'. C'est le moteur du blues, du jazz et d'une partie de la soul. La gamme blues (sur Mi : E-G-A-Bb-B-D) ajoute à la pentatonique mineure la note bleue (Bb, la quinte diminuée) : elle donne cette couleur instable et expressive du blues. Le Bb est la note à souligner : elle attire l'oreille et veut être résolue (souvent vers le B).",
+      "position_mains": "Position blues Mi (doigts 1-3-4) : E0 (1), G3 (4), A5 (1), Bb6 (2), B7 (3), D10 (4) — puis octave sur D et G. Shuffle : poignet souple, attaque légère, le swing vient du placement (légèrement en retard sur le triplet), pas de la force.",
+      "echauffement": [
+        { "nom": "Pentatonique Em", "contenu": "Aller-retour à 80 BPM.", "duree": "4 min" },
+        { "nom": "Triplets à vide", "contenu": "E0 en triplets (3 par temps) à 60 BPM, 2 min, en chantant '1-2-3'.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — Le shuffle",
+          "description": "E0 en shuffle (croches swinguées) : 2 mesures à 60 BPM, puis 90 BPM. Le silence entre les croches est le secret : il dure le temps du '2' du triplet.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--0-0-0-0-|  (croches swinguées : 1 - 2 - 3 - 4 - avec le 2 et le 4 'avalés')\n   1 (2) & (4) &  (shuffle = triplets sans le 2e élément)",
+          "diagramme": "Shuffle : sur chaque temps, le triplet 1-2-3 devient '1 - 3' : la 1re croche est longue, la 2e courte. Écrire : 'dou - ble' balancé.",
+          "tempo_depart": 60,
+          "paliers": [60, 70, 80, 90],
+          "repetitions": "4 mesures × 3",
+          "critere_reussite": "Shuffle régulier à 90 BPM (critère semaine)."
+        },
+        {
+          "nom": "1.2 — La gamme blues sur Mi",
+          "description": "Jouer la gamme blues (E-G-A-Bb-B-D) montée et descendue, position 1. Puis la même une octave plus haut. 8 fois chacune.",
+          "tablature": "G|--------7-9-10--|\nD|--------7-8-9---|\nA|--5-6-7---------|\nE|--0-3-----------|\n   1 2 3 4  5 6 7  (E G A Bb B D, position 1 ; Bb = note bleue)",
+          "diagramme": "Position blues Mi (corde E puis A puis D puis G) : doigts 1 (cases 0/5/7), 2 (case 6), 3 (case 7), 4 (cases 3/8/9/10).",
+          "tempo_depart": 60,
+          "paliers": [60, 70, 80, 90],
+          "repetitions": "8 fois × 2 octaves",
+          "critere_reussite": "Gamme blues fluide dans les 2 octaves à 80 BPM."
+        },
+        {
+          "nom": "1.3 — Gamme blues sur 12 mesures",
+          "description": "Sur une grille de blues Mi : jouer les fondamentales (E-A-B) en noires swinguées, puis improviser léger sur la gamme blues pendant la 2e prise.",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--------0-------|--------2-------|\nE|--0-------------|----------------|\n   1 2 3 4        (E 4 mesures | A 2 | E 2 | B 1 | A 1 | E-B 2)",
+          "diagramme": "Grille 12 mesures : E ×4 | A ×2 | E ×2 | B ×1 | A ×1 | E-B ×2.",
+          "tempo_depart": 70,
+          "paliers": [70, 80, 90],
+          "repetitions": "2 prises de 12 mesures",
+          "critere_reussite": "Fondamentales swinguées sur les 12 mesures à 80 BPM."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 70, 80, 90],
+      "erreurs_frequentes": [
+        { "erreur": "Shuffle trop droit (croches égales)", "solution": "Exagérer le swing au départ : 1re croche très longue, 2e très courte. On rééquilibre ensuite." },
+        { "erreur": "Bb jouée comme passage (sans intention)", "solution": "Tenir le Bb un peu plus longtemps ou l'accentuer : c'est la note qui FAIT le blues." },
+        { "erreur": "Tension du poignet sur les triplets", "solution": "Ralentir à 60 BPM et chanter les triplets : le rythme doit vivre dans la voix d'abord." }
+      ],
+      "criteres_reussite": [
+        "Shuffle à 90 BPM",
+        "Gamme blues 2 octaves à 80 BPM"
+      ],
+      "application": "Le shuffle et la gamme blues servent l'impro de la séance 4.",
+      "variantes": {
+        "facile": "Shuffle à 70 BPM ; gamme blues en montée seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Gamme blues en pattern de 3 notes (E-G-A | G-A-Bb | ...) à 80 BPM."
+      },
+      "ressource": { "titre": "StudyBass — Blues Bass Lines", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+    },
+    {
+      "id": "S21-A2",
+      "titre": "Lovely Day (extrait B)",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "morceau": "25 min", "enregistrement": "7 min", "notes": "5 min" },
+      "objectif": "Jouer l'extrait simplifié de Lovely Day à 80 BPM.",
+      "competence": "Répertoire : soul ; phrasé chantant",
+      "explication": "Lovely Day (Bill Withers, avec la basse de Melvin Dunlap) repose sur une progression soul chaleureuse et une ligne qui chante : fondamentales, quelques notes d'accords, et un phrasé qui respire comme une voix. L'extrait simplifié garde l'esprit : ligne épurée sur la progression, avec une note tenue à l'octave au bon moment. Le groove soul est plus léger que le funk : moins de 16es, plus d'espace.",
+      "position_mains": "Fondamentales et notes d'accords selon la progression vérifiée ; vibrato sur les tenues.",
+      "echauffement": [
+        { "nom": "Shuffle léger", "contenu": "2 mesures à 85 BPM.", "duree": "4 min" },
+        { "nom": "Ligne complète", "contenu": "L'extrait 1 tour lent.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — La ligne",
+          "description": "Jouer la ligne simplifiée de 8 mesures à 65 BPM : fondamentales + 3ce sur les temps faibles + 1 tenue à l'octave.",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--------0-2-----|--------0-------|\nE|--0-------------|--3-------------|\n   1 2 3 4        (fondamentales + 3ce + tenue, sur la progression soul)",
+          "diagramme": "Progression soul (à vérifier avec la ressource) : fondamentale - 3ce - 5te sur la grille, avec des tenues qui laissent respirer.",
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75, 80],
+          "repetitions": "4 tours × 3",
+          "critere_reussite": "Ligne propre à 80 BPM (critère semaine)."
+        },
+        {
+          "nom": "2.2 — Vibrato et glissando",
+          "description": "Ajouter 1 vibrato sur la note tenue et 1 glissando d'approche (montée d'1-2 cases) sur l'entrée d'une fondamentale. 4 tours.",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--------0-2-----|----------------|\nE|--0-2-3---------|--0~~~~~--------|\n   1 & 2 & 3 & 4 &  (glissando d'entrée, vibrato sur la tenue)",
+          "diagramme": "Glissando : glisser le doigt le long de la corde pendant que la note sonne (d'une case vers la note cible).",
+          "tempo_depart": 70,
+          "paliers": [70, 75, 80],
+          "repetitions": "4 tours",
+          "critere_reussite": "Glissando et vibrato audibles et naturels."
+        },
+        {
+          "nom": "2.3 — Avec le morceau",
+          "description": "Jouer 2 tours avec le morceau : se laisser porter par le groove soul.",
+          "tablature": "ligne ci-dessus",
+          "diagramme": null,
+          "tempo_depart": 80,
+          "paliers": [],
+          "repetitions": "2 tours",
+          "critere_reussite": "Rester avec le morceau sur 2 tours."
+        }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70, 75, 80],
+      "erreurs_frequentes": [
+        { "erreur": "Trop de notes (surcharge funk)", "solution": "Lovely Day respire : réduire à l'essentiel, laisser la voix (dans le morceau) occuper l'espace." },
+        { "erreur": "Glissando trop rapide (effet 'zip')", "solution": "Glisser lentement, en 1/2 temps, en laissant la note sonner pendant le glissement." }
+      ],
+      "criteres_reussite": [
+        "Ligne à 80 BPM avec vibrato/glissando",
+        "2 tours avec le morceau"
+      ],
+      "application": "Le glissando devient un outil d'impro pour la séance 4.",
+      "variantes": {
+        "facile": "Ligne en fondamentales seules à 70 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter la ligne des mesures 9-16 (variante avec notes de passage)."
+      },
+      "ressource": { "titre": "Songsterr — Lovely Day", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+    },
+    {
+      "id": "S21-A3",
+      "titre": "Théorie : le blues 12 mesures + lecture",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "theorie": "18 min", "lecture": "16 min", "enregistrement": "5 min" },
+      "objectif": "Comprendre la structure du blues 12 mesures ; lire une partition blues simple.",
+      "competence": "Théorie : forme blues ; lecture",
+      "explication": "Le blues 12 mesures est une forme universelle : 4 mesures de I (maison), 2 de IV, 2 de I, 1 de V, 1 de IV, 2 de I (souvent avec le V pour 'tourner'). Comprendre cette architecture permet d'improviser, de composer et de suivre n'importe quel blues en jam. En lecture : un blues en partition se lit avec les fondamentales en noires, les tenues et quelques notes d'accords ; l'armure indique la tonalité (ici Mi, avec 4 dièses).",
+      "position_mains": "Position blues Mi.",
+      "echauffement": [ { "nom": "Shuffle", "contenu": "2 mesures à 85 BPM.", "duree": "3 min" }, { "nom": "Gamme blues", "contenu": "1 montée/descente à 75 BPM.", "duree": "3 min" } ],
+      "exercices": [
+        {
+          "nom": "3.1 — La grille du blues",
+          "description": "Écrire la grille 12 mesures (I-IV-V) en Mi : E | E | E | E | A | A | E | E | B | A | E | B. La jouer en shuffle à 80 BPM.",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|--------0-------|--------2-------|--------0-------|--------2-------|\nE|--0-------------|----------------|--0-------------|----------------|\n   1 2 3 4        (E | E | E | E | A | A | E | E | B | A | E | B, en shuffle)",
+          "diagramme": "Forme : I (4) | IV (2) | I (2) | V (1) | IV (1) | I-V (2) = 12 mesures.",
+          "tempo_depart": 70,
+          "paliers": [70, 80, 90],
+          "repetitions": "3 tours",
+          "critere_reussite": "Grille 12 mesures jouée en shuffle sans perdre le compte."
+        },
+        {
+          "nom": "3.2 — Lecture : ligne blues",
+          "description": "Lire une partition de 8 mesures : fondamentales + 3ce + 1 tenue, armure Mi majeur.",
+          "tablature": "(partition 8 mesures, armure 4#, fondamentales Mi-La-Si en noires + tenues)",
+          "diagramme": "Partition : 4 lignes de portée, armure 4 dièses, clef de Fa, fondamentales en noires avec tenues de 2 temps.",
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75],
+          "repetitions": "3 lectures",
+          "critere_reussite": "Ligne lue en 3 essais max."
+        },
+        {
+          "nom": "3.3 — Lecture avec la note bleue",
+          "description": "Même ligne + 2 Bb (notes bleues) notées avec des bémols accidentels. 3 lectures.",
+          "tablature": "(partition 8 mesures avec 2 Bb accidentels)",
+          "diagramme": null,
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75],
+          "repetitions": "3 lectures",
+          "critere_reussite": "Notes bleues repérées et jouées avec intention."
+        }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70, 75, 80],
+      "erreurs_frequentes": [
+        { "erreur": "Perdre le compte des 12 mesures", "solution": "Compter par blocs : '4 maison, 2 IV, 2 maison, 2 fin (V-IV-I-V)'." },
+        { "erreur": "Confusion armure/accidentels (le Bb de l'armure vs le Bb accidentel)", "solution": "L'armure en Mi = F#, C#, G#, D# : le Bb est un accidentel (note bleue), il n'est PAS dans l'armure." }
+      ],
+      "criteres_reussite": [
+        "Grille 12 mesures à 80 BPM",
+        "2 partitions lues"
+      ],
+      "application": "La grille blues servira l'impro de la séance 4.",
+      "variantes": {
+        "facile": "Grille en fondamentales en noires droites (sans shuffle).",
+        "normale": "Programme décrit.",
+        "difficile": "Lire une ligne avec croches et notes de passage (8 mesures)."
+      },
+      "ressource": { "titre": "Open Music Theory — Blues", "auteur": "Open Music Theory", "url": "https://openmusictheory.github.io/" }
+    },
+    {
+      "id": "S21-A4",
+      "titre": "Impro : 2 chorus sur 12 mesures",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "impro": "30 min", "enregistrement": "12 min" },
+      "objectif": "Improviser 2 chorus de 12 mesures avec la gamme blues, des glissandos et le plan question-réponse.",
+      "competence": "Improvisation : chorus structuré",
+      "explication": "Un 'chorus' = 1 tour complet de la grille 12 mesures. Le plan en 4 phrases (S20) se décompose ici : phrases 1-2 sur E (4 mesures) : question-réponse ; phrase 3 sur A-E (4 mesures) : tension (montée, Bb, glissando) ; phrase 4 sur B-A-E-B (4 mesures) : résolution + turnaround. Le bassiste blues écoute la batterie et le 'chanteur imaginaire' : son impro répond au groove, pas seulement à la grille.",
+      "position_mains": "Position blues Mi + glissandos + vibrato.",
+      "echauffement": [
+        { "nom": "Grille shuffle", "contenu": "1 tour à 85 BPM.", "duree": "4 min" },
+        { "nom": "Gamme blues", "contenu": "1 octave montée/descente à 80 BPM.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — Chorus guidé",
+          "description": "1 chorus en fondamentales swinguées avec 1 note bleue (Bb) par mesure de E. Puis 1 chorus libre sur la gamme blues.",
+          "tablature": "libre",
+          "diagramme": "Plan chorus 1 (guidé) : fondamentales + Bb. Chorus 2 (libre) : gamme blues, au moins 1 glissando et 1 vibrato.",
+          "tempo_depart": 70,
+          "paliers": [70, 80, 90],
+          "repetitions": "2 chorus",
+          "critere_reussite": "2 chorus complets sans perdre la grille."
+        },
+        {
+          "nom": "4.2 — Chorus avec question-réponse",
+          "description": "1 chorus suivant le plan Q-R-tension-résolution. 3 prises.",
+          "tablature": "libre",
+          "diagramme": "Plan : mesures 1-4 = Q-R (fin 3ce puis fin R) | mesures 5-8 = tension (Bb, montée, glissando) | mesures 9-12 = résolution (R + vibrato).",
+          "tempo_depart": 70,
+          "paliers": [70, 80, 90],
+          "repetitions": "3 prises",
+          "critere_reussite": "1 prise avec les 3 parties audibles."
+        },
+        {
+          "nom": "4.3 — Enregistrement",
+          "description": "Enregistrer les 2 meilleurs chorus en continu (24 mesures).",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 prises",
+          "critere_reussite": "Enregistrement archivé : 'Impro S21 — 2 chorus blues'."
+        }
+      ],
+      "tempo_depart": 70,
+      "paliers_seance": [70, 80, 90],
+      "erreurs_frequentes": [
+        { "erreur": "Impro qui se répète à l'identique (pas de récit)", "solution": "Appliquer le plan : chaque chorus a une intention différente (guidé puis libre, puis question-réponse)." },
+        { "erreur": "Perdre le shuffle pendant l'impro", "solution": "Garder le pied qui tape les temps : le shuffle vit dans le corps, pas seulement dans les doigts." }
+      ],
+      "criteres_reussite": [
+        "2 chorus complets",
+        "Question-réponse audible dans 1 chorus"
+      ],
+      "application": "Ce chorus blues sera un morceau de démonstration du bilan final (S26).",
+      "variantes": {
+        "facile": "Chorus en fondamentales + 1 Bb par mesure (sans impro libre).",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter des notes de chromatisques d'approche (diatonic + chromatic) et 1 double-stop (2 cordes) sur les temps forts."
+      },
+      "ressource": { "titre": "Bassless Backing Tracks — blues", "auteur": "Bassless Backing Tracks", "url": "https://www.youtube.com/@BasslessBackingTracks" }
+    },
+    {
+      "id": "S21-F",
+      "titre": "Séance facultative — Consolidation",
+      "duree_min": 40,
+      "repartition": { "reprise": "20 min", "blues": "10 min", "ecoute": "10 min" },
+      "objectif": "Atteindre les critères manquants ; consolider shuffle et gamme blues.",
+      "competence": "Consolidation",
+      "explication": "Reprise ciblée + écoute active d'un blues (repérer la grille, les choruses, la note bleue).",
+      "position_mains": "Normale.",
+      "echauffement": [ { "nom": "Shuffle", "contenu": "2 mesures à 85 BPM.", "duree": "4 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 65, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
+        { "nom": "F.2 — Écoute blues", "description": "Écouter 1 blues complet : compter les 12 mesures, repérer le turnaround, entendre la note bleue.", "tablature": null, "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "1 morceau", "critere_reussite": "Grille suivie en comptant à voix basse." }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70, 80],
+      "erreurs_frequentes": [ { "erreur": "Écoute passive (le blues en fond sonore)", "solution": "Taper les temps et compter les mesures : l'écoute active ancre la forme." } ],
+      "criteres_reussite": [ "Critères manquants atteints", "Grille blues identifiée à l'écoute" ],
+      "application": "Consigner les morceaux blues écoutés cette semaine.",
+      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Transcrire la fondamentale du blues écouté (tonalité + grille)." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

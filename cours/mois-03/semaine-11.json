@@ -1,0 +1,301 @@
+{
+  "semaine": 11,
+  "mois": 3,
+  "titre": "Disco et transposition",
+  "theme": "Croches constantes (moteur disco), muting inter-cordes, pentatonique positions 1-2, transposition de formes, riff de Get Lucky",
+  "objectifs_semaine": [
+    "Tenir des croches constantes pendant 16 mesures à 100 BPM (moteur disco)",
+    "Jouer le riff de Get Lucky à 100 BPM",
+    "Transposer la pentatonique dans 3 tonalités (E, A, D)",
+    "Transposer son propre motif dans 2 tonalités"
+  ],
+  "competences_semaine": ["Endurance disco", "Muting inter-cordes", "Transposition", "Répertoire : Get Lucky"],
+  "morceau": {
+    "nom": "Daft Punk — Get Lucky (riff principal)",
+    "categorie": "A",
+    "type": "riff",
+    "confiance_tab": "exact-simplifie",
+    "note": "Riff principal simplifié sur la progression Si mineur - Ré - Fa# mineur - Mi. Groove en croches constantes : l'endurance est le vrai défi du morceau."
+  },
+  "bilan": null,
+  "enregistrement_hebdo": "Enregistrer 16 mesures de croches à 100 BPM et le riff de Get Lucky au meilleur tempo.",
+  "seances": [
+    {
+      "id": "S11-A1",
+      "titre": "Le moteur disco : croches constantes",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "8 min", "exercices": "24 min", "application": "5 min", "notes": "5 min" },
+      "objectif": "Tenir 16 mesures de croches régulières à 100 BPM, avec muting propre et relâchement.",
+      "competence": "Endurance : croches continues ; muting inter-cordes",
+      "explication": "La disco (et le funk, et l'électro) vit sur un moteur de croches ininterrompu : la basse pompe comme une pulsation cardiaque. Le défi n'est pas la vitesse mais l'ENDURANCE et la CONSTANCE : la 16e croche doit être aussi précise que la 1re. Deux secrets : 1) rester relâché — la tension est l'ennemie de l'endurance ; 2) le muting inter-cordes : quand une main change de corde, l'autre cordes étouffent (paume + doigts de la main gauche à plat quand on ne joue pas). On s'entraîne par blocs de 4 mesures avec 15 s de repos : comme au sport, l'endurance se construit par intervalles.",
+      "position_mains": "Main droite : attaque légère et régulière, paume près du chevalet. Main gauche : les doigts qui ne jouent pas reposent à plat sur les cordes (étouffement permanent).",
+      "echauffement": [
+        { "nom": "Croches progressifs", "contenu": "4 mesures à 80, puis 4 à 90 BPM, corde A à vide.", "duree": "4 min" },
+        { "nom": "Otherside révision", "contenu": "Riff, 2 passages à 75 BPM.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — Blocs d'endurance",
+          "description": "4 mesures de croches (corde A à vide) + 15 s de repos, × 4 blocs, à 90 BPM. Puis même chose à 100 BPM.",
+          "tablature": "G|--------|--------|--------|--------|\nD|--------|--------|--------|--------|\nA|--0-0-0-|--0-0-0-|--0-0-0-|--0-0-0-|\nE|--------|--------|--------|--------|\n   1 & 2 & 3 & 4 &  ×4 mesures",
+          "diagramme": null,
+          "tempo_depart": 90,
+          "paliers": [90, 95, 100],
+          "repetitions": "4 blocs par palier",
+          "critere_reussite": "4 blocs complets à 100 BPM, dernière croche aussi régulière que la première."
+        },
+        {
+          "nom": "1.2 — Moteur sur 2 cordes",
+          "description": "Croches continues : 2 mesures sur E à vide, 2 mesures sur A à vide, alternées 4 fois. Le changement de corde ne doit créer AUCUN trou ni accent parasite.",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--------0-0-0-0-|--------0-0-0-0-|\nE|--0-0-0-0-------|--0-0-0-0-------|\n   1 & 2 & 3 & 4 & |1 & 2 & 3 & 4 &  (alternance 2+2 mesures, ×4)",
+          "diagramme": null,
+          "tempo_depart": 85,
+          "paliers": [85, 90, 95, 100],
+          "repetitions": "4 alternances × 2",
+          "critere_reussite": "Changement de corde invisible à l'oreille à 95 BPM."
+        },
+        {
+          "nom": "1.3 — Le test des 16 mesures",
+          "description": "16 mesures de croches consécutives à 100 BPM, en alternant E/A tous les 4 mesures. S'enregistrer : vérifier la régularité du début à la fin.",
+          "tablature": "pattern de l'exercice 1.2 × 4",
+          "diagramme": null,
+          "tempo_depart": 95,
+          "paliers": [95, 100],
+          "repetitions": "2 passages",
+          "critere_reussite": "16 mesures régulières à 100 BPM (critère semaine)."
+        }
+      ],
+      "tempo_depart": 85,
+      "paliers_seance": [85, 90, 95, 100],
+      "erreurs_frequentes": [
+        { "erreur": "Fatigue de la main droite après 8 mesures", "solution": "Réduire l'attaque (jouer plus doucement) : l'endurance vient de la légèreté, pas de la force. Pauses de 15 s entre les blocs." },
+        { "erreur": "Résonance de la corde précédente après chaque changement", "solution": "Main gauche : poser les doigts à plat sur les cordes inactives ; main droite : paume près du chevalet." },
+        { "erreur": "Accents involontaires (une croche plus forte)", "solution": "S'enregistrer et écouter : chercher la croche 'qui sort'. La corriger en réduisant le volume de TOUT le reste, pas en frappant plus fort les autres." }
+      ],
+      "criteres_reussite": [
+        "16 mesures régulières à 100 BPM",
+        "Changement de corde sans trou ni parasite"
+      ],
+      "application": "Ce moteur est celui de Get Lucky (séance 2) : la maîtrise d'aujourd'hui est le ticket d'entrée.",
+      "variantes": {
+        "facile": "Blocs de 4 mesures à 85 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "16 mesures à 105 BPM, en ajoutant une note de quinte sur le temps 4 de chaque 4e mesure."
+      },
+      "ressource": { "titre": "Become A Bassist — 5 Disco Bass Lines (endurance main droite)", "auteur": "Luke", "url": "https://becomeabassist.com/disco-bass-lines/" }
+    },
+    {
+      "id": "S11-A2",
+      "titre": "Get Lucky : le riff et le groove",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "objectif": "Jouer le riff principal de Get Lucky à 100 BPM, sur la grille Bm-D-F#m-E, avec le moteur de croches.",
+      "competence": "Répertoire : disco ; suivi de grille",
+      "explication": "Get Lucky est construit sur 4 accords (Si mineur, Ré, Fa# mineur, Mi) et un riff qui danse sur le moteur de croches. La version pédagogique : fondamentales en croches + accents du riff. Le secret du groove disco : les croches ne sont PAS toutes égales en volume — les temps sont légèrement appuyés, les 'et' plus légers. C'est ce contraste qui fait 'danser'.",
+      "position_mains": "Fondamentales : Si = corde A case 2 ; Ré = corde D à vide ; Fa# = corde E case 2 ; Mi = corde E à vide. Le riff utilise la pentatonique de Si mineur autour de ces fondamentales.",
+      "echauffement": [
+        { "nom": "Moteur disco", "contenu": "Exercice 1.3 à 95 BPM, 1 passage.", "duree": "4 min" },
+        { "nom": "Grille en fondamentales", "contenu": "Bm-D-F#m-E en fondamentales tenues, 2 boucles, en nommant.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — Grille en fondamentales croches",
+          "description": "Jouer la grille en fondamentales, 1 mesure par accord, en croches continues (4 croches par mesure), 4 tours.",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|--------0-0-0-0-|----------------|----------------|----------------|\nA|--2-2-2-2-------|----------------|----------------|----------------|\nE|----------------|--------2-2-2-2-|--0-0-0-0-0-0-0-|----------------|\n   1 & 2 & 3 & 4 &  ×4  (Si | Ré | Fa# | Mi)",
+          "diagramme": "Fondamentales : Si = A2 ; Ré = D0 ; Fa# = E2 ; Mi = E0.",
+          "tempo_depart": 85,
+          "paliers": [85, 90, 95, 100],
+          "repetitions": "4 tours × 2",
+          "critere_reussite": "4 tours continus à 95 BPM, sans trou au changement d'accord."
+        },
+        {
+          "nom": "2.2 — Le riff principal",
+          "description": "Ajouter le motif du riff (simplifié) : sur Si, jouer Si-Si-Si (croches) avec la note d'approche La sur le 'et' de 4, puis même logique sur les autres accords. Version pédagogique : motif répété sur chaque fondamentale.",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|--------0-0-0-0-|----------------|----------------|----------------|\nA|--2-2-2-2-------|----------------|----------------|----------------|\nE|----------------|--------2-2-2-2-|--0-0-0-0-0-0-0-|--0-0-0-0-------|\n   1 & 2 & 3 & 4 &  ×4  (fondamentales en croches ; la note d'approche La (A0) ajoutée en fin de mesure 4)",
+          "diagramme": "Principe du riff disco : fondamentale en croches + 1 note d'approche (ici La) qui 'tire' vers l'accord suivant. Cette note d'approche prépare la notion de chromatisme (semaine 16).",
+          "tempo_depart": 85,
+          "paliers": [85, 90, 95, 100],
+          "repetitions": "4 tours × 3",
+          "critere_reussite": "Riff avec note d'approche propre à 100 BPM (critère semaine)."
+        },
+        {
+          "nom": "2.3 — Avec le morceau",
+          "description": "Jouer avec Get Lucky (volume bas) : tenir la grille 2 tours complets. Le tempo original est légèrement plus rapide : viser la régularité, pas la vitesse.",
+          "tablature": "riff déjà appris",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "3 tentatives",
+          "critere_reussite": "2 tours tenus avec le morceau."
+        }
+      ],
+      "tempo_depart": 85,
+      "paliers_seance": [85, 90, 95, 100],
+      "erreurs_frequentes": [
+        { "erreur": "Perdre l'accord en cours de grille (oublier où on est)", "solution": "Compter les mesures : '1-Si, 2-Ré, 3-Fa#, 4-Mi' à voix haute pendant les premiers tours." },
+        { "erreur": "La note d'approche sonne fausse", "solution": "Vérifier le placement : elle tombe sur le 'et' de 4 et 'tire' vers la fondamentale suivante. La jouer plus douce que les fondamentales." },
+        { "erreur": "Endurance insuffisante à 100 BPM", "solution": "Revenir aux blocs de l'exercice 1.1 pendant 2 jours avant de rebloquer sur le riff complet." }
+      ],
+      "criteres_reussite": [
+        "Grille en croches à 95 BPM",
+        "Riff complet à 100 BPM"
+      ],
+      "application": "Le principe 'fondamentale en croches + note d'approche' est un gabarit réutilisable sur N'IMPORTE quelle grille : le tester sur la grille d'Otherside.",
+      "variantes": {
+        "facile": "Fondamentales tenues (1 par temps), sans note d'approche, à 85 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter une octave sur les temps 2 et 4 (motif octave disco classique)."
+      },
+      "ressource": { "titre": "Songsterr — Get Lucky (basse, consultation gratuite)", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+    },
+    {
+      "id": "S11-A3",
+      "titre": "Transposition : la forme qui voyage",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "theorie": "14 min", "oreille": "10 min", "exercices": "10 min", "enregistrement": "5 min" },
+      "objectif": "Transposer la pentatonique dans 3 tonalités et comprendre le principe 'même forme, autre point de départ'.",
+      "competence": "Théorie appliquée : transposition",
+      "explication": "Transposer, c'est déplacer toute une forme : les distances entre les doigts restent identiques, seul le point de départ change. La pentatonique de E (0-3 / 0-2 / 0-2 / 0-2) devient la pentatonique de A en gardant la MÊME forme mais en partant de la corde A (0-3 / 0-2 / 0-2). Pour D : corde D (0-3 / 0-2 / 0-2 sur G). Ce principe est LA clé du manche : une forme apprise = 12 tonalités disponibles. Théorie : une tonalité = une 'maison' ; transposer = déménager la maison telle quelle.",
+      "position_mains": "Forme pentatonique déplacée : le pouce suit la main, la forme reste 'à plat' (pas de doigts qui changent de rôle).",
+      "echauffement": [
+        { "nom": "Get Lucky révision", "contenu": "Grille en croches, 2 tours à 90 BPM.", "duree": "3 min" },
+        { "nom": "Pentatonique Em", "contenu": "Aller-retour à 85 BPM.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — Pentatonique en 3 tonalités",
+          "description": "Jouer les pentatoniques de E, A et D (formes déplacées), aller-retour, 2 fois chacune, en disant la tonalité à voix haute.",
+          "tablature": "Em : E(0,3) A(0,2) D(0,2) G(0,2)\nAm : A(0,3) D(0,2) G(0,2)\nDm : D(0,3) G(0,2)\nG|--------------|\nD|------0-2-----|\nA|--0-3---------|\nE|--------------| (Am ; Dm : D(0,3) puis G(0,2))",
+          "diagramme": "Principe : même forme, autre corde de départ. Em commence corde E ; Am corde A ; Dm corde D.",
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75],
+          "repetitions": "2 allers-retours × 3 tonalités",
+          "critere_reussite": "3 tonalités sans chercher, à 75 BPM."
+        },
+        {
+          "nom": "3.2 — Le motif qui voyage",
+          "description": "Prendre le motif R3 (composition de la semaine 3) et le transposer en A (déplacer toutes les notes). Puis en D. Écouter : le motif est identique, la 'couleur' change.",
+          "tablature": "Exemple (motif E) : E(0) G(3) D(0) E(0) → transposé en A : A(0) C(3) G(0) A(0)",
+          "diagramme": "Méthode : noter l'écart entre les notes du motif (en cases), puis rejouer les mêmes écarts depuis la nouvelle fondamentale.",
+          "tempo_depart": 60,
+          "paliers": [60, 70],
+          "repetitions": "2 tonalités × 4 répétitions",
+          "critere_reussite": "Motif joué en 3 tonalités, reconnaissable à chaque fois."
+        },
+        {
+          "nom": "3.3 — Oreille : même riff, autre tonalité",
+          "description": "Jouer le riff de Get Lucky en Si mineur, puis le transposer en La mineur (tout descend d'un ton). Enregistrer les deux versions et les comparer à l'oreille.",
+          "tablature": "grille Get Lucky : Bm-D-F#m-E → Am-C-Em-D",
+          "diagramme": "Transposition de la grille : chaque fondamentale descend d'un ton : Si→La, Ré→Do, Fa#→Mi, Mi→Ré.",
+          "tempo_depart": 85,
+          "paliers": [85, 90],
+          "repetitions": "2 versions enregistrées",
+          "critere_reussite": "2 versions jouées et comparées ; décrire la différence à voix haute."
+        }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70, 75],
+      "erreurs_frequentes": [
+        { "erreur": "Transposer en changeant les écarts (forme déformée)", "solution": "Compter les cases du motif original et respecter EXACTEMENT les mêmes écarts." },
+        { "erreur": "Se perdre quand la forme touche le bout du manche", "solution": "Pour D mineur, la forme se termine sur la corde G : c'est normal, la forme est plus courte." }
+      ],
+      "criteres_reussite": [
+        "Pentatoniques de E, A, D à 75 BPM",
+        "Motif personnel transposé en 2 tonalités"
+      ],
+      "application": "Ce réflexe servira chaque semaine à partir de maintenant : toute forme apprise est multi-tonalités.",
+      "variantes": {
+        "facile": "Transposer la pentatonique seulement (pas le motif).",
+        "normale": "Programme décrit.",
+        "difficile": "Transposer en G (corde E case 3 comme départ) et jouer le riff de Get Lucky en Gm."
+      },
+      "ressource": { "titre": "Musicca — Exercices : tonalités et gammes (FR)", "auteur": "Musicca", "url": "https://www.musicca.com/fr/exercices" }
+    },
+    {
+      "id": "S11-A4",
+      "titre": "Composition : transposer son motif",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "objectif": "Composer une ligne de 8 mesures qui transpose un motif dans 2 tonalités (question en Mi, réponse en La).",
+      "competence": "Composition : transposition comme procédé d'écriture",
+      "explication": "La transposition n'est pas qu'une gymnastique : c'est un procédé de composition. Structure du jour : 4 mesures du motif en Mi (la 'question'), puis les MÊMES 4 mesures transposées en La (la 'réponse'). L'auditeur entend la même phrase 'répondre' plus haut — c'est une des formes les plus anciennes de la musique. Contrainte : le motif doit être court (2 mesures) pour rester mémorisable dans les 2 tonalités.",
+      "position_mains": "Libre (pentatoniques Em et Am).",
+      "echauffement": [
+        { "nom": "Pentatoniques 2 tonalités", "contenu": "Em et Am, aller-retour à 75 BPM.", "duree": "4 min" },
+        { "nom": "Get Lucky", "contenu": "1 tour du riff à 95 BPM.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — Question (Em)",
+          "description": "Composer un motif de 2 mesures dans la pentatonique de Em, finissant sur E. Le répéter 4 fois.",
+          "tablature": "G|--------|--------|\nD|--------|--------|\nA|--------|--------|\nE|--------|--------|\n   (2 mesures, pentatonique Em, fin sur E)",
+          "diagramme": "Contraintes : 4-6 notes max, fin sur E (la 'question' reste ouverte si elle finit sur G ou A, fermée si sur E).",
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75],
+          "repetitions": "4 répétitions",
+          "critere_reussite": "Motif stable et rejouable."
+        },
+        {
+          "nom": "4.2 — Réponse (Am)",
+          "description": "Transposer le motif en Am (corde A comme point de départ). Jouer question puis réponse, 4 fois.",
+          "tablature": "G|--------|--------|\nD|--------|--------|\nA|--------|--------|\nE|--------|--------|\n   (mêmes écarts, transposés en Am)",
+          "diagramme": "Méthode : garder les écarts en cases, déplacer le point de départ sur la corde A.",
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75],
+          "repetitions": "4 question-réponses",
+          "critere_reussite": "Question-réponse fluide, sans hésitation au changement."
+        },
+        {
+          "nom": "4.3 — Enregistrement",
+          "description": "Enregistrer la forme complète (question 4×, réponse 4×) au meilleur tempo.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 prises",
+          "critere_reussite": "Enregistrement archivé comme 'Composition n°3 — question-réponse'."
+        }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70, 75],
+      "erreurs_frequentes": [
+        { "erreur": "La réponse n'est pas une vraie transposition (notes libres)", "solution": "Écrire les écarts du motif original (ex. : 0→+3→-3→0) et les reproduire exactement." },
+        { "erreur": "Transition question-réponse hachée", "solution": "La dernière note de la question et la première de la réponse doivent s'enchaîner au même tempo, sans pause." }
+      ],
+      "criteres_reussite": [
+        "Question-réponse jouée 4 fois fluide",
+        "Enregistrement archivé"
+      ],
+      "application": "Ce principe reviendra en semaine 19 (composition question-réponse complète).",
+      "variantes": {
+        "facile": "Motif d'1 mesure, transposition de la pentatonique seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter une 3e transposition (en Ré) pour former A-A-B-A."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S11-F",
+      "titre": "Séance facultative — Consolidation",
+      "duree_min": 40,
+      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "objectif": "Atteindre les critères manquants ; consolider le moteur disco.",
+      "competence": "Consolidation",
+      "explication": "Reprise ciblée + blocs d'endurance supplémentaires si le critère 100 BPM n'est pas atteint.",
+      "position_mains": "Normale ; vérifier le relâchement (l'endurance exige la détente).",
+      "echauffement": [ { "nom": "Croches douces", "contenu": "4 mesures à 85 BPM, attaque légère.", "duree": "4 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 85, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
+        { "nom": "F.2 — Endurance bonus", "description": "Blocs de 4 mesures : 95 → 100 BPM, 15 s de repos entre blocs.", "tablature": "croches 2 cordes", "diagramme": null, "tempo_depart": 95, "paliers": [95, 100], "repetitions": "4 blocs", "critere_reussite": "4 blocs à 100 BPM." }
+      ],
+      "tempo_depart": 85,
+      "paliers_seance": [85, 90, 95, 100],
+      "erreurs_frequentes": [ { "erreur": "Forcer l'endurance par la tension", "solution": "Si la main se crispe : stop, 60 s de repos, reprendre plus doucement. La légèreté bat la force." } ],
+      "criteres_reussite": [ "Critères manquants atteints", "100 BPM confirmé si manquant" ],
+      "application": "Consigner le meilleur tempo d'endurance.",
+      "variantes": { "facile": "Blocs à 90 BPM.", "normale": "Programme décrit.", "difficile": "Blocs à 105 BPM." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

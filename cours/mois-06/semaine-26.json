@@ -1,0 +1,326 @@
+{
+  "semaine": 26,
+  "mois": 6,
+  "titre": "Bilan final et feuille de route",
+  "theme": "Bilan final comparable au bilan initial, tests complets (rythme, oreille, lecture, répertoire, création), démonstration slap libre, feuille de route long terme (catégorie C)",
+  "objectifs_semaine": [
+    "Compléter le bilan final avec les mêmes tests que le bilan initial",
+    "Enregistrer la démonstration finale (3 morceaux + 1 impro + 1 composition + 1 slap)",
+    "Établir la feuille de route long terme (objectifs catégorie C)"
+  ],
+  "competences_semaine": ["Évaluation finale", "Démonstration", "Planification long terme"],
+  "morceau": {
+    "nom": "Démonstration finale : 3 extraits au choix parmi le répertoire travaillé",
+    "categorie": "A/B",
+    "type": "extrait",
+    "confiance_tab": "arrangement-pedagogique",
+    "note": "L'élève choisit 3 extraits parmi ceux travaillés (ex. : SNA, Billie Jean, Starlight, Chan Chan, Virtual Insanity) pour la démonstration enregistrée."
+  },
+  "bilan": {
+    "mois": 6,
+    "titre": "Bilan final (comparaison bilan initial)",
+    "tests": [
+      { "nom": "Test 1 — Technique mains", "contenu": "Alternance I-M sur E0 à tempo max confortable ; gamme pentatonique 2 octaves à 80 BPM ; gamme blues à 80 BPM.", "critere": "Tempos consignés, comparés au bilan initial" },
+      { "nom": "Test 2 — Slap", "contenu": "T-P-T-T avec ghosts à tempo max confortable ; démonstration slap libre 2 mesures.", "critere": "Tempo consigné ; groove stable" },
+      { "nom": "Test 3 — Rythme", "contenu": "Shuffle à 90 BPM ; tumbao à 85 BPM ; cellule disco à 105 BPM ; dictée rythmique 4 figures 16es.", "critere": "Chaque test réussi ou écart consigné" },
+      { "nom": "Test 4 — Oreille", "contenu": "Tonalité de 3 backings ; 8 intervalles ; accord M/m sur 4 accords.", "critere": "Score consigné, comparé au bilan initial" },
+      { "nom": "Test 5 — Théorie", "contenu": "Construire R-3-5 sur 4 fondamentales ; armures de 4 tonalités ; grille blues 12 mesures expliquée.", "critere": "4/4, 4/4, grille correcte" },
+      { "nom": "Test 6 — Lecture", "contenu": "Lire 2 partitions inédites (1 en noires/croches, 1 avec syncopes).", "critere": "2 partitions lues en 3 essais max" },
+      { "nom": "Test 7 — Répertoire", "contenu": "Jouer 3 extraits de mémoire à leurs tempos cibles.", "critere": "3 extraits stables" },
+      { "nom": "Test 8 — Improvisation", "contenu": "Impro de 2 minutes sur 1 backing avec plan Q-R-tension-résolution.", "critere": "Plan audible" },
+      { "nom": "Test 9 — Composition", "contenu": "Présenter la composition finale enregistrée (S25).", "critere": "Composition complète avec forme et dynamiques" },
+      { "nom": "Test 10 — Comparaison audio", "contenu": "Réécouter le bilan initial et la démonstration finale : lister 5 progrès concrets.", "critere": "5 progrès listés" }
+    ],
+    "comparaison": "Le bilan final rejoue les tests du bilan initial (S01) dans les mêmes conditions. Chaque écart (positif ou négatif) est consigné dans le tableau de suivi."
+  },
+  "enregistrement_hebdo": "Démonstration finale complète : 3 extraits + 1 impro + 1 composition + 1 groove slap, enregistrés en continu.",
+  "seances": [
+    {
+      "id": "S26-A1",
+      "titre": "Bilan final : technique et rythme",
+      "duree_min": 50,
+      "repartition": { "echauffement": "10 min", "tests": "30 min", "enregistrement": "10 min" },
+      "objectif": "Rejouer les tests techniques et rythmiques du bilan initial, aux conditions identiques.",
+      "competence": "Évaluation : technique",
+      "explication": "Les tests du bilan initial (S01) sont rejoués tels quels : alternance I-M, pentatonique, puis les acquis des 6 mois (blues, disco, tumbao, slap). Le principe reste le même : tempo max confortable, enregistré, consigné. La comparaison avec S01 montrera le chemin parcouru.",
+      "position_mains": "Attention à la détente : les tests se font sans tension.",
+      "echauffement": [
+        { "nom": "Échauffement complet", "contenu": "Pentatonique Em, pentatonique Am, gamme blues, 5 min.", "duree": "5 min" },
+        { "nom": "Slap lent", "contenu": "T-P-T à 60 BPM, 2 min.", "duree": "2 min" },
+        { "nom": "Shuffle", "contenu": "2 mesures à 85 BPM.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — Test alternance I-M",
+          "description": "E0 en croches, tempo max confortable (même exercice que S01).",
+          "tablature": "E|---0-0-0-0---|  (croches I-M)",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75, 80, 85, 90, 95, 100, 105, 110],
+          "repetitions": "1 test",
+          "critere_reussite": "Tempo max consigné."
+        },
+        {
+          "nom": "1.2 — Tests gammes",
+          "description": "Pentatonique Em 2 octaves à 80 BPM ; gamme blues à 80 BPM ; dorian à 75 BPM.",
+          "tablature": "gammes connues",
+          "diagramme": null,
+          "tempo_depart": 75,
+          "paliers": [75, 80],
+          "repetitions": "1 test chacune",
+          "critere_reussite": "3 gammes jouées."
+        },
+        {
+          "nom": "1.3 — Tests rythmiques",
+          "description": "Shuffle 90 BPM (2 mesures), tumbao 85 BPM (8 mesures), cellule disco 105 BPM (4 mesures).",
+          "tablature": "patterns connus",
+          "diagramme": null,
+          "tempo_depart": 85,
+          "paliers": [85, 90, 105],
+          "repetitions": "1 test chacun",
+          "critere_reussite": "3 patterns réussis."
+        },
+        {
+          "nom": "1.4 — Test slap",
+          "description": "T-P-T-T avec ghosts à tempo max confortable.",
+          "tablature": "exercice S20",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75, 80],
+          "repetitions": "1 test",
+          "critere_reussite": "Tempo max consigné."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 75, 80, 85, 90, 105],
+      "erreurs_frequentes": [
+        { "erreur": "Vouloir battre ses records (tension)", "solution": "Le test mesure, il ne juge pas : un tempo confortable enregistré vaut mieux qu'un record bancal." }
+      ],
+      "criteres_reussite": [
+        "4 tests enregistrés et consignés"
+      ],
+      "application": "Résultats vers le tableau de bilan final.",
+      "variantes": {
+        "facile": "Tests aux tempos de confort.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter le test d'octaves disco à 110 BPM."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S26-A2",
+      "titre": "Bilan final : oreille, théorie, lecture",
+      "duree_min": 45,
+      "repartition": { "echauffement": "5 min", "tests_oreille": "15 min", "tests_theorie": "12 min", "tests_lecture": "13 min" },
+      "objectif": "Rejouer les tests d'oreille et de théorie du bilan initial + lecture.",
+      "competence": "Évaluation : oreille, théorie, lecture",
+      "explication": "Mêmes tests que S01 (intervalles, accords M/m) mais enrichis des acquis : identification de tonalité, armures, construction R-3-5. La lecture est testée sur 2 partitions inédites, jamais vues, pour mesurer la lecture réelle (et non mémorisée).",
+      "position_mains": "Normale.",
+      "echauffement": [ { "nom": "Gammes", "contenu": "1 pentatonique + 1 blues, rapides.", "duree": "5 min" } ],
+      "exercices": [
+        {
+          "nom": "2.1 — Tests oreille",
+          "description": "Tonalité de 3 backings (méthode S19) ; 8 intervalles ; 4 accords M/m.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "3 backings + 8 intervalles + 4 accords",
+          "critere_reussite": "Scores consignés."
+        },
+        {
+          "nom": "2.2 — Tests théorie",
+          "description": "Construire R-3-5 sur 4 fondamentales au manche ; écrire les armures de Sol, Ré, Fa, Sib ; expliquer la grille blues 12 mesures.",
+          "tablature": "libre",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "4 + 4 + 1",
+          "critere_reussite": "Tests réussis ou écarts consignés."
+        },
+        {
+          "nom": "2.3 — Test lecture",
+          "description": "Lire 2 partitions inédites : 1 en noires/croches (8 mesures), 1 avec syncopes (8 mesures). 3 essais max chacune.",
+          "tablature": "partitions inédites (fournies par la formation)",
+          "diagramme": null,
+          "tempo_depart": 65,
+          "paliers": [65, 70, 75],
+          "repetitions": "3 essais × 2",
+          "critere_reussite": "2 partitions lues."
+        }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70, 75],
+      "erreurs_frequentes": [
+        { "erreur": "Réviser juste avant le test (fausser la mesure)", "solution": "Les tests mesurent l'état réel : aucune révision dans l'heure précédente." }
+      ],
+      "criteres_reussite": [
+        "Scores d'oreille, théorie et lecture consignés"
+      ],
+      "application": "Résultats vers le tableau de bilan final.",
+      "variantes": {
+        "facile": "Oreille : 2 backings et 6 intervalles.",
+        "normale": "Programme décrit.",
+        "difficile": "Lecture : ajouter une partition avec notes d'accords (R-3-5)."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S26-A3",
+      "titre": "Démonstration finale",
+      "duree_min": 50,
+      "repartition": { "echauffement": "10 min", "demonstration": "30 min", "ecoute": "10 min" },
+      "objectif": "Enregistrer la démonstration finale : 3 extraits + 1 impro + 1 composition + 1 groove slap.",
+      "competence": "Performance ; consolidation",
+      "explication": "La démonstration finale est le portrait des 6 mois : 3 extraits de styles différents joués de mémoire, 1 improvisation structurée, la composition personnelle, 1 groove slap libre. Elle s'enregistre en continu (une seule prise par élément, enchaînés) pour refléter l'état réel. Elle sera comparée au bilan initial pour visualiser la progression.",
+      "position_mains": "Normale ; respirer entre chaque élément.",
+      "echauffement": [
+        { "nom": "Extraits choisis", "contenu": "Jouer 1 fois chacun des 3 extraits choisis.", "duree": "6 min" },
+        { "nom": "Composition", "contenu": "1 tour complet.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — Les 3 extraits",
+          "description": "Enregistrer 3 extraits de mémoire (styles différents, ex. : 1 rock, 1 funk/disco, 1 latin ou soul) à leurs tempos cibles.",
+          "tablature": "extraits choisis",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "1 prise chacun",
+          "critere_reussite": "3 extraits enregistrés."
+        },
+        {
+          "nom": "3.2 — Impro et composition",
+          "description": "Enregistrer 1 impro de 2 minutes (plan Q-R-tension-résolution) et la composition finale.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "1 prise chacun",
+          "critere_reussite": "2 enregistrements réussis."
+        },
+        {
+          "nom": "3.3 — Slap libre",
+          "description": "Enregistrer un groove slap libre de 4 mesures au meilleur tempo.",
+          "tablature": "libre",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "1 prise",
+          "critere_reussite": "Groove slap enregistré."
+        },
+        {
+          "nom": "3.4 — Écoute comparative",
+          "description": "Réécouter le bilan initial puis la démonstration finale : lister 5 progrès concrets.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": null,
+          "critere_reussite": "5 progrès listés par écrit."
+        }
+      ],
+      "tempo_depart": null,
+      "paliers_seance": [],
+      "erreurs_frequentes": [
+        { "erreur": "Rejouer jusqu'à la prise parfaite", "solution": "1 prise par élément : la démonstration reflète l'état réel, pas un studio." },
+        { "erreur": "Choisir des extraits trop difficiles", "solution": "Choisir 3 extraits JOUABLES : la démonstration montre la solidité, pas l'ambition." }
+      ],
+      "criteres_reussite": [
+        "Démonstration complète enregistrée (6 éléments)",
+        "5 progrès listés"
+      ],
+      "application": "Dossier de démonstration conservé avec les bilans.",
+      "variantes": {
+        "facile": "2 extraits seulement + impro.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter 1 relecture à vue (partition inédite) dans la démonstration."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S26-A4",
+      "titre": "Bilan final et feuille de route",
+      "duree_min": 50,
+      "repartition": { "bilan": "25 min", "feuille_de_route": "20 min", "notes": "5 min" },
+      "objectif": "Compléter le tableau de bilan final ; établir la feuille de route long terme.",
+      "competence": "Évaluation ; planification",
+      "explication": "Le tableau final compare chaque test au bilan initial (S01) : tempos, scores d'oreille, lecture, répertoire. Puis la feuille de route long terme : les objectifs catégorie C (Chameleon, Classical Thump, Jerry Was a Race Car Driver, versions complètes de Hysteria, Good Times, Virtual Insanity), avec des étapes réalistes sur 6-12 mois. La formation se termine, la pratique continue.",
+      "position_mains": "Libre.",
+      "echauffement": [ { "nom": "Jeu libre", "contenu": "Jouer ce qui fait plaisir, 5 min.", "duree": "5 min" } ],
+      "exercices": [
+        {
+          "nom": "4.1 — Tableau de bilan final",
+          "description": "Compléter le tableau : chaque test avec résultat S01 vs S26, et le commentaire.",
+          "tablature": null,
+          "diagramme": "Tableau : test | résultat initial | résultat final | progression | commentaire.",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": null,
+          "critere_reussite": "Tableau complet."
+        },
+        {
+          "nom": "4.2 — Feuille de route long terme",
+          "description": "Écrire la feuille de route : 3 objectifs catégorie C (par ex. Chameleon, Hysteria complète, Good Times complète), chacun avec 3 étapes intermédiaires et un horizon réaliste (3, 6, 12 mois).",
+          "tablature": null,
+          "diagramme": "Modèle : objectif | étape 1 (ex. cellule à 80) | étape 2 (ex. ligne complète à 90) | étape 3 (tempo original) | horizon.",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": null,
+          "critere_reussite": "3 objectifs avec étapes écrites."
+        },
+        {
+          "nom": "4.3 — Routine d'entretien",
+          "description": "Définir une routine personnelle post-formation : 3 séances types par semaine (technique, répertoire, création), 30-45 min chacune.",
+          "tablature": null,
+          "diagramme": "Modèle : séance 1 = technique + gammes | séance 2 = répertoire catégorie C | séance 3 = impro/compo + jeu libre.",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": null,
+          "critere_reussite": "3 séances types écrites."
+        }
+      ],
+      "tempo_depart": null,
+      "paliers_seance": [],
+      "erreurs_frequentes": [
+        { "erreur": "Feuille de route irréaliste (trop d'objectifs)", "solution": "3 objectifs maximum : la régularité bat l'ambition. Chaque objectif a des étapes mesurables." },
+        { "erreur": "Arrêter de jouer après la formation", "solution": "La routine d'entretien est écrite et datée : c'est elle qui fait la différence sur 12 mois." }
+      ],
+      "criteres_reussite": [
+        "Tableau de bilan final complet",
+        "Feuille de route écrite",
+        "Routine d'entretien définie"
+      ],
+      "application": "La formation est terminée : le bilan et la feuille de route ouvrent la suite.",
+      "variantes": {
+        "facile": "Tableau réduit aux 5 tests principaux.",
+        "normale": "Programme décrit.",
+        "difficile": "Feuille de route avec enregistrements de référence planifiés (1 par mois)."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S26-F",
+      "titre": "Séance facultative — Célébration",
+      "duree_min": 40,
+      "repartition": { "jeu_libre": "25 min", "reecoute": "10 min", "notes": "5 min" },
+      "objectif": "Jouer pour le plaisir ; célébrer les 6 mois.",
+      "competence": "Plaisir de jouer",
+      "explication": "Dernière séance de la formation : jouer ce qui fait plaisir, rejouer les morceaux préférés des 6 mois, réécouter les enregistrements marquants (bilan initial, compositions, démonstration finale). La musique est d'abord un plaisir : cette séance le rappelle.",
+      "position_mains": "Libre.",
+      "echauffement": [ { "nom": "Jeu libre", "contenu": "Ce qui fait plaisir.", "duree": "5 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Morceaux préférés", "description": "Rejouer 3-4 extraits ou compositions préférés, sans objectif technique.", "tablature": "libre", "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "libre", "critere_reussite": "S'amuser." },
+        { "nom": "F.2 — Réécoute du parcours", "description": "Réécouter : le bilan initial, 2 compositions marquantes, la démonstration finale.", "tablature": null, "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": null, "critere_reussite": "Le parcours est visible." }
+      ],
+      "tempo_depart": null,
+      "paliers_seance": [],
+      "erreurs_frequentes": [ { "erreur": "Transformer la célébration en séance de travail", "solution": "Non : cette séance n'a pas de critère technique. Jouer, écouter, savourer." } ],
+      "criteres_reussite": [ "Le plaisir de jouer, simplement" ],
+      "application": "La formation s'achève : la musique continue.",
+      "variantes": { "facile": "Jouer 1 morceau préféré.", "normale": "Programme décrit.", "difficile": "Jouer les morceaux préférés pour quelqu'un (ou s'enregistrer en 'concert')." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

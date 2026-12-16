@@ -1,0 +1,302 @@
+{
+  "semaine": 12,
+  "mois": 3,
+  "titre": "Ligatures et reggae",
+  "theme": "Hammer-on et pull-off, contretemps reggae, triades appliquées à Is This Love, oreille : accord M/m entendu",
+  "objectifs_semaine": [
+    "Jouer hammer-on et pull-off propres à 70 BPM (son régulier sans re-pincer)",
+    "Jouer le contretemps reggae (1-2-3-4 avec anticipation) à 70 BPM",
+    "Jouer la ligne simplifiée d'Is This Love avec ligatures",
+    "Distinguer 5 accords majeurs/mineurs à l'oreille (consolidation)"
+  ],
+  "competences_semaine": ["Technique : ligatures (h/p)", "Rythme : reggae, anticipation", "Théorie : triades appliquées", "Répertoire : Is This Love"],
+  "morceau": {
+    "nom": "Bob Marley — Is This Love (simplifié)",
+    "categorie": "A",
+    "type": "extrait",
+    "confiance_tab": "arrangement-pedagogique",
+    "note": "Ligne de fondamentales simplifiée sur la grille du morceau (La-Ré-Mi), avec rythme reggae (anticipation du temps). La ligne exacte sera croisée avec les ressources vérifiées."
+  },
+  "bilan": null,
+  "enregistrement_hebdo": "Enregistrer les ligatures à 70 BPM et la ligne reggae d'Is This Love en boucle.",
+  "seances": [
+    {
+      "id": "S12-A1",
+      "titre": "Hammer-on et pull-off",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "10 min", "exercices": "22 min", "application": "5 min", "notes": "5 min" },
+      "objectif": "Produire des hammer-on et pull-off nets : chaque note de la ligature doit sonner aussi fort que la première.",
+      "competence": "Main gauche : ligatures",
+      "explication": "Le hammer-on : on joue une note avec la main droite, puis un doigt de la main gauche FRAPPE une case plus haute — la note sonne sans nouveau coup de main droite. Le pull-off : l'inverse — le doigt qui frette SE RETIRE en tirant légèrement la corde vers le bas, ce qui fait sonner la note plus grave déjà préparée par un autre doigt. Règles d'or : 1) le doigt qui frappe (hammer) doit frapper juste derrière la barrette, avec decision ; 2) le doigt qui tire (pull) tire vers le bas ET se retire vers le bas (pas vers le haut, sinon la corde saute) ; 3) les deux notes doivent avoir le même volume : c'est le critère de réussite.",
+      "position_mains": "Main gauche : doigts arqués, frappes verticales. Main droite : attaque normale sur la première note, puis silence (elle ne re-pince pas).",
+      "echauffement": [
+        { "nom": "Pentatonique", "contenu": "Em, aller-retour à 85 BPM.", "duree": "4 min" },
+        { "nom": "Échauffement ligatures à sec", "contenu": "Sans la basse : frapper et tirer les doigts sur la table, 20 fois.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — Hammer-on de base",
+          "description": "Corde E : jouer case 3 (main droite) puis hammer case 5 (annulaire). Compter '1-et'. La 2e note doit sonner aussi fort. 12 fois, puis sur la corde A.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--3h5---|\n   1 & 2 &  (G hammer A#... vérifier : case 3 = G, case 5 = A)",
+          "diagramme": "Hammer-on : la 1re note (case 3, index) est pincée ; l'annulaire FRAPPE la case 5 juste derrière la barrette. La note doit sonner sans nouveau coup de main droite.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "12 fois × 2 cordes",
+          "critere_reussite": "Les 2 notes au même volume, 10 fois sur 12."
+        },
+        {
+          "nom": "1.2 — Pull-off de base",
+          "description": "Corde E : les doigts en case 5 (annulaire) et case 3 (index) posés ; jouer la case 5, puis pull-off vers la case 3. 12 fois.",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--5p3---|\n   1 & 2 &  (A pull G)",
+          "diagramme": "Pull-off : l'annulaire tire la corde VERS LE BAS en se retirant ; l'index est déjà posé sur la case 3 et récupère la note.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "12 fois × 2 cordes",
+          "critere_reussite": "Idem hammer-on."
+        },
+        {
+          "nom": "1.3 — Ligature en boucle",
+          "description": "Boucler : 3h5p3h5p3… en croches, sur la corde E puis la corde A. Objectif : 8 notes ligaturées régulières.",
+          "tablature": "G|--------------|\nD|--------------|\nA|--------------|\nE|--3h5p3h5p3h5-|\n   1 & 2 & 3 & 4 &",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "8 notes × 4",
+          "critere_reussite": "8 notes régulières à 70 BPM (critère semaine)."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "La 2e note de la ligature est plus faible", "solution": "Hammer : frapper avec décision juste derrière la barrette. Pull : tirer vers le bas avec le bout du doigt. La force vient du doigt, pas du poignet." },
+        { "erreur": "La corde grésille pendant le pull-off", "solution": "Le doigt qui tire se retire VERS LE BAS (pas vers le haut) ; vérifier aussi que le doigt suivant est bien posé avant de tirer." },
+        { "erreur": "La main droite re-pince par réflexe", "solution": "Jouer les 4 premières notes en silence (sans main droite) pour sentir que la main gauche produit le son seule." }
+      ],
+      "criteres_reussite": [
+        "Boucle de ligatures à 70 BPM, volumes égaux",
+        "Hammer et pull fonctionnels sur 2 cordes"
+      ],
+      "application": "Les ligatures servent Is This Love (séance 2) et toutes les lignes soul/funk à venir.",
+      "variantes": {
+        "facile": "Ligature simple (1 hammer, 1 pull), à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Boucle de ligatures 3-5-7 (3 cases d'écart) à 70 BPM."
+      },
+      "ressource": { "titre": "StudyBass — Hammer-Ons and Pull-Offs", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+    },
+    {
+      "id": "S12-A2",
+      "titre": "Is This Love : le contretemps reggae",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "objectif": "Jouer la ligne simplifiée d'Is This Love avec le rythme reggae (anticipation) et les ligatures, à 70 BPM.",
+      "competence": "Rythme : reggae ; répertoire",
+      "explication": "Le reggae inverse les habitudes : les temps forts sont SOUFFLÉS (silence ou note étouffée) et l'énergie vit sur les contretemps et l'anticipation (jouer la note AVANT le temps, sur le 'et' précédent). Le pattern de base de la ligne pédagogique : fondamentale jouée sur le 'et' de 4 (elle ANTICIPE le temps 1 suivant), tenue, puis notes courtes sur les contretemps. Combiné aux ligatures de la séance 1, ce groove prend sa couleur.",
+      "position_mains": "Normale + ligatures. L'anticipation se prépare : le doigt de la main gauche se place PENDANT le temps 3 pour attaquer sur le 'et' de 4.",
+      "echauffement": [
+        { "nom": "Ligatures", "contenu": "Boucle 3h5p3 à 70 BPM, 4 tours.", "duree": "4 min" },
+        { "nom": "Anticipation à vide", "contenu": "Corde A : jouer sur le 'et' de 4 seulement, 8 mesures à 65 BPM, compter à voix haute.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — Le pattern reggae",
+          "description": "Sur la corde A à vide : note sur le 'et' de 4 (anticipation, tenue jusqu'au temps 2), silence, note courte sur le 'et' de 3. Boucler 8 fois.",
+          "tablature": "G|----------------|\nD|----------------|\nA|--0-----0-------|\nE|----------------|\n   1 2 3 4 1 2 3 4  (note sur et4 → tenue → note courte sur et3... schéma pédagogique simplifié)",
+          "diagramme": "Pattern reggae pédagogique : anticipation (et4 → temps 1-2), silence (2-3), réponse courte (et3).",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "8 mesures × 3",
+          "critere_reussite": "Pattern régulier à 70 BPM, anticipation sans retard."
+        },
+        {
+          "nom": "2.2 — La ligne d'Is This Love",
+          "description": "Grille simplifiée (La-Ré-Mi, 1 mesure chacun) avec le pattern reggae : anticipation de chaque fondamentale.",
+          "tablature": "G|----------------|----------------|----------------|\nD|--------0-0-----|----------------|----------------|\nA|--------------0-|------0---------|--------2-------|\nE|----------------|----------0-----|----------------|\n   1 2 3 4 1 2 3 4  |1 2 3 4 1 2 3 4 |1 2 3 4 1 2 3 4  (La | Ré | Mi, pattern reggae)",
+          "diagramme": "Fondamentales : La = A0 ; Ré = D0 ; Mi = E0. Chaque fondamentale est anticipée (jouée sur le 'et' de la mesure précédente).",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "Boucle de 3 mesures × 4",
+          "critere_reussite": "Boucle propre à 70 BPM, anticipations précises."
+        },
+        {
+          "nom": "2.3 — Ligatures dans le groove",
+          "description": "Ajouter une ligature sur la fondamentale tenue (ex. : La 2h3) : le groove reggae + la souplesse des ligatures. 4 boucles.",
+          "tablature": "G|----------------|----------------|----------------|\nD|--------0-0-----|----------------|----------------|\nA|--------------0-|------0-2h3-----|--------2-4h5---|\nE|----------------|----------0-----|----------------|\n   1 2 3 4 1 2 3 4  (La-Ré-Mi avec ligatures sur les tenues)",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "4 boucles",
+          "critere_reussite": "Ligatures propres à l'intérieur du groove, sans casser le rythme."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "Jouer sur les temps au lieu des contretemps (réflexe des semaines passées)", "solution": "C'est le piège du reggae : compter à voix haute et jouer 'entre' — s'enregistrer pour vérifier." },
+        { "erreur": "Anticipation jouée en retard (devient un temps 1)", "solution": "L'anticipation est sur le 'et' de 4 : jouer le temps 4 SILENCIEUX (compté à voix haute) aide à placer le 'et'." },
+        { "erreur": "Ligature qui casse le groove", "solution": "La ligature s'insère DANS la tenue : elle ne doit ni accélérer ni retarder le retour au pattern." }
+      ],
+      "criteres_reussite": [
+        "Pattern reggae à 70 BPM",
+        "Ligne Is This Love avec ligatures, en boucle, à 70 BPM"
+      ],
+      "application": "Écouter Is This Love : repérer le placement 'entre les temps' de la basse.",
+      "variantes": {
+        "facile": "Pattern reggae sans ligatures, à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter la note d'octave sur les temps 2 et 4 du pattern (style reggae roots)."
+      },
+      "ressource": { "titre": "Songsterr — Is This Love (basse, consultation gratuite)", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+    },
+    {
+      "id": "S12-A3",
+      "titre": "Triades appliquées + oreille consolidée",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "theorie": "16 min", "oreille": "18 min", "enregistrement": "5 min" },
+      "objectif": "Appliquer les triades à la grille d'Is This Love (La-Ré-Mi) ; consolider la reconnaissance M/m (5/5).",
+      "competence": "Théorie : triades sur grille ; oreille : accords",
+      "explication": "Chaque accord du morceau possède SES notes : La majeur (La-Do#-Mi), Ré majeur (Ré-Fa#-La), Mi majeur (Mi-Sol#-Si). La théorie du jour : choisir les notes d'une ligne = choisir dans les notes de l'accord en cours. La règle du bassiste : fondamentale au temps 1, puis habillage libre dans les notes de l'accord. Oreille : consolidation du test M/m avec 5 accords différents.",
+      "position_mains": "Arpèges : A (A0-C#4/A? — utiliser les formes économiques : La = A0, Do# = E2, Mi = E0... privilégier les cases déjà connues).",
+      "echauffement": [
+        { "nom": "Ligatures", "contenu": "Boucle 3h5p3 à 65 BPM.", "duree": "3 min" },
+        { "nom": "Is This Love", "contenu": "Ligne reggae, 2 boucles à 70 BPM.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — Triades de la grille",
+          "description": "Jouer les triades de La, Ré, Mi (R-3-5) en noires, 2 fois chacune, en nommant les notes.",
+          "tablature": "La : A(0)-Do#(E2)-Mi(E0)\nRé : D(0)-Fa#(E2)-La(A0)\nMi : E(0)-Sol#(E4)-Si(A2)\nG|--------------|\nD|--------------|\nA|--0---0---2---|\nE|----2---2---0-|\n   (La-Do#-Mi | Ré-Fa#-La | Mi-Sol#-Si)",
+          "diagramme": "Notes d'accord : La maj = La-Do#-Mi ; Ré maj = Ré-Fa#-La ; Mi maj = Mi-Sol#-Si. Positions économiques : La (A0), Do# (E2), Ré (D0), Fa# (E2), Mi (E0), Sol# (E4), Si (A2).",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "2 triades × 3 accords",
+          "critere_reussite": "3 triades jouées sans fausse note, notes nommées."
+        },
+        {
+          "nom": "3.2 — Habillage guidé",
+          "description": "Sur chaque mesure de la grille (1 mesure par accord), jouer : fondamentale (temps 1) + 1 note de l'accord (temps 3). 4 tours.",
+          "tablature": "G|----------------|----------------|----------------|\nD|--------0-------|----------------|----------------|\nA|--0-------0-----|------0---------|--------2-4-2---|\nE|----------------|----------0---0-|----------------|\n   1 2 3 4 1 2 3 4  (La + Mi | Ré + La | Mi + Si)",
+          "diagramme": null,
+          "tempo_depart": 65,
+          "paliers": [65, 70],
+          "repetitions": "4 tours",
+          "critere_reussite": "4 tours sans note hors accord."
+        },
+        {
+          "nom": "3.3 — TEST oreille M/m (consolidation)",
+          "description": "5 accords différents (parmi C, G, D, Em, Am, Bm) : dire majeur ou mineur, vérifier en arpégeant.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "5 essais",
+          "critere_reussite": "5/5."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "Note jouée qui n'appartient pas à l'accord", "solution": "Écrire les notes de chaque accord en tête de grille ; vérifier chaque note jouée contre la liste." },
+        { "erreur": "Triades M/m confondues en jouant", "solution": "Rappel : seule la TIERCE change ; vérifier sa case (+3 ou +4) avant chaque arpège." }
+      ],
+      "criteres_reussite": [
+        "3 triades jouées et nommées",
+        "Habillage sans note hors accord",
+        "5/5 au test M/m"
+      ],
+      "application": "La grille La-Ré-Mi est une des plus fréquentes de la musique populaire : elle reviendra dans le blues et le rock.",
+      "variantes": {
+        "facile": "Triades de La et Mi seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Habillage avec 2 notes d'accord par mesure (temps 1 et 'et' de 2)."
+      },
+      "ressource": { "titre": "teoria.com — Exercises : Chord Identification", "auteur": "José Rodríguez Alvira", "url": "https://www.teoria.com/" }
+    },
+    {
+      "id": "S12-A4",
+      "titre": "Composition : variation d'un riff reggae",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "objectif": "Créer une variation personnelle de la ligne d'Is This Love (ajout de notes d'accord ou de ligatures) et l'enregistrer.",
+      "competence": "Composition : variation stylistique",
+      "explication": "Dernière brique du mois 3 : prendre un groove existant et le faire sien en respectant son style. Contraintes du reggae : garder l'anticipation et le silence sur les temps forts ; ajouter au maximum 2 notes par mesure, choisies dans l'accord. Le résultat doit rester 'reggae' — c'est le premier exercice de composition STYLISTIQUE de la formation.",
+      "position_mains": "Normale + ligatures.",
+      "echauffement": [
+        { "nom": "Ligne reggae", "contenu": "2 boucles à 70 BPM.", "duree": "4 min" },
+        { "nom": "Triades", "contenu": "Triades La-Ré-Mi, 1 tour.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — Ajouter UNE note",
+          "description": "Ajouter une seule note par mesure (dans l'accord) sur un contretemps. Jouer la variation 4 fois : le style reggae est-il préservé ?",
+          "tablature": "G|----------------|\nD|--------0-0-----|\nA|--------------0-|\nE|----------------|\n   1 2 3 4 1 2 3 4  (note ajoutée sur 'et2' par exemple)",
+          "diagramme": null,
+          "tempo_depart": 65,
+          "paliers": [65, 70],
+          "repetitions": "4 boucles × 3 variantes",
+          "critere_reussite": "3 variantes jouées, style préservé."
+        },
+        {
+          "nom": "4.2 — Ajouter une ligature",
+          "description": "Ajouter une ligature (h/p) sur la tenue de la fondamentale, 1 mesure sur 2. 4 boucles.",
+          "tablature": "riff reggae + ligature sur La (2h3)",
+          "diagramme": null,
+          "tempo_depart": 65,
+          "paliers": [65, 70],
+          "repetitions": "4 boucles",
+          "critere_reussite": "Ligature intégrée au groove."
+        },
+        {
+          "nom": "4.3 — Ma version + enregistrement",
+          "description": "Combiner ses ajouts préférés en une version finale, l'écrire, l'enregistrer (2 prises).",
+          "tablature": "à remplir par l'élève",
+          "diagramme": null,
+          "tempo_depart": 70,
+          "paliers": [70],
+          "repetitions": "2 prises",
+          "critere_reussite": "Version finale enregistrée, archivée comme 'Variation Is This Love'."
+        }
+      ],
+      "tempo_depart": 65,
+      "paliers_seance": [65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "Trop d'ajouts : le groove devient brouillon", "solution": "Maximum 2 ajouts par mesure. Le reggae vit du vide autant que du plein." },
+        { "erreur": "Ajout hors accord", "solution": "Vérifier chaque note contre la triade de la mesure." }
+      ],
+      "criteres_reussite": [
+        "3 variantes jouées, style préservé",
+        "Version finale écrite et enregistrée"
+      ],
+      "application": "Écouter 2 morceaux reggae : la basse utilise-t-elle ces mêmes recettes (anticipation, peu de notes, notes d'accord) ?",
+      "variantes": {
+        "facile": "1 ajout par mesure, à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Composer une 2e ligne complète (8 mesures) sur la même grille, toujours en style reggae."
+      },
+      "ressource": null
+    },
+    {
+      "id": "S12-F",
+      "titre": "Séance facultative — Consolidation",
+      "duree_min": 40,
+      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "objectif": "Atteindre les critères manquants ; consolider ligatures et reggae avant le bilan M3.",
+      "competence": "Consolidation",
+      "explication": "Reprise ciblée + préparation du bilan de la semaine 13 : passer en revue les 4 tests à venir (endurance, rythme, dictée, slap).",
+      "position_mains": "Normale.",
+      "echauffement": [ { "nom": "Ligatures + reggae", "contenu": "1 boucle de chaque.", "duree": "5 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
+        { "nom": "F.2 — Répétition générale bilan", "description": "Passer les 4 tests du bilan M3 en mode répétition (sans enregistrer) : endurance croches, mixte rythmique, dictée 3 notes, slap thumb+ghost.", "tablature": "supports des tests", "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "1 passage chacun", "critere_reussite": "Se sentir prêt sur les 4 tests." }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [ { "erreur": "Réviser seulement ce qu'on maîtrise déjà", "solution": "Consacrer 2/3 du temps aux points faibles notés dans le tableau de bord." } ],
+      "criteres_reussite": [ "Critères manquants atteints", "Répétition générale faite" ],
+      "application": "Lister par écrit les 3 choses à montrer au bilan M3.",
+      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Répétition générale aux tempos cibles." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}

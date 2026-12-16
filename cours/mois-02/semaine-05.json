@@ -1,0 +1,301 @@
+{
+  "semaine": 5,
+  "mois": 2,
+  "titre": "Pentatonique et fondamentale",
+  "theme": "Gamme pentatonique mineure de Mi (position 1), muting de la paume, repérer la fondamentale à l'oreille, approche de Billie Jean",
+  "objectifs_semaine": [
+    "Jouer la pentatonique de E mineure (position 1) en aller-retour à 85 BPM",
+    "Trouver la fondamentale d'un morceau simple à l'oreille (3 morceaux sur 5)",
+    "Jouer le riff de Billie Jean (transposé en Mi) en noires à 70 BPM",
+    "Utiliser le muting de la paume pour un son propre sur les cordes non jouées"
+  ],
+  "competences_semaine": ["Gammes : pentatonique", "Muting paume", "Oreille : fondamentale", "Rythme : tenues vs croches"],
+  "morceau": {
+    "nom": "Michael Jackson — Billie Jean (approche du riff)",
+    "categorie": "A",
+    "type": "approche",
+    "confiance_tab": "arrangement-pedagogique",
+    "note": "L'original est en Fa# ; pour rester dans les cases déjà connues, on travaille une transposition pédagogique en Mi (E-B-D-E-C-B-A-B), simplifiée. La tonalité exacte sera reprise plus tard, une fois les déplacements maîtrisés."
+  },
+  "bilan": null,
+  "enregistrement_hebdo": "Enregistrer la pentatonique aller-retour au meilleur tempo et le riff de Billie Jean en noires.",
+  "seances": [
+    {
+      "id": "S05-A1",
+      "titre": "La pentatonique mineure de Mi, position 1",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "10 min", "exercices": "22 min", "application": "5 min", "notes": "5 min" },
+      "objectif": "Mémoriser la forme de la pentatonique mineure de E (position 1) et la jouer en aller-retour propre à 85 BPM.",
+      "competence": "Gammes : pentatonique mineure ; muting",
+      "explication": "La pentatonique mineure est LA gamme du rock et du blues : 5 notes (d'où 'penta') qui sonnent presque toujours juste. En Mi mineur : E, G, A, B, D. En position 1 (autour des cases à vide), la forme est : corde E → cases 0 et 3 ; corde A → cases 0 et 2 ; corde D → cases 0 et 2 ; corde G → cases 0 et 2. Mémoriser LA FORME, pas les notes une à une : la forme se déplacera plus tard pour donner toutes les tonalités. Le muting de la paume : le bord de la paume de la main droite repose légèrement sur les cordes près du chevalet pour éviter les résonances parasites — indispensable dès qu'on joue des gammes sur plusieurs cordes.",
+      "position_mains": "Main droite : paume légèrement en contact avec les cordes près du chevalet (contact léger : étouffer, pas bloquer). Alternance i-m constante. Main gauche : doigts 1-3 sur la corde E (cases 0-3), doigts 1-3 sur les cordes A, D, G (cases 0-2) ; pouce derrière le manche.",
+      "echauffement": [
+        { "nom": "Escaliers M1", "contenu": "Cases 1-4 corde E puis A, 1 aller-retour à 70 BPM.", "duree": "4 min" },
+        { "nom": "Croches", "contenu": "Corde A à vide, 4 mesures à 80 BPM.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "1.1 — La forme en montée",
+          "description": "Jouer la pentatonique en montant, en noires, en nommant chaque note : E(0)-G(3)-A(0)-B(2)-D(0)-E(2)-G(0)-B(2). Puis redescendre.",
+          "tablature": "G|----------------2---|\nD|------------0-2-----|\nA|--------0-2---------|\nE|--0-3---------------|\n   1 & 2 & 3 & 4 & 1  (montée ; puis descente)",
+          "diagramme": "Pentatonique Em, position 1 (cases à vide et 2-3) :\nG|--0--2--\nD|--0--2--\nA|--0--2--\nE|--0--3--\n(chaque paire = corde à vide + note fretted)",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75, 80, 85],
+          "repetitions": "3 allers-retours × 3 fois",
+          "critere_reussite": "Aller-retour propre à 80 BPM cette séance ; 85 BPM en critère de semaine."
+        },
+        {
+          "nom": "1.2 — La forme en croches",
+          "description": "Même forme en croches, montée puis descente, 2 mesures par direction. L'alternance i-m continue partout.",
+          "tablature": "G|--------------------|\nD|------------0-2-2-0-|\nA|--------0-2---------|\nE|--0-3-3-0-----------|\n   1 & 2 & 3 & 4 & 1 &",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70, 75],
+          "repetitions": "3 fois",
+          "critere_reussite": "Croches régulières à 75 BPM, aucune note étouffée."
+        },
+        {
+          "nom": "1.3 — Test muting",
+          "description": "Jouer la pentatonique en montant et laisser SONNER la dernière note : si les autres cordes vibrent (résonance parasite), le muting paume n'est pas en place. Vérifier en écoutant la fin de la dernière note : elle doit être claire.",
+          "tablature": "reprendre l'exercice 1.1",
+          "diagramme": null,
+          "tempo_depart": 70,
+          "paliers": [70, 75],
+          "repetitions": "4 fois en écoutant la fin",
+          "critere_reussite": "Aucune résonance parasite audible après la dernière note."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70, 75, 80, 85],
+      "erreurs_frequentes": [
+        { "erreur": "Résonances parasites sur les cordes non jouées", "solution": "Paume de la main droite légèrement posée près du chevalet ; vérifier en jouant une note et en écoutant les 3 autres cordes." },
+        { "erreur": "La paume bloque la note en cours", "solution": "Contact 'plume' : poser puis libérer selon la note jouée. Si le son devient mat, remontier la main de 1 cm." },
+        { "erreur": "Confondre case 3 (corde E) et case 2 (autres cordes)", "solution": "La forme est asymétrique : 0-3 sur E, 0-2 ailleurs. La repérer au toucher en jouant lentement." }
+      ],
+      "criteres_reussite": [
+        "Aller-retour pentatonique propre à 80 BPM (85 en objectif semaine)",
+        "Aucune résonance parasite (test 1.3)"
+      ],
+      "application": "Cette gamme servira dès la semaine suivante : toutes les lignes 'rock/blues' du programme en sortent.",
+      "variantes": {
+        "facile": "Montée seule, en noires, à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Aller-retour en croches à 85 BPM + nommer les notes à voix haute pendant le jeu."
+      },
+      "ressource": { "titre": "StudyBass — The Minor Pentatonic Scale", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+    },
+    {
+      "id": "S05-A2",
+      "titre": "Billie Jean (1/2) : le riff en noires",
+      "duree_min": 45,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "objectif": "Apprendre le squelette du riff de Billie Jean (transposé en Mi) en noires régulières, à 70 BPM.",
+      "competence": "Riff : précision, déplacements minimes, notes tenues",
+      "explication": "Billie Jean est un morceau de grooves tenus : la basse joue peu de notes mais chaque note est exacte et tenue à sa durée. Le riff (transposé en Mi pour ce niveau) : E - B - D - E - C - B - A - B. Le secret du riff : la main gauche bouge le moins possible — B (case 7 corde E ou 2 corde A), D (corde D à vide), C (case 3 corde A)… on choisit les positions qui minimisent les déplacements. Version facile : utiliser les cordes à vide D et A autant que possible.",
+      "position_mains": "Version facile : E à vide, B = corde A case 2, D à vide, C = corde A case 3. Main gauche : index sur case 2 de la corde A, majeur case 3, tout le reste à vide. Main droite : alternance i-m, notes tenues (étouffées seulement à la fin de leur durée).",
+      "echauffement": [
+        { "nom": "Pentatonique", "contenu": "Aller-retour à 80 BPM, 2 fois.", "duree": "4 min" },
+        { "nom": "Croches", "contenu": "Corde A à vide, 2 mesures à 80 BPM.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "2.1 — Les notes du riff, isolées",
+          "description": "Jouer les 8 notes du riff en noires, lentement, en les nommant : E-B-D-E-C-B-A-B. 4 fois.",
+          "tablature": "G|----------------|\nD|--------0-------|\nA|------2---3-2---|\nE|--0-------------|\n   1 2 3 4 1 2 3 4  (E B D E | C B A B à la mesure suivante)",
+          "diagramme": "Positions version facile : E = corde E à vide ; B = corde A case 2 ; D = corde D à vide ; C = corde A case 3. Doigts : index (2), majeur (3).",
+          "tempo_depart": 55,
+          "paliers": [55, 60, 65, 70],
+          "repetitions": "4 passages complets",
+          "critere_reussite": "4 passages sans fausse note, en nommant les notes."
+        },
+        {
+          "nom": "2.2 — Le riff en noires, en boucle",
+          "description": "Jouer le riff complet en boucle (4 fois de suite) en noires, sans s'arrêter. Les notes se tiennent jusqu'à la suivante (pas de coupure sèche cette semaine).",
+          "tablature": "G|--------------|--------------|\nD|------0-------|------0-------|\nA|----2---3-2---|----2---3-2---|\nE|--0-----------|--0-----------|\n   1 2 3 4 1 2 3 4|1 2 3 4 1 2 3 4  (E B D E | C B A B, en boucle)",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "Boucle de 4 × 2 mesures, 3 fois",
+          "critere_reussite": "Boucle de 4 tours sans fausse note à 70 BPM."
+        },
+        {
+          "nom": "2.3 — Avec le morceau (écoute)",
+          "description": "Écouter Billie Jean en suivant le riff de tête (sans jouer) : repérer où le riff recommence. Puis le jouer à vide, sans le morceau, au même tempo ressenti.",
+          "tablature": "riff déjà appris",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 écoutes + 2 passages",
+          "critere_reussite": "Repérer le retour du riff à l'oreille pendant l'écoute."
+        }
+      ],
+      "tempo_depart": 55,
+      "paliers_seance": [55, 60, 65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "Déplacements de main inutiles (chercher B sur la corde E case 7)", "solution": "Utiliser la version facile : B = corde A case 2. Économie de mouvement d'abord, positions 'originales' plus tard." },
+        { "erreur": "Notes coupées trop tôt (réflexe du mois 1)", "solution": "Cette semaine, les notes se TIENNENT jusqu'à la suivante : laisser sonner." },
+        { "erreur": "Le riff dérape en fin de boucle", "solution": "Le riff fait 8 temps : compter '1-2-3-4 | 1-2-3-4' à voix haute et marquer la reprise du motif E." }
+      ],
+      "criteres_reussite": [
+        "8 notes du riff nommées et jouées sans faute",
+        "Boucle de 4 tours à 70 BPM"
+      ],
+      "application": "Ce riff en noires est la version ' squelette ' : la semaine 6 y ajoutera le rythme réel et les silences.",
+      "variantes": {
+        "facile": "Riff en noires à 55-60 BPM, version cordes à vide.",
+        "normale": "Programme décrit.",
+        "difficile": "Version position 'originale' : B = corde E case 7, avec déplacements, à 65 BPM."
+      },
+      "ressource": { "titre": "Tutoriels Billie Jean (basse) — ressources vérifiées", "auteur": "YouTube / Songsterr", "url": "https://www.songsterr.com/" }
+    },
+    {
+      "id": "S05-A3",
+      "titre": "Oreille : la fondamentale + théorie de la pentatonique",
+      "duree_min": 45,
+      "repartition": { "echauffement": "6 min", "oreille": "20 min", "theorie": "14 min", "enregistrement": "5 min" },
+      "objectif": "Repérer la fondamentale d'un morceau simple à l'oreille ; comprendre pourquoi la pentatonique 'fonctionne'.",
+      "competence": "Oreille : fondamentale ; théorie : pentatonique appliquée",
+      "explication": "La fondamentale est la note 'maison' d'un morceau : celle qui sonne comme un point de repos, celle sur laquelle on retombe. Astuce concrète : chanter la dernière note du morceau (ou la note qu'on 'entend' quand la chanson s'arrête), puis la retrouver sur la basse. La théorie du jour : pourquoi la pentatonique fonctionne-t-elle presque toujours ? Parce que ses 5 notes évitent les intervalles les plus 'durs' ; sur un riff de rock, jouer la pentatonique de la tonalité donne un résultat convaincant immédiatement — c'est la gamme de secours du bassiste, ET sa gamme de groove.",
+      "position_mains": "Normale.",
+      "echauffement": [
+        { "nom": "Pentatonique", "contenu": "Aller-retour à 80 BPM.", "duree": "3 min" },
+        { "nom": "Riff BJ", "contenu": "2 boucles à 65 BPM.", "duree": "3 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "3.1 — Trouver la fondamentale (méthode)",
+          "description": "Sur 5 morceaux simples connus : écouter, chanter la note qui 'repos' (souvent la dernière), la chanter en continu, puis la retrouver sur la basse (cordes E et A, cases 0-7). Vérifier : rejouer la note avec le morceau — si elle 'colle', c'est la fondamentale.",
+          "tablature": "recherche libre sur cordes E et A, cases 0-7",
+          "diagramme": "Méthode en 4 étapes : 1) chanter la note de repos ; 2) la fredonner en continu ; 3) la chercher sur le manche en chantant en même temps ; 4) valider avec le morceau.",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "5 morceaux",
+          "critere_reussite": "3 morceaux sur 5 avec la fondamentale trouvée et validée."
+        },
+        {
+          "nom": "3.2 — La pentatonique sur une fondamentale",
+          "description": "Si la fondamentale trouvée est E : jouer la pentatonique de E avec le morceau (en fond, volume bas) : ça 'colle'. Si elle est A : transposer la forme (corde A case 0-3, corde D case 0-2, corde G case 0-2) : ça colle aussi. Premier contact avec la transposition !",
+          "tablature": "G|--------------|\nD|------0-2-----|\nA|--0-3---------|\nE|--------------|\n   1 & 2 & 3 &  (pentatonique de A : A C D E G)",
+          "diagramme": "Transposition de la forme : la forme d'Em (0-3 sur E, 0-2 sur A-D-G) déplacée pour commencer sur A donne : 0-3 sur A, 0-2 sur D-G. Même forme, autre point de départ.",
+          "tempo_depart": 60,
+          "paliers": [60, 70],
+          "repetitions": "2 tonalités (E et A)",
+          "critere_reussite": "Jouer la pentatonique de A en forme déplacée, aller-retour à 70 BPM."
+        },
+        {
+          "nom": "3.3 — Théorie : les 5 notes",
+          "description": "Écrire les 5 notes de la pentatonique de E mineure (E-G-A-B-D) et les retrouver sur le manche, chaque note en 2 endroits minimum (corde E/A/D).",
+          "tablature": "G|--B--D--\nD|--A--B--\nA|--E--A--\nE|--E--G--\n(cases : E0, G3 / A0, B2 / D0, E2 / B2, D5...)",
+          "diagramme": "Pentatonique Em sur le manche (2 octaves partielles) : E(0E, 2D) G(3E, 0G) A(0A, 2G) B(2A) D(0D, 5A).",
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "Chaque note en 2 endroits, 2 tours",
+          "critere_reussite": "Les 5 notes trouvées en 2 endroits chacune, sans carte."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "Chanter trop bas (octave grave) et ne pas trouver la note", "solution": "C'est normal : la basse sonne une octave plus bas qu'on ne chante. Chercher la note qu'on chante puis descendre d'une octave (même note, corde plus grave)." },
+        { "erreur": "Transposer la forme mais garder les cases 0-3/0-2 fixes", "solution": "La forme SE DÉPLACE : ce qui compte, c'est la distance entre les cases, pas leur numéro." }
+      ],
+      "criteres_reussite": [
+        "3/5 fondamentales trouvées et validées avec les morceaux",
+        "Pentatonique de A jouée en forme transposée"
+      ],
+      "application": "Répéter l'exercice de fondamentale avec 2 nouveaux morceaux avant la semaine 6 (facultatif).",
+      "variantes": {
+        "facile": "Méthode guidée : chercher uniquement sur la corde E.",
+        "normale": "Programme décrit.",
+        "difficile": "Trouver la fondamentale sans chanter, uniquement à l'oreille, sur 3 morceaux."
+      },
+      "ressource": { "titre": "teoria.com — Tutorials : Scales (pentatonique)", "auteur": "José Rodríguez Alvira", "url": "https://www.teoria.com/" }
+    },
+    {
+      "id": "S05-A4",
+      "titre": "Composition : ligne pentatonique guidée sur pédale",
+      "duree_min": 50,
+      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "objectif": "Créer une première ligne de basse avec la pentatonique de E, sur une pédale (basse tenue E), et l'enregistrer.",
+      "competence": "Composition : ligne pentatonique guidée",
+      "explication": "Une 'pédale' est une note grave tenue qui ne bouge pas : c'est la situation la plus fréquente du bassiste (le chanteur chante, la basse tient). Le jeu de composition : on tient E (la pédale) pendant 2 mesures, puis on fait une petite 'balade' dans la pentatonique (2-3 notes) avant de revenir à la pédale. C'est le schéma de base de milliers de lignes de rock et de funk : tenir, bouger, revenir.",
+      "position_mains": "Pentatonique position 1 + E à vide.",
+      "echauffement": [
+        { "nom": "Pentatonique", "contenu": "Aller-retour à 80 BPM.", "duree": "4 min" },
+        { "nom": "Balades guidées", "contenu": "Jouer : E (tenue 2 temps) - G - A - B - retour E. 4 fois.", "duree": "4 min" }
+      ],
+      "exercices": [
+        {
+          "nom": "4.1 — Le modèle 'tenir-bouger-revenir'",
+          "description": "Jouer ce modèle 4 fois : E tenue (2 temps), G (1 temps), A (1 temps), E tenue (2 temps), B (1 temps), A (1 temps).",
+          "tablature": "G|--------|--------|\nD|--------|--------|\nA|------0-|------2-|\nE|--0-----|--0-----|\n   1 2 3 4  1 2 3 4  (E tenue, G, A | E tenue, B, A)",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "4 répétitions × 2",
+          "critere_reussite": "Modèle joué 4 fois de suite, régulier."
+        },
+        {
+          "nom": "4.2 — Composition : sa propre balade",
+          "description": "Composer une ligne de 4 mesures : 2 mesures de pédale E (avec quelques notes tenues), 2 mesures avec une balade pentatonique de 3-4 notes. Écrire la ligne (tab + rythme), la répéter 4 fois.",
+          "tablature": "G|--------|--------|--------|--------|\nD|--------|--------|--------|--------|\nA|--------|--------|--------|--------|\nE|--0-----|--------|--------|--------|\n   (structure imposée : 2 mesures de pédale + 2 mesures de balade ; notes libres dans la pentatonique)",
+          "diagramme": "Contraintes : notes autorisées = E-G-A-B-D uniquement ; commencer et finir sur E.",
+          "tempo_depart": 60,
+          "paliers": [60, 65, 70],
+          "repetitions": "Boucle × 4",
+          "critere_reussite": "Ligne jouée 4 fois à l'identique, en place au métronome."
+        },
+        {
+          "nom": "4.3 — Enregistrement",
+          "description": "Enregistrer la ligne (2 prises), l'archiver comme 'Composition n°2 — pédale pentatonique'.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 prises",
+          "critere_reussite": "Enregistrement archivé."
+        }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [
+        { "erreur": "Balade trop rapide et désordonnée", "solution": "Limiter à 1-2 notes par mesure : la pédale respire, la balade raconte." },
+        { "erreur": "Sortir de la pentatonique sans s'en rendre compte", "solution": "Écrire la ligne AVANT de la jouer ; vérifier chaque note contre la liste E-G-A-B-D." }
+      ],
+      "criteres_reussite": [
+        "Composition n°2 enregistrée (structure tenir-bouger-revenir)",
+        "Critère de semaine : pentatonique à 85 BPM vérifié"
+      ],
+      "application": "Jouer sa composition sur un backing track simple (ou un drone de E) : première impro guidée.",
+      "variantes": {
+        "facile": "Balade de 2 notes seulement, à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter des croches dans la balade (2 notes par temps sur 1 temps)."
+      },
+      "ressource": { "titre": "Quist — backing tracks (pour jouer la composition)", "auteur": "Quist", "url": "https://www.youtube.com/channel/UCEXDaXzYhqYdLCQ3Ce7U2Og" }
+    },
+    {
+      "id": "S05-F",
+      "titre": "Séance facultative — Consolidation",
+      "duree_min": 40,
+      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "objectif": "Atteindre les critères manquants ; ancrer la pentatonique.",
+      "competence": "Consolidation",
+      "explication": "Reprise ciblée habituelle. En complément : pentatonique en boucle lente (60 BPM) les yeux fermés, pour ancrer la forme au toucher.",
+      "position_mains": "Normale.",
+      "echauffement": [ { "nom": "Pentatonique lente", "contenu": "Aller-retour à 60 BPM, les yeux fermés.", "duree": "5 min" } ],
+      "exercices": [
+        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant de la semaine, 3 blocs progressifs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
+        { "nom": "F.2 — Pentatonique les yeux fermés", "description": "Aller-retour complet à 60 BPM sans regarder le manche.", "tablature": "forme pentatonique Em", "diagramme": null, "tempo_depart": 60, "paliers": [60, 65], "repetitions": "3 allers-retours", "critere_reussite": "Aucune fausse case." }
+      ],
+      "tempo_depart": 60,
+      "paliers_seance": [60, 65, 70],
+      "erreurs_frequentes": [ { "erreur": "Dépendance au regard pour la pentatonique", "solution": "Les yeux fermés, la forme se mémorise par la distance entre les doigts : 0-3 sur E, puis 0-2 sur les suivantes." } ],
+      "criteres_reussite": [ "Critères manquants atteints", "Pentatonique jouable sans regarder" ],
+      "application": "Noter le tempo pentatonique atteint dans le tableau de bord.",
+      "variantes": { "facile": "Montée seule, les yeux fermés.", "normale": "Programme décrit.", "difficile": "Aller-retour les yeux fermés à 75 BPM." },
+      "ressource": null
+    }
+  ],
+  "seance_facultative_presente": true
+}
