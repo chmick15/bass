@@ -669,7 +669,23 @@
     window.scrollTo(0, 0);
     wireSeanceEvents();
     wireSemaineEvents();
+    wireDashboardEvents();
     wireExportImport("#exportBtn2", "#importBtn2", "#importFile2");
+  }
+
+  function wireDashboardEvents() {
+    var rb = $("#resetBtn");
+    if (rb) rb.addEventListener("click", function () {
+      var confirmed = true;
+      if (typeof window.confirm === "function") confirmed = window.confirm("Effacer toute la progression enregistrée ? Cette action est définitive.");
+      if (!confirmed) return;
+      store = { seances: {}, semaines: {}, bilans: {}, version: 1 };
+      save();
+      renderSidebar();
+      updateTopbar();
+      route();
+      toast("Progression réinitialisée");
+    });
   }
 
   function wireSeanceEvents() {

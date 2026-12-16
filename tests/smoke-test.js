@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 /* Test de fumée du site : rend toutes les pages et les 130 séances avec un mini-DOM.
+   Vérifie aussi : liens internes, persistance après rechargement, import/export,
+   lisibilité des tablatures.
    Usage : node tests/smoke-test.js  (depuis la racine du dépôt) */
 
 "use strict";
@@ -18,6 +20,9 @@ function makeElement(key) {
     textContent: "",
     value: "",
     files: null,
+    href: "",
+    download: "",
+    _blobContent: null,
     style: {},
     _classes: new Set(),
     _handlers: {},
@@ -31,7 +36,9 @@ function makeElement(key) {
     removeEventListener() {},
     getAttribute() { return null; },
     setAttribute() {},
-    click() {},
+    click() {
+      if (el._onClick) el._onClick();
+    },
     appendChild() {},
     removeChild() {},
   };
@@ -65,6 +72,21 @@ global.document = {
   body: makeElement("body"),
 };
 
+/* Stubs pour l'export (Blob / URL / a.download) */
+let lastExportPayload = null;
+global.Blob = function (parts) { this._content = parts.join(""); };
+global.URL = {
+  createObjectURL(blob) { lastExportPayload = blob._content; return "blob:stub"; },
+  revokeObjectURL() {},
+};
+/* Stub FileReader pour l'import */
+global.FileReader = function () {
+  this.readAsText = function (file) {
+    this.result = file._content;
+    if (this.onload) this.onload();
+  };
+};
+
 /* ---------- Chargement des scripts ---------- */
 
 eval(fs.readFileSync(path.join(ROOT, "assets", "js", "data.js"), "utf8"));
@@ -94,7 +116,8 @@ function renderHash(hash) {
   return getEl("#main").innerHTML;
 }
 
-/* Toutes les pages */
+/* ===== 1-2. Pages, semaines, séances ===== */
+
 const pages = {
   "#/": ["Formation Basse", "progression globale", "Comment utiliser ce site"],
   "#/programme": ["Programme des 26 semaines", "Mois 1", "Mois 6"],
@@ -107,20 +130,17 @@ Object.keys(pages).forEach((h) => {
   pages[h].forEach((needle) => check(html.includes(needle), `page ${h} : "${needle}" absent`));
 });
 
-/* Les 26 semaines */
 let weekFail = 0;
 for (let n = 1; n <= 26; n++) {
   const html = renderHash("#/semaine/" + n);
   const ok =
     html.includes("Objectifs de la semaine") &&
     html.includes("Séances") &&
-    html.includes("Enregistrement hebdomadaire") &&
-    (html.match(/#/g) || []).length > 5;
+    html.includes("Enregistrement hebdomadaire");
   if (!ok) { weekFail++; failures.push(`semaine ${n} : rendu incomplet`); }
 }
 check(weekFail === 0, `${weekFail} semaines incomplètes`);
 
-/* Les 130 séances */
 let seanceFail = 0;
 F.semaines.forEach((w) => {
   w.seances.forEach((s) => {
@@ -138,25 +158,57 @@ F.semaines.forEach((w) => {
 });
 check(seanceFail === 0, `${seanceFail} séances incomplètes`);
 
-/* Tablatures : présence de blocs dans le rendu */
-renderHash("#/seance/S01-A1");
-check(getEl("#main").innerHTML.includes("tab-block"), "aucun bloc de tablature rendu en S01-A1");
+/* ===== 4. Liens internes : toutes les cibles #/ du site résolvent ===== */
 
-/* Interaction : marquer une séance réalisée puis vérifier la persistance */
+const internalLinks = new Set();
+function collectLinks() {
+  const html = getEl("#main").innerHTML;
+  const re = /href="(#[^"]+)"/g;
+  let m;
+  while ((m = re.exec(html))) internalLinks.add(m[1]);
+}
+["#/", "#/programme", "#/tableau-de-bord", "#/ressources", "#/reference"].forEach((h) => {
+  renderHash(h); collectLinks();
+});
+for (let n = 1; n <= 26; n++) { renderHash("#/semaine/" + n); collectLinks(); }
+F.semaines.forEach((w) => w.seances.forEach((s) => { renderHash("#/seance/" + s.id); collectLinks(); }));
+
+let deadLinks = [];
+internalLinks.forEach((link) => {
+  const html = renderHash(link);
+  if (html.includes("introuvable")) deadLinks.push(link);
+  renderHash("#/");
+});
+check(deadLinks.length === 0, `liens internes morts : ${deadLinks.join(", ")}`);
+check(internalLinks.size >= 150, `seulement ${internalLinks.size} liens internes collectés`);
+
+/* ===== 6. Cases à cocher et sauvegarde ===== */
+
 renderHash("#/seance/S01-A1");
 getEl("#toggleDone")._handlers.click();
-check(JSON.parse(storage["formation-basse-progress-v1"]).seances["S01-A1"].done === true, "clic 'réalisée' non persisté");
-getEl("#saveNote")._handlers.click();
-const savedState = JSON.parse(storage["formation-basse-progress-v1"]).seances["S01-A1"];
+const saved1 = JSON.parse(storage["formation-basse-progress-v1"]);
+check(saved1.seances["S01-A1"].done === true, "clic 'réalisée' non persisté");
+check(typeof saved1.seances["S01-A1"].date === "string", "date de réalisation absente");
 
-/* Interaction : note de semaine */
+/* Persistance après rechargement : ré-évaluation complète de app.js */
+eval(fs.readFileSync(path.join(ROOT, "assets", "js", "app.js"), "utf8"));
+global._onReady();
+const w1html = renderHash("#/semaine/1");
+check(w1html.includes("✓"), "état 'réalisée' perdu après rechargement");
+
+/* Décochage */
+renderHash("#/seance/S01-A1");
+getEl("#toggleDone")._handlers.click();
+check(JSON.parse(storage["formation-basse-progress-v1"]).seances["S01-A1"].done === false, "décochage non persisté");
+
+/* Note de semaine */
 renderHash("#/semaine/2");
 getEl("#weekNote").value = "Test bilan semaine";
 getEl("#saveWeekNote")._handlers.click();
 const wk = JSON.parse(storage["formation-basse-progress-v1"]).semaines["2"];
 check(wk && wk.note === "Test bilan semaine", "note de semaine non persistée");
 
-/* Interaction : note + tempo de séance */
+/* Note + tempo de séance */
 renderHash("#/seance/S02-A1");
 getEl("#noteInput").value = "Note test";
 getEl("#tempoInput").value = "80";
@@ -164,7 +216,81 @@ getEl("#saveNote")._handlers.click();
 const st2 = JSON.parse(storage["formation-basse-progress-v1"]).seances["S02-A1"];
 check(st2.note === "Note test" && st2.tempo === 80, "note/tempo de séance non persistés");
 
-/* Échappement HTML : aucun "<script" injecté depuis les données */
+/* ===== 7. Export / import ===== */
+
+/* Réinitialisation via le tableau de bord */
+renderHash("#/tableau-de-bord");
+getEl("#resetBtn")._handlers.click();
+let afterReset = JSON.parse(storage["formation-basse-progress-v1"]);
+check(Object.keys(afterReset.seances).length === 0 || !afterReset.seances["S02-A1"], "réinitialisation ineffective");
+
+/* Export : la charge contient la progression */
+getEl("#noteInput").value = "";
+renderHash("#/seance/S03-A1");
+getEl("#noteInput").value = "Export test";
+getEl("#tempoInput").value = "70";
+getEl("#saveNote")._handlers.click();
+renderHash("#/tableau-de-bord");
+getEl("#exportBtn2")._handlers.click();
+check(lastExportPayload !== null, "aucune donnée exportée");
+let exportData = null;
+try { exportData = JSON.parse(lastExportPayload); } catch (e) { /* géré plus bas */ }
+check(exportData && exportData.application === "formation-basse" && exportData.progression, "charge d'export invalide");
+check(exportData && exportData.progression.seances["S03-A1"].note === "Export test", "note absente de l'export");
+
+/* Import : le fichier importé remplace la progression */
+const payloadToImport = JSON.stringify({
+  application: "formation-basse",
+  version: 1,
+  progression: {
+    version: 1,
+    seances: { "S10-A1": { done: true, date: "2026-02-01", note: "importé", tempo: 88 } },
+    semaines: {},
+    bilans: {},
+  },
+});
+const importInput = getEl("#importFile2");
+importInput.files = [{ _content: payloadToImport }];
+importInput._handlers.change();
+let imported = JSON.parse(storage["formation-basse-progress-v1"]);
+check(imported.seances["S10-A1"] && imported.seances["S10-A1"].done === true, "import non appliqué");
+check(imported.seances["S03-A1"] === undefined, "import n'a pas remplacé l'ancienne progression");
+const importedHtml = renderHash("#/seance/S10-A1");
+check(importedHtml.includes("Séance réalisée le"), "état importé non visible dans l'UI");
+
+/* Import depuis le menu latéral aussi branché */
+const importInputSidebar = getEl("#importFile");
+check(typeof importInputSidebar._handlers.change === "function", "import du menu latéral non branché");
+
+/* ===== 8. Tablatures lisibles : 4 cordes présentes dans les blocs rendus ===== */
+
+let tabChecks = 0, tabFails = 0;
+F.semaines.forEach((w) => {
+  w.seances.forEach((s) => {
+    s.exercices.forEach((ex) => {
+      const t = ex.tablature;
+      if (typeof t === "string" && /^\s*[GDAE]\|/m.test(t)) {
+        tabChecks++;
+        const html = renderHash("#/seance/" + s.id);
+        if (!html.includes("tab-block")) { tabFails++; failures.push(`séance ${s.id} : aucun bloc de tablature rendu`); }
+        const stringLines = t.split("\n").map((l) => l.trim()).filter((l) => /^[GDAE]\|/.test(l));
+        const plainHtml = html.replace(/<[^>]+>/g, "");
+        if (stringLines.length === 0) { tabFails++; failures.push(`séance ${s.id} : tablature sans ligne de corde`); }
+        stringLines.forEach((line) => {
+          if (!plainHtml.includes(line.slice(0, 12))) {
+            tabFails++;
+            failures.push(`séance ${s.id} : ligne '${line.slice(0, 12)}…' absente du rendu`);
+          }
+        });
+      }
+    });
+  });
+});
+check(tabChecks > 100, `seulement ${tabChecks} tablatures détectées dans les données`);
+check(tabFails === 0, `${tabFails} problèmes de rendu de tablature`);
+
+/* ===== Échappement HTML ===== */
+
 let xss = false;
 F.semaines.forEach((w) => w.seances.forEach((s) => {
   const html = renderHash("#/seance/" + s.id);
@@ -172,7 +298,7 @@ F.semaines.forEach((w) => w.seances.forEach((s) => {
 }));
 check(!xss, "HTML brut non échappé dans le rendu");
 
-/* IDs de séance uniques */
+/* IDs uniques */
 const ids = [];
 F.semaines.forEach((w) => w.seances.forEach((s) => ids.push(s.id)));
 check(new Set(ids).size === 130, "IDs de séance non uniques");
@@ -184,5 +310,6 @@ if (failures.length) {
   failures.forEach((f) => console.error("  - " + f));
   process.exit(1);
 } else {
-  console.log("OK : 5 pages, 26 semaines, 130 séances rendues ; sauvegarde, note et tempo persistés ; aucun problème d'échappement.");
+  console.log("OK : 5 pages, 26 semaines, 130 séances, " + internalLinks.size +
+    " liens internes, " + tabChecks + " tablatures ; sauvegarde, rechargement, import/export vérifiés.");
 }
