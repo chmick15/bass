@@ -1,0 +1,18 @@
+{
+  "application": "formation-basse",
+  "version": 1,
+  "commentaire": "Exemple de fichier de progression (export/import). Utilise « Importer » dans le site pour charger ce profil de démonstration, puis « Réinitialiser » dans le tableau de bord pour repartir de zéro.",
+  "progression": {
+    "version": 1,
+    "seances": {
+      "S01-A1": { "done": true, "date": "2026-01-05", "note": "Premiers sons : attention à ne pas appuyer trop fort.", "tempo": 60 },
+      "S01-A2": { "done": true, "date": "2026-01-06", "note": "", "tempo": 62 },
+      "S01-A3": { "done": true, "date": "2026-01-08", "note": "Alternance I-M plus régulière avec le métronome à 60.", "tempo": 65 },
+      "S01-A4": { "done": true, "date": "2026-01-10", "note": "", "tempo": 65 }
+    },
+    "semaines": {
+      "1": { "note": "Bonne semaine de démarrage. Le muting reste à travailler." }
+    },
+    "bilans": {}
+  }
+}

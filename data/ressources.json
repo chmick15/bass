@@ -1,0 +1,248 @@
+{
+  "ressources": [
+    {
+      "titre": "StudyBass — Get Started: Playing the Bass (section technique main droite)",
+      "auteur": "Andrew Pouska",
+      "url": "https://www.studybass.com/",
+      "semaines": [
+        1,
+        1,
+        2,
+        2,
+        5,
+        7,
+        10,
+        12,
+        14,
+        15,
+        19,
+        21,
+        23,
+        24
+      ]
+    },
+    {
+      "titre": "Bass Jam Tracks — latin",
+      "auteur": "Bass Jam Tracks",
+      "url": "https://www.youtube.com/@BassJamTracks",
+      "semaines": [
+        23,
+        24
+      ]
+    },
+    {
+      "titre": "Bassless Backing Tracks — blues",
+      "auteur": "Bassless Backing Tracks",
+      "url": "https://www.youtube.com/@BasslessBackingTracks",
+      "semaines": [
+        21
+      ]
+    },
+    {
+      "titre": "Berklee PULSE — Rhythm Trainer",
+      "auteur": "Berklee College of Music",
+      "url": "https://pulse.berklee.edu/content/tools/rhythmTrainer/index.html",
+      "semaines": [
+        9
+      ]
+    },
+    {
+      "titre": "BassBuzz — How to Slap Bass (7 Stupidly Simple Steps)",
+      "auteur": "Josh Fossgreen",
+      "url": "https://www.youtube.com/watch?v=UfdG9gsAGlI",
+      "semaines": [
+        8
+      ]
+    },
+    {
+      "titre": "BassBuzz — Slap & Pop : Bad vs Good Technique",
+      "auteur": "Josh Fossgreen",
+      "url": "https://www.youtube.com/watch?v=600EIdfoHgM",
+      "semaines": [
+        17
+      ]
+    },
+    {
+      "titre": "BassBuzz — slap lessons",
+      "auteur": "Josh Fossgreen",
+      "url": "https://www.youtube.com/@BassBuzz",
+      "semaines": [
+        20
+      ]
+    },
+    {
+      "titre": "teoria.com — Exercises : Melodic Direction",
+      "auteur": "José Rodríguez Alvira",
+      "url": "https://www.teoria.com/",
+      "semaines": [
+        2,
+        5,
+        7,
+        10,
+        12,
+        15,
+        22
+      ]
+    },
+    {
+      "titre": "Thomann — Slap Bass Lesson : Beginner Slap & Pop Technique",
+      "auteur": "Julia (Thomann)",
+      "url": "https://www.youtube.com/watch?v=ZihTfk2vYYI",
+      "semaines": [
+        16
+      ]
+    },
+    {
+      "titre": "Become A Bassist — 5 Disco Bass Lines (endurance main droite)",
+      "auteur": "Luke",
+      "url": "https://becomeabassist.com/disco-bass-lines/",
+      "semaines": [
+        11
+      ]
+    },
+    {
+      "titre": "TalkingBass — Chromatic Technique Building Exercises for Bass",
+      "auteur": "Mark J Smith",
+      "url": "https://www.talkingbass.net/bass-technique-chromatic-exercises/",
+      "semaines": [
+        3,
+        18
+      ]
+    },
+    {
+      "titre": "TalkingBass — Position Shifting (leçons gratuites)",
+      "auteur": "Mark J Smith",
+      "url": "https://www.talkingbass.net/",
+      "semaines": [
+        7
+      ]
+    },
+    {
+      "titre": "TalkingBass — Create Killer Chromatic Bass Fills Like A Pro!",
+      "auteur": "Mark J Smith",
+      "url": "https://www.talkingbass.net/create-killer-chromatic-bass-fills-like-pro/",
+      "semaines": [
+        16
+      ]
+    },
+    {
+      "titre": "Musicca — Métronome en ligne (interface en français)",
+      "auteur": "Musicca",
+      "url": "https://www.musicca.com/fr/metronome",
+      "semaines": [
+        1
+      ]
+    },
+    {
+      "titre": "Musicca — Exercices d'oreille (en français)",
+      "auteur": "Musicca",
+      "url": "https://www.musicca.com/fr/exercices-oreille",
+      "semaines": [
+        1,
+        4
+      ]
+    },
+    {
+      "titre": "Musicca — Exercices : tonalités et gammes (FR)",
+      "auteur": "Musicca",
+      "url": "https://www.musicca.com/fr/exercices",
+      "semaines": [
+        11
+      ]
+    },
+    {
+      "titre": "Open Music Theory — Blues",
+      "auteur": "Open Music Theory",
+      "url": "https://openmusictheory.github.io/",
+      "semaines": [
+        21,
+        25
+      ]
+    },
+    {
+      "titre": "Quist — backing tracks (pour jouer la composition)",
+      "auteur": "Quist",
+      "url": "https://www.youtube.com/channel/UCEXDaXzYhqYdLCQ3Ce7U2Og",
+      "semaines": [
+        5,
+        14,
+        17,
+        19
+      ]
+    },
+    {
+      "titre": "musictheory.net — The Staff, Clefs, and Ledger Lines",
+      "auteur": "Ricci Adams",
+      "url": "https://www.musictheory.net/lessons/10",
+      "semaines": [
+        3
+      ]
+    },
+    {
+      "titre": "musictheory.net — Note Duration",
+      "auteur": "Ricci Adams",
+      "url": "https://www.musictheory.net/lessons/11",
+      "semaines": [
+        6,
+        18
+      ]
+    },
+    {
+      "titre": "musictheory.net — Lessons (intervalles, degrés)",
+      "auteur": "Ricci Adams",
+      "url": "https://www.musictheory.net/lessons",
+      "semaines": [
+        14
+      ]
+    },
+    {
+      "titre": "The Rhythm Trainer (soutien)",
+      "auteur": "The Rhythm Trainer",
+      "url": "https://www.therhythmtrainer.com/",
+      "semaines": [
+        6,
+        9,
+        20
+      ]
+    },
+    {
+      "titre": "Tutoriel Seven Nation Army avec TAB (vérifié Phase 1)",
+      "auteur": "YouTube",
+      "url": "https://www.youtube.com/watch?v=0heTANdrRr8",
+      "semaines": [
+        3,
+        6
+      ]
+    },
+    {
+      "titre": "Tutoriel Another One Bites the Dust avec TAB (vérifié)",
+      "auteur": "YouTube",
+      "url": "https://www.youtube.com/watch?v=-y0DL8Rwx4w",
+      "semaines": [
+        8
+      ]
+    },
+    {
+      "titre": "Tutoriels Billie Jean (basse) — ressources vérifiées",
+      "auteur": "YouTube / Songsterr",
+      "url": "https://www.songsterr.com/",
+      "semaines": [
+        5,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25
+      ]
+    }
+  ]
+}
