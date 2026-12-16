@@ -273,20 +273,17 @@ def cover_section(w):
     morceau_inner = [P(m.get("note", "")), P("Fiabilite de la tablature : %s" % m.get("confiance_tab", "-"), "small")]
     for a in m.get("ateliers") or []:
         morceau_inner.append(P("<b>Atelier %s — tempo reel %d BPM</b>" % (a.get("titre", ""), a.get("bpm", 0))))
-        morceau_inner.append(P("Riff principal reel (piste Songsterr : %s) :" % a.get("source", ""), "small"))
-        morceau_inner.append(tab_block(a["riff_tab"]))
+        morceau_inner.append(P("Analyse de la piste basse Songsterr (%s)." % a.get("source", ""), "small"))
         morceau_inner.append(P("Rythme analyse : %s" % a.get("analyse_rythme", ""), "small"))
         morceau_inner.append(P("Notes analysees : %s" % a.get("analyse_notes", ""), "small"))
-        morceau_inner.append(P("Rythme a nu (corde %s a vide) :" % a.get("rythme_corde", ""), "small"))
-        morceau_inner.append(tab_block(a["rythme_tab"]))
-        morceau_inner.append(P("Notes isolees (noires) :", "small"))
-        morceau_inner.append(tab_block(a["notes_tab"]))
+        if a.get("techniques"):
+            morceau_inner.append(P("Techniques detectees : %s" % ", ".join(a["techniques"]), "small"))
+        for i, exo in enumerate(a.get("exercices") or [], 1):
+            morceau_inner.append(P("Exercice theorique %d : %s" % (i, exo), "small"))
         for i, etape in enumerate(a.get("plan") or [], 1):
             morceau_inner.append(P("Etape %d : %s" % (i, etape), "small"))
         if a.get("url"):
-            morceau_inner.append(P("Tablature Songsterr : %s" % a["url"], "small"))
-    if not (m.get("ateliers") or []):
-        pass
+            morceau_inner.append(P("Pratiquer sur Songsterr : %s" % a["url"], "small"))
     for st in m.get("songsterr") or []:
         morceau_inner.append(P(
             "Tablature interactive avec lecture rythmee (Songsterr, verifiee) : %s — %s" % (st.get("nom", ""), st.get("url", "")),

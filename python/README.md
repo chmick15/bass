@@ -68,7 +68,7 @@ dans l'ordre :
 ```bash
 python3 python/analyze_songsterr.py   # data/songsterr/raw/*.json -> analyse.json
 python3 python/build_riffs.py         # analyse.json -> data/songsterr/riffs.json (tabs ASCII + événements)
-python3 python/sync_morceaux.py       # injecte riff_tab / riff_bpm / riff_info dans cours/mois-*/semaine-*.json
+python3 python/sync_morceaux.py       # écrit morceau.ateliers[] (sans tablature) dans cours/mois-*/semaine-*.json
 node tests/check_riffs.js             # round-trip : chaque tab relue par le parseur du site redonne les temps exacts
 ```
 
@@ -78,21 +78,31 @@ Notes d'analyse :
   concernées sont indiqués dans l'atelier de chaque semaine ;
 - les transcriptions écrites sur manche 5-6 cordes (superstition,
   higher-ground, hysteria, sna) sont replacées sur un manche 4 cordes ;
-- Chan Chan n'a pas de snapshot Songsterr exploitable : sa tablature de cours
-  provient des sources vérifiées antérieures (non régénérée par ce pipeline).
+- Chan Chan n'a pas de snapshot Songsterr exploitable : sa séance porte une
+  consigne de pratique Songsterr sans lien direct (recherche « Chan Chan »
+  sur songsterr.com), et aucun contenu de morceau n'est inventé.
 
-## Ateliers morceaux (cours orienté musique)
+## Ateliers morceaux (Songsterr = source de vérité)
+
+Songsterr est la référence pour la pratique des morceaux : **le cours ne
+contient aucune tablature de morceau**. Aucune tablature transcrite, aucune
+adaptation : l'élève pratique directement sur la transcription Songsterr
+(piste basse isolable, boucle, tempo 50/75/100 %), via le lien direct de
+chaque atelier.
 
 `sync_morceaux.py` écrit `morceau.ateliers[]` dans chaque semaine : un atelier
-par morceau, construit sur l'analyse réelle du riff — rythme attaqué en
-décompte français, tonalité probable du riff (note la plus jouée + meilleur
-gamme), notes avec leur case, et deux tablatures dérivées :
+par morceau, construit sur l'analyse réelle de la transcription Songsterr —
+le rythme attaqué en décompte français, la tonalité probable du riff (note la
+plus jouée + meilleure gamme), les notes avec leur corde et leur case, les
+techniques, l'analyse rythmique et l'analyse des notes — plus quatre
+exercices **théoriques** dérivés de cette analyse (sans tablature de morceau :
+les tabs des exercices techniques généraux du cours sont conservées à part).
 
-- **rythme à nu** : le rythme exact du riff sur une corde à vide ;
-- **notes isolées** : les hauteurs du riff en noires, au doigté du riff.
-
-Chaque atelier donne un plan en 4 étapes (rythme à nu -> notes isolées ->
-assemblage lent -> tempo réel avec boucle ou piste Songsterr) et le lien
-direct vers la tablature Songsterr. Le site affiche l'atelier dans la page
-semaine et un encadré avec le lien Songsterr dans chaque séance qui mentionne
-le morceau ; les PDF portent les mêmes blocs.
+Chaque atelier donne un plan en 4 étapes de pratique Songsterr (écoute et
+relecture sur la tablature -> piste basse seule lente -> assemblage au tempo
+de l'extrait -> tempo réel) et le lien direct vers la tablature Songsterr.
+Les séances concernées portent une consigne « Pratique sur Songsterr : … »
+avec le décompte du riff. Le site affiche l'atelier dans la page semaine avec
+un diagramme du manche ; les PDF portent les mêmes blocs. `riffs.json` reste
+en interne : ses tabs servent uniquement à valider la fidélité de l'analyse
+(round-trip `check_riffs.js`), elles ne sont ni affichées ni distribuées.

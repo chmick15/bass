@@ -19,7 +19,7 @@
     "nom": "Queen — Another One Bites the Dust (riff)",
     "categorie": "A",
     "type": "riff",
-    "confiance_tab": "riff-exact-songsterr",
+    "confiance_tab": "pratique-sur-songsterr",
     "note": "Riff vérifié en ligne (Ultimate-Guitar, version officielle 2,1 M vues) : mesure 1 = Mi aux temps 1, 2, 3 et au « et de 4 » ; mesure 2 = Mi (1), Mi (« et de 1 »), Sol (2), Mi (« et de 2 »), La (3), puis La (4) et Sol (« et de 4 ») qui rebouclent. Tout sur la corde E (cases 0, 3, 5).",
     "songsterr": [
       {
@@ -28,11 +28,6 @@
         "url": "https://www.songsterr.com/a/wsa/queen-another-one-bites-the-dust-bass-tab-s371"
       }
     ],
-    "riff_tab": "G|                                \nD|                                \nA|                                \nE|0       0       0             0 \n   1 e & a 2 e & a 3 e & a 4 e & a",
-    "riff_bpm": 110,
-    "riff_source": "John Deacon | Bass",
-    "riff_url": "https://www.songsterr.com/a/wsa/queen-another-one-bites-the-dust-bass-tab-s371",
-    "riff_info": "Le riff attaque sur : 1, 2, 3, 4 a. Sous-division dominante : doubles croches. Tonalité probable du riff : E majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (E0).",
     "ateliers": [
       {
         "slug": "abtd",
@@ -40,17 +35,32 @@
         "titre_complet": "Queen — Another One Bites the Dust",
         "bpm": 110,
         "source": "John Deacon | Bass",
-        "riff_tab": "G|                                \nD|                                \nA|                                \nE|0       0       0             0 \n   1 e & a 2 e & a 3 e & a 4 e & a",
-        "rythme_tab": "G|                                \nD|                                \nA|                                \nE|0       0       0             0 \n   1 e & a 2 e & a 3 e & a 4 e & a",
-        "rythme_corde": "E",
-        "notes_tab": "G|                \nD|                \nA|                \nE|0               \n   1 & 2 & 3 & 4 &",
+        "decompte": "1 ; 2 ; 3 ; 4 a",
+        "sous_division": "doubles croches",
+        "tonalite_probable": "E majeur",
+        "notes_cases": [
+          {
+            "nom": "Mi",
+            "corde": "E",
+            "case": 0
+          }
+        ],
+        "techniques": [
+          "notes courtes (staccato)"
+        ],
         "analyse_rythme": "Le riff attaque sur : 1, 2, 3, 4 a. Sous-division dominante : doubles croches.",
-        "analyse_notes": "Tonalité probable du riff : E majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (E0).",
+        "analyse_notes": "Tonalité probable du riff : E majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (corde E, case 0).",
+        "exercices": [
+          "Comptage du riff : énonce le décompte à voix haute (1 ; 2 ; 3 ; 4 a) en battant le rythme du riff sur tes genoux, métronome à 60 BPM, sans la basse. Le rythme doit devenir automatique avant de toucher le manche.",
+          "Repérage des notes : retrouve les 1 notes du riff sur le manche (Mi (corde E case 0)). Pour chaque note, dis son nom et sa case ; joue-la, laisse sonner, compare avec la note suivante du riff sur Songsterr.",
+          "Gamme du morceau : joue la gamme de E majeur (Mi, Fa#, Sol#, La, Si, Do#, Ré#) en position, une note par temps à 60 BPM. Puis repère dans cette gamme toutes les notes utilisées par le riff (Mi) : le riff vit dans cette gamme, c'est pourquoi il « sonne juste » avec le morceau.",
+          "Oreille sur la piste : sur Songsterr, isole la piste basse seule et joue le riff mentalement avant de le jouer ; puis joue seulement la tonique du riff en suivant le morceau, et entends où elle change."
+        ],
         "plan": [
-          "Rythme à nu : joue la tablature « rythme seul » (une seule corde à vide) en suivant le décompte, à 60 BPM puis 80 BPM, sans manquer une attaque. La régularité passe avant tout.",
-          "Notes isolées : joue la tablature « notes seules » en noires, en repérant chaque case sur le manche ; reviens en position entre deux notes éloignées.",
-          "Assemblage lent : riff complet à 50 % puis 75 % du tempo réel (boutons ×0,5 et ×0,75 sous la tablature du riff).",
-          "Tempo réel (110 BPM) : boucle 🔁 sur la tablature, ou lance la piste Songsterr (lien ci-dessous) et joue le riff par-dessus, puis accompagne tout le morceau."
+          "Ouvre la tablature Songsterr (lien ci-dessous) et isole la piste basse : écoute le riff 2-3 fois en suivant la tête de lecture.",
+          "Compte : énonce le décompte du riff (1 ; 2 ; 3 ; 4 a) en le réécoutant à tempo réduit (curseur de vitesse Songsterr à 50 %).",
+          "Apprends le riff sur Songsterr : boucle sur la section du riff (sélection de mesures), tempo 50 %, puis 75 %, puis 100 %. Songsterr montre le doigté et le rythme note par note.",
+          "Théorie et oreille : fais les exercices ci-dessous (comptage, repérage des notes, gamme), puis rejoue avec le morceau entier et repère où le riff change."
         ],
         "repetitions": 26,
         "nb_mesures_riff": 1,
@@ -234,7 +244,7 @@
         {
           "nom": "2.1 — Le motif chromatique final",
           "description": "Isoler la fin du riff : Bb-B (cases 6-7) en croches, joué 12 fois. C'est le moment le plus délicat.",
-          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|----6-7-|\n   3 & 4 &  (Sib-Si : l'approche chromatique du pré-refrain, La-La-La-Sib-Si)",
+          "tablature": "Pratique sur Songsterr : Another One Bites the Dust — https://www.songsterr.com/a/wsa/abtd-bass-tab-s371. Isole la piste basse, boucle sur le riff (sélection de mesures dans Songsterr), tempo réduit 50 % puis 75 % puis 100 %. Décompte du riff : 1 ; 2 ; 3 ; 4 a.",
           "diagramme": "Doigtés : case 6 = auriculaire en extension depuis la position index-3/annulaire-5, ou petit déplacement de la main. Choisir UNE option et s'y tenir.",
           "tempo_depart": 60,
           "paliers": [
@@ -248,7 +258,7 @@
         {
           "nom": "2.2 — Le riff complet",
           "description": "Jouer le riff réel en boucle. Mesure 1 : Mi aux temps 1, 2, 3, puis un Mi sur le « et de 4 » qui pousse vers la mesure 2. Mesure 2 : Mi (1), Mi (« et »), Sol (2), Mi (« et »), La (3), puis La (4) et Sol (« et de 4 ») qui rebouclent vers le Mi suivant. Compter à voix haute.",
-          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|----------------|----------------|----------------|----------------|\nE|0---0---0-----0-|0-0-3-0-5---5-3-|0---0---0-----0-|0-0-3-0-5---5-3-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (mesure 1 : Mi aux temps 1-2-3 et « et de 4 » | mesure 2 : Mi-Mi-Sol-Mi-La puis La (4) et Sol (« et de 4 ») : riff réel, en boucle)",
+          "tablature": "Pratique sur Songsterr : Another One Bites the Dust — https://www.songsterr.com/a/wsa/abtd-bass-tab-s371. Isole la piste basse, boucle sur le riff (sélection de mesures dans Songsterr), tempo réduit 50 % puis 75 % puis 100 %. Décompte du riff : 1 ; 2 ; 3 ; 4 a.",
           "diagramme": "Notes : E (à vide) G (3) A (5) Bb (6) B (7). Rythme pédagogique simplifié : l'original joue avec des notes étouffées, ajoutées en semaine 10.",
           "tempo_depart": 60,
           "paliers": [
