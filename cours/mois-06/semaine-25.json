@@ -9,7 +9,12 @@
     "Jouer une ligne avec dynamiques p-f contrôlées",
     "Comprendre la forme AABA et l'appliquer à sa composition"
   ],
-  "competences_semaine": ["Composition : forme", "Répertoire : Jamiroquai", "Dynamiques", "Structures : AABA"],
+  "competences_semaine": [
+    "Composition : forme",
+    "Répertoire : Jamiroquai",
+    "Dynamiques",
+    "Structures : AABA"
+  ],
   "morceau": {
     "nom": "Jamiroquai — Virtual Insanity (extrait)",
     "categorie": "B",
@@ -24,15 +29,32 @@
       "id": "S25-A1",
       "titre": "Virtual Insanity (extrait)",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "morceau": "25 min", "enregistrement": "7 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "morceau": "25 min",
+        "enregistrement": "7 min",
+        "notes": "5 min"
+      },
       "objectif": "Jouer l'extrait simplifié de Virtual Insanity à 90 BPM.",
       "competence": "Répertoire : funk moderne ; syncopes",
       "explication": "Virtual Insanity (Jamiroquai, avec Stuart Zender) est un modèle de groove funk moderne : ligne syncopée mineure, très chantante, avec des silences aussi musicaux que les notes. L'extrait simplifié conserve le charme : le motif principal, sa syncope signature, sa respiration. La leçon : un grand groove est une mélodie, pas une usine à notes.",
       "position_mains": "Motif sur Em (fondamentale + passages), selon la progression vérifiée.",
       "echauffement": [
-        { "nom": "Syncopes", "contenu": "E0 sur 2-et et 4-et à 80 BPM, 2 min.", "duree": "2 min" },
-        { "nom": "Silences", "contenu": "E0 avec silences sur 1 et 3, à 80 BPM.", "duree": "3 min" },
-        { "nom": "Motif lent", "contenu": "L'extrait 1 tour lent.", "duree": "3 min" }
+        {
+          "nom": "Syncopes",
+          "contenu": "E0 sur 2-et et 4-et à 80 BPM, 2 min.",
+          "duree": "2 min"
+        },
+        {
+          "nom": "Silences",
+          "contenu": "E0 avec silences sur 1 et 3, à 80 BPM.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Motif lent",
+          "contenu": "L'extrait 1 tour lent.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -41,7 +63,13 @@
           "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|--------7-5-----|\nE|--0---0---0-0---|----------------|\n   1 & 2 & 3 & 4 &  (motif syncopé type, à caler sur la ressource)",
           "diagramme": "Syncope signature : la note arrive sur un contretemps inattendu et tient. Le silence qui suit fait partie du motif.",
           "tempo_depart": 70,
-          "paliers": [70, 75, 80, 85, 90],
+          "paliers": [
+            70,
+            75,
+            80,
+            85,
+            90
+          ],
           "repetitions": "4 mesures × 3",
           "critere_reussite": "Motif propre à 85 BPM."
         },
@@ -51,7 +79,11 @@
           "tablature": "motif + variation (4 mesures, selon la ressource)",
           "diagramme": null,
           "tempo_depart": 80,
-          "paliers": [80, 85, 90],
+          "paliers": [
+            80,
+            85,
+            90
+          ],
           "repetitions": "4 tours × 2",
           "critere_reussite": "Ligne propre à 90 BPM (critère semaine)."
         },
@@ -67,10 +99,22 @@
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 75, 80, 85, 90],
+      "paliers_seance": [
+        70,
+        75,
+        80,
+        85,
+        90
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Remplir les silences (groove surchargé)", "solution": "Les silences de Virtual Insanity sont écrits : les respecter, c'est respecter le groove." },
-        { "erreur": "Syncope jouée trop tôt (sur le temps)", "solution": "Chanter le motif avant de le jouer : la syncope vit dans la voix d'abord." }
+        {
+          "erreur": "Remplir les silences (groove surchargé)",
+          "solution": "Les silences de Virtual Insanity sont écrits : les respecter, c'est respecter le groove."
+        },
+        {
+          "erreur": "Syncope jouée trop tôt (sur le temps)",
+          "solution": "Chanter le motif avant de le jouer : la syncope vit dans la voix d'abord."
+        }
       ],
       "criteres_reussite": [
         "Ligne à 90 BPM",
@@ -82,20 +126,39 @@
         "normale": "Programme décrit.",
         "difficile": "Ajouter les ghost notes de Zender sur la ligne complète à 90 BPM."
       },
-      "ressource": { "titre": "Songsterr — Virtual Insanity", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+      "ressource": {
+        "titre": "Songsterr — Virtual Insanity (Jamiroquai), tablature de basse",
+        "auteur": "Songsterr (communauté)",
+        "url": "https://www.songsterr.com/a/wsa/jamiroquai-virtual-insanity-bass-tab-s391454",
+        "type": "tablature",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S25-A2",
       "titre": "Dynamiques p-f et forme AABA",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "dynamiques": "16 min", "theorie_AABA": "18 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "dynamiques": "16 min",
+        "theorie_AABA": "18 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Contrôler les dynamiques (piano à forte) ; comprendre la forme AABA.",
       "competence": "Dynamiques ; formes musicales",
       "explication": "Les dynamiques donnent vie à une ligne : piano (p, doux) pour poser l'ambiance, mezzo-forte (mf, normal), forte (f, affirmé). Le bassiste contrôle l'intensité par l'attaque de la main droite (proximité du chevalet = plus dur, vers la touche = plus doux) et le poids des doigts. La forme AABA est une structure classique de 8 ou 32 mesures : A (thème) ×2, B (pont, contraste), A (retour). Elle donne un arc à une composition ou à une impro.",
       "position_mains": "Main droite : position vers la touche (doux) vs vers le chevalet (dur) ; même ligne jouée aux 3 niveaux.",
       "echauffement": [
-        { "nom": "Ligne Unique", "contenu": "Une ligne simple de 2 mesures jouée p, mf, f à 70 BPM.", "duree": "3 min" },
-        { "nom": "Virtual Insanity", "contenu": "1 tour à 85 BPM.", "duree": "3 min" }
+        {
+          "nom": "Ligne Unique",
+          "contenu": "Une ligne simple de 2 mesures jouée p, mf, f à 70 BPM.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Virtual Insanity",
+          "contenu": "1 tour à 85 BPM.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -104,7 +167,10 @@
           "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--------0-2-----|----------------|\nE|--0-3-----------|--0-------------|\n   1 & 2 & 3 & 4 &  (ligne jouée p puis mf puis f puis crescendo)",
           "diagramme": "Nuances : p = attaque légère vers la touche ; f = attaque ferme vers le chevalet ; crescendo = glisser progressivement la main droite du chevalet vers la touche (ou l'inverse).",
           "tempo_depart": 70,
-          "paliers": [70, 80],
+          "paliers": [
+            70,
+            80
+          ],
           "repetitions": "4 fois × 2 lignes",
           "critere_reussite": "Les 3 niveaux s'entendent clairement."
         },
@@ -114,7 +180,10 @@
           "tablature": "A: G|--------0-2-----|  A: G|--------0-2-----|  B: G|----------------|  A: G|--------0-2-----|\n   E|--0-3-----------|--0-3-----------|  E|--5-5-5-5-7-7---|--0-3-----------|\n   1 & 2 & 3 & 4 &   (A thème, A thème, B pont contrasté, A retour)",
           "diagramme": "AABA : A = thème (familière) | B = pont (contraste : notes différentes, souvent plus aiguës ou plus denses) | A = retour (la récompense).",
           "tempo_depart": 70,
-          "paliers": [70, 80],
+          "paliers": [
+            70,
+            80
+          ],
           "repetitions": "4 fois",
           "critere_reussite": "Le contraste du pont s'entend."
         },
@@ -124,16 +193,28 @@
           "tablature": "modèle ci-dessus",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 80],
+          "paliers": [
+            70,
+            80
+          ],
           "repetitions": "4 fois",
           "critere_reussite": "Forme et dynamiques audibles ensemble."
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 80],
+      "paliers_seance": [
+        70,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Dynamiques invisibles (tout à mf)", "solution": "Exagérer au début : p vraiment doux, f vraiment affirmé. Le contraste s'installe avant l'équilibre." },
-        { "erreur": "Pont B trop proche du A", "solution": "Changer 2 paramètres au moins : registre (plus aigu) ET densité (plus de notes ou plus de silences)." }
+        {
+          "erreur": "Dynamiques invisibles (tout à mf)",
+          "solution": "Exagérer au début : p vraiment doux, f vraiment affirmé. Le contraste s'installe avant l'équilibre."
+        },
+        {
+          "erreur": "Pont B trop proche du A",
+          "solution": "Changer 2 paramètres au moins : registre (plus aigu) ET densité (plus de notes ou plus de silences)."
+        }
       ],
       "criteres_reussite": [
         "3 niveaux de dynamique audibles",
@@ -145,20 +226,38 @@
         "normale": "Programme décrit.",
         "difficile": "AABA sur 8 mesures (A de 2 mesures) avec improvisation sur le pont B."
       },
-      "ressource": { "titre": "Open Music Theory — Form", "auteur": "Open Music Theory", "url": "https://openmusictheory.github.io/" }
+      "ressource": {
+        "titre": "Open Music Theory — Les formes dans la musique pop/rock",
+        "auteur": "Open Music Theory",
+        "url": "https://openmusictheory.github.io/popRockForm-containers",
+        "type": "page",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S25-A3",
       "titre": "Composition finale : l'ossature",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "composition": "30 min", "notes": "9 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "composition": "30 min",
+        "notes": "9 min"
+      },
       "objectif": "Poser l'ossature de la composition finale : 8-12 mesures avec une forme (AABA ou A-B).",
       "competence": "Composition : structure",
       "explication": "C'est la séance de conception de la composition qui sera enregistrée en séance 4 (et présentée au bilan final S26). Démarche : 1) choisir le style et le backing (ou le silence du métronome) ; 2) choisir la forme (AABA ou A-B) ; 3) composer A (2-4 mesures, le thème, avec 2-3 techniques du portfolio) ; 4) composer B (contraste) ; 5) l'écrire (tab) ; 6) la répéter 3 fois pour vérifier qu'elle tient.",
       "position_mains": "Libre, selon le style choisi.",
       "echauffement": [
-        { "nom": "Palette personnelle", "contenu": "Rejouer 2 phrases des compositions précédentes (n°1 à n°9).", "duree": "3 min" },
-        { "nom": "Virtual Insanity", "contenu": "1 tour à 85 BPM.", "duree": "3 min" }
+        {
+          "nom": "Palette personnelle",
+          "contenu": "Rejouer 2 phrases des compositions précédentes (n°1 à n°9).",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Virtual Insanity",
+          "contenu": "1 tour à 85 BPM.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -177,7 +276,11 @@
           "tablature": "à composer par l'élève",
           "diagramme": "Contraintes : A se retient (simplicité), 2 techniques minimum, 1 fin de phrase claire.",
           "tempo_depart": 70,
-          "paliers": [70, 75, 80],
+          "paliers": [
+            70,
+            75,
+            80
+          ],
           "repetitions": "5 fois",
           "critere_reussite": "Thème A stable."
         },
@@ -187,16 +290,30 @@
           "tablature": "à composer par l'élève",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75, 80],
+          "paliers": [
+            70,
+            75,
+            80
+          ],
           "repetitions": "3 fois",
           "critere_reussite": "Ossature complète (A-B ou AABA) jouée 3 fois."
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 75, 80],
+      "paliers_seance": [
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Thème A trop compliqué (ne se retient pas)", "solution": "Simplifier A : un bon thème se retient après 2 écoutes. Le virtuosité va dans B." },
-        { "erreur": "B sans contraste (A et B jumeaux)", "solution": "Appliquer la règle des 2 paramètres : registre + densité différents." }
+        {
+          "erreur": "Thème A trop compliqué (ne se retient pas)",
+          "solution": "Simplifier A : un bon thème se retient après 2 écoutes. Le virtuosité va dans B."
+        },
+        {
+          "erreur": "B sans contraste (A et B jumeaux)",
+          "solution": "Appliquer la règle des 2 paramètres : registre + densité différents."
+        }
       ],
       "criteres_reussite": [
         "Choix écrit",
@@ -214,14 +331,27 @@
       "id": "S25-A4",
       "titre": "Composition finale : polissage et enregistrement",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "polissage": "20 min", "enregistrement": "15 min", "ecoute": "7 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "polissage": "20 min",
+        "enregistrement": "15 min",
+        "ecoute": "7 min"
+      },
       "objectif": "Finaliser et enregistrer la composition (8-12 mesures) avec dynamiques.",
       "competence": "Composition : finalisation",
       "explication": "Le polissage : 1) jouer l'ossature avec un métronome et stabiliser le tempo ; 2) ajouter les dynamiques (p sur A, f sur B ou selon l'expression choisie) ; 3) vérifier les transitions (A→B, B→A) ; 4) enregistrer 2-3 prises et garder la meilleure. Puis l'écoute critique : réécouter 1 fois en notant 1 point fort et 1 point à retravailler plus tard. Cette composition est le résultat de 6 mois de travail.",
       "position_mains": "Libre.",
       "echauffement": [
-        { "nom": "Ossature", "contenu": "A-B joué 2 fois à tempo final.", "duree": "4 min" },
-        { "nom": "Dynamiques", "contenu": "La palette p-mf-f sur 1 ligne.", "duree": "4 min" }
+        {
+          "nom": "Ossature",
+          "contenu": "A-B joué 2 fois à tempo final.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Dynamiques",
+          "contenu": "La palette p-mf-f sur 1 ligne.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -268,8 +398,14 @@
       "tempo_depart": null,
       "paliers_seance": [],
       "erreurs_frequentes": [
-        { "erreur": "Enregistrer à un tempo trop ambitieux", "solution": "Le tempo final est celui où la ligne est PARFAITE : mieux vaut 75 BPM propre que 90 BPM bancal." },
-        { "erreur": "Multiplier les prises sans fin", "solution": "3 prises maximum, garder la meilleure : la perfection n'existe pas, l'expression si." }
+        {
+          "erreur": "Enregistrer à un tempo trop ambitieux",
+          "solution": "Le tempo final est celui où la ligne est PARFAITE : mieux vaut 75 BPM propre que 90 BPM bancal."
+        },
+        {
+          "erreur": "Multiplier les prises sans fin",
+          "solution": "3 prises maximum, garder la meilleure : la perfection n'existe pas, l'expression si."
+        }
       ],
       "criteres_reussite": [
         "Composition enregistrée (8-12 mesures, forme, dynamiques)",
@@ -287,22 +423,65 @@
       "id": "S25-F",
       "titre": "Séance facultative — Consolidation",
       "duree_min": 40,
-      "repartition": { "reprise": "20 min", "repetition_finale": "15 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "20 min",
+        "repetition_finale": "15 min",
+        "notes": "5 min"
+      },
       "objectif": "Atteindre les critères manquants ; répéter la composition finale.",
       "competence": "Consolidation",
       "explication": "Reprise ciblée + 15 min de répétition de la composition finale (elle doit être prête pour le bilan).",
       "position_mains": "Normale.",
-      "echauffement": [ { "nom": "Virtual Insanity", "contenu": "1 tour à 85 BPM.", "duree": "4 min" } ],
+      "echauffement": [
+        {
+          "nom": "Virtual Insanity",
+          "contenu": "1 tour à 85 BPM.",
+          "duree": "4 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 75, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
-        { "nom": "F.2 — Répétition finale", "description": "Jouer la composition finale 5 fois de suite, avec dynamiques.", "tablature": "composition de l'élève", "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "5 fois", "critere_reussite": "5 prises identiques avec dynamiques." }
+        {
+          "nom": "F.1 — Reprise ciblée",
+          "description": "Exercice manquant, 3 blocs.",
+          "tablature": "selon le besoin",
+          "diagramme": null,
+          "tempo_depart": 75,
+          "paliers": [],
+          "repetitions": "3",
+          "critere_reussite": "Critère atteint."
+        },
+        {
+          "nom": "F.2 — Répétition finale",
+          "description": "Jouer la composition finale 5 fois de suite, avec dynamiques.",
+          "tablature": "composition de l'élève",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "5 fois",
+          "critere_reussite": "5 prises identiques avec dynamiques."
+        }
       ],
       "tempo_depart": 75,
-      "paliers_seance": [75, 80],
-      "erreurs_frequentes": [ { "erreur": "Modifier la composition à chaque répétition", "solution": "Figer la version : les idées d'amélioration vont dans une liste pour plus tard." } ],
-      "criteres_reussite": [ "Critères manquants atteints", "Composition prête pour le bilan" ],
+      "paliers_seance": [
+        75,
+        80
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Modifier la composition à chaque répétition",
+          "solution": "Figer la version : les idées d'amélioration vont dans une liste pour plus tard."
+        }
+      ],
+      "criteres_reussite": [
+        "Critères manquants atteints",
+        "Composition prête pour le bilan"
+      ],
       "application": "La composition est verrouillée pour S26.",
-      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Répéter + enregistrer une 2e prise meilleure que la précédente." },
+      "variantes": {
+        "facile": "F.1 seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Répéter + enregistrer une 2e prise meilleure que la précédente."
+      },
       "ressource": null
     }
   ],

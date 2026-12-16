@@ -9,7 +9,11 @@
     "Finaliser et enregistrer la composition n°1 (4 mesures)",
     "Décider, critère par critère : passer à la suite ou consolider"
   ],
-  "competences_semaine": ["Auto-évaluation", "Endurance de base", "Consolidation des fondamentaux"],
+  "competences_semaine": [
+    "Auto-évaluation",
+    "Endurance de base",
+    "Consolidation des fondamentaux"
+  ],
   "morceau": {
     "nom": "Seven Nation Army (reprise) + R1/R3 (compositions)",
     "categorie": "A",
@@ -21,10 +25,26 @@
     "type": "bilan-mensuel",
     "mois": 1,
     "tests": [
-      { "nom": "Test métronome", "protocole": "8 mesures de noires à 75 BPM puis 8 mesures de croches à 80 BPM, corde A à vide, filmé ou enregistré.", "objectif": "Régularité parfaite ; si dérapage, note le tempo réel maîtrisé." },
-      { "nom": "Test oreille", "protocole": "10 paires : grave/aigu (4), montant-descendant-identique (6). Score sur 10.", "objectif": "8/10 minimum." },
-      { "nom": "Test morceau", "protocole": "SNA version normale, 3 passages, meilleur tempo tenu sans fausse note.", "objectif": "70 BPM." },
-      { "nom": "Test lecture", "protocole": "Décoder 4 mesures mixtes (tab + clé de fa) en 5 minutes.", "objectif": "Jouées sans aide au 2e essai." }
+      {
+        "nom": "Test métronome",
+        "protocole": "8 mesures de noires à 75 BPM puis 8 mesures de croches à 80 BPM, corde A à vide, filmé ou enregistré.",
+        "objectif": "Régularité parfaite ; si dérapage, note le tempo réel maîtrisé."
+      },
+      {
+        "nom": "Test oreille",
+        "protocole": "10 paires : grave/aigu (4), montant-descendant-identique (6). Score sur 10.",
+        "objectif": "8/10 minimum."
+      },
+      {
+        "nom": "Test morceau",
+        "protocole": "SNA version normale, 3 passages, meilleur tempo tenu sans fausse note.",
+        "objectif": "70 BPM."
+      },
+      {
+        "nom": "Test lecture",
+        "protocole": "Décoder 4 mesures mixtes (tab + clé de fa) en 5 minutes.",
+        "objectif": "Jouées sans aide au 2e essai."
+      }
     ],
     "regle_progression": "Un critère non atteint devient l'objectif prioritaire de la séance facultative de la semaine suivante. Le programme continue dans tous les cas : la consolidation s'intègre, elle ne bloque pas."
   },
@@ -34,14 +54,27 @@
       "id": "S04-A1",
       "titre": "Test technique et reprise ciblée",
       "duree_min": 50,
-      "repartition": { "echauffement": "10 min", "test_technique": "15 min", "reprise_ciblee": "20 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "10 min",
+        "test_technique": "15 min",
+        "reprise_ciblee": "20 min",
+        "notes": "5 min"
+      },
       "objectif": "Mesurer objectivement la technique du mois : escaliers, alternance, régularité.",
       "competence": "Auto-évaluation technique",
       "explication": "Un bilan n'est pas un examen : c'est une photographie. On mesure, on note le chiffre, on passe à la suite. La seule décision qui compte : que consolider cette semaine. Le test se fait filmé (ou enregistré) pour pouvoir être relu objectivement — la mémoire du musicien est optimiste, la vidéo ne l'est pas.",
       "position_mains": "Vérification complète : pouce main gauche à mi-hauteur, doigts arqués, avant-bras droit posé, poignet main droite neutre.",
       "echauffement": [
-        { "nom": "Tour complet des fondamentaux", "contenu": "Alternance à vide (2 mesures), escalier E 1-4 (1 aller-retour), escalier A 1-4, croisement E↔A (4 mesures). À 65 BPM.", "duree": "8 min" },
-        { "nom": "Croches", "contenu": "Corde A à vide, 4 mesures à 75 BPM.", "duree": "2 min" }
+        {
+          "nom": "Tour complet des fondamentaux",
+          "contenu": "Alternance à vide (2 mesures), escalier E 1-4 (1 aller-retour), escalier A 1-4, croisement E↔A (4 mesures). À 65 BPM.",
+          "duree": "8 min"
+        },
+        {
+          "nom": "Croches",
+          "contenu": "Corde A à vide, 4 mesures à 75 BPM.",
+          "duree": "2 min"
+        }
       ],
       "exercices": [
         {
@@ -60,7 +93,11 @@
           "tablature": "G|------------------|\nD|------------------|\nA|--1-2-3-4-5-6-7---|\nE|------------------|\n   1 2 3 4 1 2 3 4  (puis descente)",
           "diagramme": null,
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "Monter jusqu'au premier échec",
           "critere_reussite": "Tempo consigné (objectif indicatif : 70)."
         },
@@ -76,10 +113,21 @@
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Se décourager face aux chiffres du test", "solution": "Comparer au bilan initial (semaine 1) : la progression se mesure à soi-même, pas aux autres." },
-        { "erreur": "Vouloir tout reprendre d'un coup", "solution": "UN point faible par séance de consolidation. Les autres attendront la séance 4 ou la semaine suivante." }
+        {
+          "erreur": "Se décourager face aux chiffres du test",
+          "solution": "Comparer au bilan initial (semaine 1) : la progression se mesure à soi-même, pas aux autres."
+        },
+        {
+          "erreur": "Vouloir tout reprendre d'un coup",
+          "solution": "UN point faible par séance de consolidation. Les autres attendront la séance 4 ou la semaine suivante."
+        }
       ],
       "criteres_reussite": [
         "Tests technique filmés et chiffres consignés",
@@ -97,14 +145,27 @@
       "id": "S04-A2",
       "titre": "Test morceau et rythme",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "test_morceau": "15 min", "test_rythme": "12 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "test_morceau": "15 min",
+        "test_rythme": "12 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Valider SNA à 70 BPM et la tenue du pouls (noires/croches) ; enregistrer la prise de bilan.",
       "competence": "Régularité, mémorisation de riff",
       "explication": "Le test de morceau vérifie trois choses en une prise : les notes justes, le rythme tenu, la régularité au métronome. On joue le riff en boucle 4 fois de suite — la répétition en boucle est la vraie situation de bassiste (un riff se joue 30 fois dans une chanson).",
       "position_mains": "Version normale (corde A, cases 5-7-10).",
       "echauffement": [
-        { "nom": "SNA lent", "contenu": "Version normale, 3 passages à 60 BPM.", "duree": "5 min" },
-        { "nom": "Croches", "contenu": "Corde A à vide, 4 mesures à 75 BPM.", "duree": "3 min" }
+        {
+          "nom": "SNA lent",
+          "contenu": "Version normale, 3 passages à 60 BPM.",
+          "duree": "5 min"
+        },
+        {
+          "nom": "Croches",
+          "contenu": "Corde A à vide, 4 mesures à 75 BPM.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -113,7 +174,12 @@
           "tablature": "G|--------------------|\nD|--------------------|\nA|--7---7---7-10-7-5--|\nE|--------------------|\n   1 2 3 4 1 2 3 4    (×4 en boucle)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "Jusqu'au premier échec",
           "critere_reussite": "70 BPM en boucle propre (objectif M1)."
         },
@@ -123,7 +189,11 @@
           "tablature": "G|--------|--------|--------|--------|\nD|--------|--------|--------|--------|\nA|--0-0-0-|--0-0-0-|--0-0-0-|--0-0-0-|\nE|--------|--------|--------|--------|\n   1 2 3 4  1 & 2 &  1 2 3 4  1 & 2 &",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75, 80],
+          "paliers": [
+            70,
+            75,
+            80
+          ],
           "repetitions": "2 passages complets",
           "critere_reussite": "8 mesures consécutives sans dérapage à 75 BPM."
         },
@@ -139,10 +209,21 @@
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Fatigue de la main gauche sur la boucle", "solution": "Reposer 30 s entre chaque palier ; la boucle de 4 riffs dure moins de 30 s, la fatigue à ce stade est un problème de tension, pas de force." },
-        { "erreur": "Jouer plus vite en boucle mais moins proprement", "solution": "Le critère est la propreté : un tempo propre à 65 vaut mieux qu'un tempo sale à 75." }
+        {
+          "erreur": "Fatigue de la main gauche sur la boucle",
+          "solution": "Reposer 30 s entre chaque palier ; la boucle de 4 riffs dure moins de 30 s, la fatigue à ce stade est un problème de tension, pas de force."
+        },
+        {
+          "erreur": "Jouer plus vite en boucle mais moins proprement",
+          "solution": "Le critère est la propreté : un tempo propre à 65 vaut mieux qu'un tempo sale à 75."
+        }
       ],
       "criteres_reussite": [
         "SNA 70 BPM en boucle (ou tempo réel consigné)",
@@ -160,14 +241,27 @@
       "id": "S04-A3",
       "titre": "Tests d'oreille et révision théorique",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "test_oreille": "20 min", "revision_theorie": "15 min", "notes": "4 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "test_oreille": "20 min",
+        "revision_theorie": "15 min",
+        "notes": "4 min"
+      },
       "objectif": "Mesurer l'oreille du mois (8/10 attendus) et vérifier les acquis théoriques.",
       "competence": "Écoute : synthèse du mois ; théorie : révision active",
       "explication": "La révision active consiste à expliquer à voix haute, comme à un ami : la logique des cordes (E-A-D-G), le demi-ton (1 case), l'octave (même note plus haut), les valeurs (ronde 4 temps, noire 1 temps, croche 1/2 temps). Si on ne sait pas l'expliquer simplement, on ne l'a pas encore acquis — et c'est exactement ce que le bilan doit révéler.",
       "position_mains": "Libre pour les tests.",
       "echauffement": [
-        { "nom": "Octaves", "contenu": "3 paires d'octaves (E→A, A→D, D→G).", "duree": "3 min" },
-        { "nom": "Carte des notes", "contenu": "Nommer les notes cases 1-5 cordes E et A, à l'aveugle.", "duree": "3 min" }
+        {
+          "nom": "Octaves",
+          "contenu": "3 paires d'octaves (E→A, A→D, D→G).",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Carte des notes",
+          "contenu": "Nommer les notes cases 1-5 cordes E et A, à l'aveugle.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -204,7 +298,10 @@
       "tempo_depart": null,
       "paliers_seance": [],
       "erreurs_frequentes": [
-        { "erreur": "Score d'oreille en baisse par rapport aux semaines précédentes", "solution": "Fatigue d'attention : refaire le test à froid un autre jour ; le score stable dans le temps compte plus que le score du jour." }
+        {
+          "erreur": "Score d'oreille en baisse par rapport aux semaines précédentes",
+          "solution": "Fatigue d'attention : refaire le test à froid un autre jour ; le score stable dans le temps compte plus que le score du jour."
+        }
       ],
       "criteres_reussite": [
         "16/20 au test d'oreille",
@@ -217,20 +314,39 @@
         "normale": "Programme décrit.",
         "difficile": "Ajouter 5 dictées de 3 notes."
       },
-      "ressource": { "titre": "Musicca — Exercices d'oreille (soutien du test)", "auteur": "Musicca", "url": "https://www.musicca.com/fr/exercices-oreille" }
+      "ressource": {
+        "titre": "Musicca — Exercices d'intervalles (entraînement de l'oreille)",
+        "auteur": "Musicca",
+        "url": "https://www.musicca.com/fr/exercices/intervalles",
+        "type": "exercice",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S04-A4",
       "titre": "Composition n°1 : finalisation et présentation",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "finalisation": "22 min", "enregistrement": "12 min", "bilan_mois": "8 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "finalisation": "22 min",
+        "enregistrement": "12 min",
+        "bilan_mois": "8 min"
+      },
       "objectif": "Finaliser une composition de 4 mesures (R1 retouché ou R3 développé), l'enregistrer proprement, et faire le point sur le mois.",
       "competence": "Composition : forme finie ; auto-évaluation globale",
       "explication": "Une composition 'finie' a : un début (le motif), un développement (le motif répété avec une petite variation), une fin (retour au motif ou note de repos). Structure simple en 4 mesures : A-A-B-A (le motif, encore lui, une variante, puis le motif). C'est la première forme musicale de l'élève — la même que des milliers de chansons.",
       "position_mains": "Libre.",
       "echauffement": [
-        { "nom": "SNA", "contenu": "2 passages à 65 BPM.", "duree": "4 min" },
-        { "nom": "R3", "contenu": "Boucle de 4 répétitions.", "duree": "4 min" }
+        {
+          "nom": "SNA",
+          "contenu": "2 passages à 65 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "R3",
+          "contenu": "Boucle de 4 répétitions.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -239,7 +355,11 @@
           "tablature": "Exemple avec R3 (E E G D) :\nG|--------|--------|--------|--------|\nD|--------|--7-----|--7-----|--------|\nA|--5-----|--------|--------|--5-----|\nE|----0-0-|--------|--------|----0-0-|\n   1 2 3 4  1 2 3 4  1 2 3 4  1 2 3 4  (mesure 3 = variante : le D double)",
           "diagramme": "Forme : A (motif) — A (motif) — B (1 note changée) — A (motif). Écrire chaque mesure sur papier.",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "Forme complète × 4",
           "critere_reussite": "Forme A-A-B-A jouée de mémoire, 4 fois."
         },
@@ -265,10 +385,20 @@
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Refaire la composition à zéro pendant la séance", "solution": "La semaine de bilan finalise, elle ne recommence pas : garder le motif existant et n'ajouter que la mesure B." },
-        { "erreur": "Enregistrement répété 10 fois", "solution": "2 prises maximum : l'objectif est le document honnête, pas la prise parfaite." }
+        {
+          "erreur": "Refaire la composition à zéro pendant la séance",
+          "solution": "La semaine de bilan finalise, elle ne recommence pas : garder le motif existant et n'ajouter que la mesure B."
+        },
+        {
+          "erreur": "Enregistrement répété 10 fois",
+          "solution": "2 prises maximum : l'objectif est le document honnête, pas la prise parfaite."
+        }
       ],
       "criteres_reussite": [
         "Composition n°1 enregistrée (forme A-A-B-A)",
@@ -287,22 +417,66 @@
       "id": "S04-F",
       "titre": "Séance facultative — Consolidation de bilan",
       "duree_min": 45,
-      "repartition": { "reprise": "25 min", "ecoute": "15 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "25 min",
+        "ecoute": "15 min",
+        "notes": "5 min"
+      },
       "objectif": "Réparer ce que le bilan a révélé ; écouter sa progression.",
       "competence": "Consolidation, écoute de soi",
       "explication": "Séance décisive du mois : elle transforme les échecs du bilan en objectifs concrets. Méthode : un seul point faible, 25 minutes, tempo réduit, remontée progressive. Puis écoute comparative : bilan initial (S1) vs bilan M1 (S4), en notant 3 différences à l'oreille.",
       "position_mains": "Selon le point faible.",
-      "echauffement": [ { "nom": "Tour des fondamentaux", "contenu": "Alternance + escaliers + croches, 8 min.", "duree": "8 min" } ],
+      "echauffement": [
+        {
+          "nom": "Tour des fondamentaux",
+          "contenu": "Alternance + escaliers + croches, 8 min.",
+          "duree": "8 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Travail du point faible", "description": "Le point faible noté en séance 1, travaillé en 3 blocs progressifs (tempo -10, -5, nominal).", "tablature": "selon le point faible", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3 blocs", "critere_reussite": "Propre au tempo de départ du bloc 3." },
-        { "nom": "F.2 — Écoute comparative", "description": "Écouter enregistrement S1 puis enregistrement S4. Noter 3 différences concrètes (régularité, son, aisance…).", "tablature": null, "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "1 fois", "critere_reussite": "3 différences notées par écrit." }
+        {
+          "nom": "F.1 — Travail du point faible",
+          "description": "Le point faible noté en séance 1, travaillé en 3 blocs progressifs (tempo -10, -5, nominal).",
+          "tablature": "selon le point faible",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [],
+          "repetitions": "3 blocs",
+          "critere_reussite": "Propre au tempo de départ du bloc 3."
+        },
+        {
+          "nom": "F.2 — Écoute comparative",
+          "description": "Écouter enregistrement S1 puis enregistrement S4. Noter 3 différences concrètes (régularité, son, aisance…).",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "1 fois",
+          "critere_reussite": "3 différences notées par écrit."
+        }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
-      "erreurs_frequentes": [ { "erreur": "Ne pas oser écouter ses vieux enregistrements", "solution": "C'est pourtant la meilleure preuve de progression : l'inconfort d'écoute est normal et passe en 30 secondes." } ],
-      "criteres_reussite": [ "Point faible du mois joué proprement", "Écoute comparative commentée" ],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Ne pas oser écouter ses vieux enregistrements",
+          "solution": "C'est pourtant la meilleure preuve de progression : l'inconfort d'écoute est normal et passe en 30 secondes."
+        }
+      ],
+      "criteres_reussite": [
+        "Point faible du mois joué proprement",
+        "Écoute comparative commentée"
+      ],
       "application": "Le point faible travaillé devient le premier exercice d'échauffement du mois 2.",
-      "variantes": { "facile": "Seulement F.1, à 60 BPM.", "normale": "Programme décrit.", "difficile": "Ajouter : rejouer la composition n°1 entièrement de mémoire." },
+      "variantes": {
+        "facile": "Seulement F.1, à 60 BPM.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter : rejouer la composition n°1 entièrement de mémoire."
+      },
       "ressource": null
     }
   ],

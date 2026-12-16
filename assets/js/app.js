@@ -224,7 +224,10 @@
     var meta = [];
     if (ex.tempo_depart) meta.push("Tempo de départ : <strong>" + esc(ex.tempo_depart) + " BPM</strong>");
     if (ex.paliers && ex.paliers.length) {
-      meta.push("Paliers : " + ex.paliers.map(function (p) { return chip(p + " BPM", "accent"); }).join(""));
+      meta.push("Paliers : " + ex.paliers.map(function (p) {
+        return '<button type="button" class="chip accent bpm-play" data-bpm="' + p +
+          '" title="Lancer le métronome à ' + p + ' BPM">▶ ' + p + " BPM</button>";
+      }).join(""));
     }
     if (ex.repetitions) meta.push("Répétitions : <strong>" + esc(ex.repetitions) + "</strong>");
     if (meta.length) html += '<div class="paliers-meta"><p>' + meta.join(" &nbsp;·&nbsp; ") + "</p></div>";
@@ -268,6 +271,8 @@
       '<input type="number" id="tempoInput" min="30" max="220" value="' + (st.tempo || "") + '" placeholder="ex. 75"></div>';
     html += "</div></div>";
 
+    html += renderMetronome();
+
     if (s.objectif) html += '<div class="info-box ok"><div class="box-title">Objectif de la séance</div>' + esc(s.objectif) + "</div>";
     if (s.competence) html += "<p>" + chip("Compétence", "blue") + " " + esc(s.competence) + "</p>";
     if (s.explication) html += "<h2>Explication</h2><p>" + esc(s.explication).split("\n").join("<br>") + "</p>";
@@ -288,7 +293,10 @@
 
     if (s.paliers_seance && s.paliers_seance.length) {
       html += "<h2>Paliers de progression de la séance</h2>";
-      html += '<div class="paliers">' + s.paliers_seance.map(function (p) { return chip(p + " BPM", "accent"); }).join("") + "</div>";
+      html += '<div class="paliers">' + s.paliers_seance.map(function (p) {
+        return '<button type="button" class="chip accent bpm-play" data-bpm="' + p +
+          '" title="Lancer le métronome à ' + p + ' BPM">▶ ' + p + " BPM</button>";
+      }).join("") + "</div>";
     }
 
     if (s.erreurs_frequentes && s.erreurs_frequentes.length) {
@@ -317,10 +325,19 @@
     }
 
     if (s.ressource && s.ressource.url) {
-      html += '<div class="info-box"><div class="box-title">Ressource externe (connexion requise, optionnel)</div>' +
-        '<a href="' + esc(s.ressource.url) + '" target="_blank" rel="noopener">' + esc(s.ressource.titre) + "</a>" +
-        (s.ressource.auteur ? " — " + esc(s.ressource.auteur) : "") + "</div>";
+      var res = s.ressource;
+      var resBody = "<a href='" + esc(res.url) + "' target='_blank' rel='noopener'>" + esc(res.titre) + "</a>" +
+        (res.auteur ? " — " + esc(res.auteur) : "");
+      if (res.type) resBody += " <span class='chip'>" + esc(RES_TYPE[res.type] || res.type) + "</span>";
+      if (res.verifie) resBody += "<div class='res-verifie'>" + esc(res.verifie) + "</div>";
+      if (res.type === "video" && res.video_id) {
+        resBody += renderVideoEmbed(res.video_id, res.titre);
+      }
+      html += '<div class="info-box"><div class="box-title">Ressource externe (connexion requise, optionnel)</div>' + resBody + "</div>";
     }
+
+    html += renderStrudel(s);
+    html += renderRecorder(id);
 
     html += '<label class="field">Mes notes personnelles sur cette séance</label>' +
       '<textarea id="noteInput" placeholder="Ce qui a marché, ce qui bloque, tempo atteint, ressentis…">' + esc(st.note || "") + "</textarea>" +
@@ -511,6 +528,38 @@
     return html;
   }
 
+  var RES_TYPE = { page: "page web", video: "vidéo", outil: "outil en ligne", exercice: "exercice", tablature: "tablature" };
+
+  function renderVideoEmbed(videoId, titre) {
+    var t = titre || "YouTube";
+    return '<div class="video-embed">' +
+      '<button type="button" class="video-thumb" data-video="' + esc(videoId) + '" data-title="' + esc(t) + '"' +
+      ' aria-label="Charger la vidéo : ' + esc(t) + '">' +
+      '<img alt="Aperçu de la vidéo : ' + esc(t) + '" loading="lazy" onerror="this.classList.add(\'missing\')"' +
+      ' src="https://i.ytimg.com/vi/' + esc(videoId) + '/hqdefault.jpg">' +
+      '<span class="video-play">▶</span>' +
+      '<span class="video-thumb-label">Aperçu chargé en ligne — cliquer pour lire la vidéo (youtube-nocookie, aucune requête hors ligne)</span>' +
+      "</button>" +
+      '<div class="video-host"></div></div>';
+  }
+
+  function wireVideoEmbeds(root) {
+    $all(".video-thumb", root).forEach(function (b) {
+      b.addEventListener("click", function () {
+        var host = b.parentElement.querySelector(".video-host");
+        if (!host || host.querySelector("iframe")) return;
+        var iframe = document.createElement("iframe");
+        iframe.width = "560"; iframe.height = "315"; iframe.loading = "lazy";
+        iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(b.getAttribute("data-video"));
+        iframe.title = b.getAttribute("data-title") || "Vidéo YouTube";
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+        iframe.allowFullscreen = true;
+        host.appendChild(iframe);
+        b.classList.add("loaded");
+      });
+    });
+  }
+
   function renderRessources() {
     var html = "<h1>Bibliothèque de ressources</h1>" +
       "<p class='subtitle'>Ressources externes référencées dans les séances. Connexion Internet requise pour les consulter — jamais obligatoires pour suivre la formation.</p>";
@@ -524,7 +573,10 @@
       html += '<div class="card"><h3>' + esc(a) + "</h3>";
       byAuthor[a].forEach(function (r) {
         html += "<p><a href='" + esc(r.url) + "' target='_blank' rel='noopener'>" + esc(r.titre) + "</a>" +
-          " <span class='chip'>semaines " + r.semaines.join(", ") + "</span></p>";
+          " <span class='chip'>" + esc(RES_TYPE[r.type] || r.type || "") + "</span>" +
+          " <span class='chip'>semaines " + r.semaines.join(", ") + "</span>";
+        if (r.verifie) html += "<div class='res-verifie'>" + esc(r.verifie) + "</div>";
+        html += "</p>";
       });
       html += "</div>";
     });
@@ -638,6 +690,422 @@
     });
   }
 
+  /* ---------------- Métronome (Web Audio, hors ligne) ---------------- */
+
+  var metronome = {
+    ctx: null, timer: null, nextTime: 0, beat: 0,
+    bpm: 70, beatsPerBar: 4, running: false,
+    ensureCtx: function () {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) throw new Error("Web Audio non disponible dans ce navigateur");
+      if (!this.ctx) this.ctx = new AC();
+      if (this.ctx.state === "suspended") this.ctx.resume();
+      return this.ctx;
+    },
+    click: function (time, accent) {
+      var ctx = this.ctx;
+      var o = ctx.createOscillator(), g = ctx.createGain();
+      o.frequency.value = accent ? 1600 : 1050;
+      g.gain.setValueAtTime(0.0001, time);
+      g.gain.exponentialRampToValueAtTime(accent ? 0.55 : 0.3, time + 0.002);
+      g.gain.exponentialRampToValueAtTime(0.0001, time + 0.07);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(time); o.stop(time + 0.09);
+      var delay = Math.max(0, (time - ctx.currentTime) * 1000);
+      setTimeout(function () { metronome.pulse(); }, delay);
+    },
+    pulse: function () {
+      var dots = $("#metroDots");
+      if (!dots) return;
+      var children = dots.children;
+      for (var i = 0; i < children.length; i++) {
+        children[i].classList.toggle("on", i === this.beat);
+      }
+    },
+    schedule: function () {
+      var lookahead = 0.12;
+      while (this.nextTime < this.ctx.currentTime + lookahead) {
+        var accent = this.beat === 0;
+        this.click(this.nextTime, accent && this.beatsPerBar > 1);
+        this.beat = (this.beat + 1) % this.beatsPerBar;
+        this.nextTime += 60 / this.bpm;
+      }
+    },
+    start: function () {
+      if (this.running) return;
+      this.ensureCtx();
+      this.beat = 0;
+      this.nextTime = this.ctx.currentTime + 0.08;
+      var self = this;
+      this.timer = setInterval(function () { self.schedule(); }, 25);
+      this.running = true;
+      this.ui();
+    },
+    stop: function () {
+      if (this.timer) clearInterval(this.timer);
+      this.timer = null;
+      this.running = false;
+      this.pulse();
+      this.ui();
+    },
+    toggle: function () {
+      if (this.running) this.stop();
+      else {
+        try { this.start(); }
+        catch (e) { toast("Métronome indisponible : " + e.message); }
+      }
+    },
+    setBpm: function (bpm) {
+      bpm = Math.min(240, Math.max(30, parseInt(bpm, 10) || 70));
+      this.bpm = bpm;
+      this.ui();
+    },
+    tapTimes: [],
+    tap: function () {
+      var now = Date.now();
+      this.tapTimes = this.tapTimes.filter(function (t) { return now - t < 2400; });
+      this.tapTimes.push(now);
+      if (this.tapTimes.length >= 2) {
+        var gaps = [];
+        for (var i = 1; i < this.tapTimes.length; i++) gaps.push(this.tapTimes[i] - this.tapTimes[i - 1]);
+        var avg = gaps.reduce(function (a, b) { return a + b; }, 0) / gaps.length;
+        this.setBpm(Math.round(60000 / avg));
+      }
+    },
+    ui: function () {
+      var play = $("#metroPlay"), bpmNum = $("#metroBpm"), bpmRange = $("#metroRange"),
+        bpmVal = $("#metroBpmVal"), beats = $("#metroBeats"), dots = $("#metroDots");
+      if (play) {
+        play.textContent = this.running ? "⏸ Stop" : "▶ Démarrer";
+        play.classList.toggle("running", this.running);
+      }
+      if (bpmNum) bpmNum.value = this.bpm;
+      if (bpmRange) bpmRange.value = this.bpm;
+      if (bpmVal) bpmVal.textContent = this.bpm;
+      if (beats && !this.running) beats.value = this.beatsPerBar;
+      if (dots) {
+        if (dots.children.length !== this.beatsPerBar) {
+          dots.innerHTML = "";
+          for (var i = 0; i < this.beatsPerBar; i++) {
+            var d = document.createElement("span");
+            d.className = "beat-dot";
+            dots.appendChild(d);
+          }
+        }
+      }
+    }
+  };
+
+  function renderMetronome() {
+    return '<div class="metronome" id="metronomeBox">' +
+      '<div class="box-title">⏱ Métronome intégré (fonctionne hors ligne)</div>' +
+      '<div class="metro-controls">' +
+      '<button type="button" class="btn btn-primary" id="metroPlay">▶ Démarrer</button>' +
+      '<span class="metro-bpm"><strong id="metroBpmVal">70</strong> BPM</span>' +
+      '<button type="button" class="btn btn-small" id="metroMinus" aria-label="Ralentir de 5 BPM">−5</button>' +
+      '<input type="range" id="metroRange" min="30" max="240" step="1" value="70" aria-label="Tempo du métronome">' +
+      '<button type="button" class="btn btn-small" id="metroPlus" aria-label="Accélérer de 5 BPM">+5</button>' +
+      '<input type="number" id="metroBpm" min="30" max="240" value="70" aria-label="Tempo exact">' +
+      '<select id="metroBeats" aria-label="Mesure"><option value="2">2 temps</option><option value="3">3 temps</option><option value="4" selected>4 temps</option></select>' +
+      '<button type="button" class="btn btn-small" id="metroTap">TAP</button>' +
+      '<span id="metroDots" class="metro-dots" aria-hidden="true"></span>' +
+      "</div></div>";
+  }
+
+  function wireMetronome() {
+    var box = $("#metronomeBox");
+    if (!box) return;
+    metronome.ui();
+    $("#metroPlay").addEventListener("click", function () { metronome.toggle(); });
+    $("#metroMinus").addEventListener("click", function () { metronome.setBpm(metronome.bpm - 5); });
+    $("#metroPlus").addEventListener("click", function () { metronome.setBpm(metronome.bpm + 5); });
+    $("#metroRange").addEventListener("input", function () { metronome.setBpm(this.value); });
+    $("#metroBpm").addEventListener("change", function () { metronome.setBpm(this.value); });
+    $("#metroBeats").addEventListener("change", function () {
+      metronome.beatsPerBar = parseInt(this.value, 10);
+      metronome.beat = 0;
+      metronome.ui();
+    });
+    $("#metroTap").addEventListener("click", function () { metronome.tap(); });
+    $all(".bpm-play").forEach(function (b) {
+      b.addEventListener("click", function () {
+        metronome.setBpm(b.getAttribute("data-bpm"));
+        metronome.beatsPerBar = 4;
+        if (!metronome.running) metronome.start();
+        metronome.ui();
+        box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        toast("Métronome lancé à " + metronome.bpm + " BPM");
+      });
+    });
+  }
+
+  /* ---------------- Enregistreur audio (IndexedDB, hors ligne) ---------------- */
+
+  var REC_DB = "formation-basse-recs", REC_STORE = "enregistrements";
+
+  function idbOpen() {
+    return new Promise(function (resolve, reject) {
+      if (!window.indexedDB) return reject(new Error("IndexedDB non disponible"));
+      var req = indexedDB.open(REC_DB, 1);
+      req.onupgradeneeded = function () {
+        var db = req.result;
+        if (!db.objectStoreNames.contains(REC_STORE)) {
+          db.createObjectStore(REC_STORE, { keyPath: "id", autoIncrement: true });
+        }
+      };
+      req.onsuccess = function () { resolve(req.result); };
+      req.onerror = function () { reject(req.error || new Error("IndexedDB indisponible")); };
+    });
+  }
+
+  function idbRun(mode, fn) {
+    return idbOpen().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction(REC_STORE, mode);
+        var out = fn(tx.objectStore(REC_STORE));
+        tx.oncomplete = function () { db.close(); resolve(out && out.result); };
+        tx.onerror = function () { db.close(); reject(tx.error); };
+      });
+    });
+  }
+
+  function idbAdd(rec) { return idbRun("readwrite", function (st) { return st.add(rec); }); }
+  function idbAll() { return idbRun("readonly", function (st) { return st.getAll(); }); }
+  function idbDelete(id) { return idbRun("readwrite", function (st) { return st.delete(id); }); }
+
+  var recorder = { media: null, chunks: [], startedAt: 0, timer: null };
+
+  function recorderSupported() {
+    return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia &&
+      window.MediaRecorder && window.indexedDB);
+  }
+
+  function renderRecorder(seanceId) {
+    var html = '<div class="recorder info-box" id="recorderBox" data-seance="' + esc(seanceId) + '">' +
+      '<div class="box-title">🎙 Enregistreur (stocké localement dans ce navigateur)</div>';
+    if (!recorderSupported()) {
+      html += "<p>Cet enregistrement nécessite un navigateur récent (Chrome, Edge ou Safari) et l'accès au microphone. " +
+        "Ouvrez le site dans Chrome pour enregistrer vos séances.</p>";
+    } else {
+      html += '<div class="rec-controls">' +
+        '<button type="button" class="btn btn-primary" id="recStart">● Enregistrer</button>' +
+        '<span id="recStatus">Prêt. Utilisez-le pour écouter vos progrès et comparer d\'une semaine à l\'autre.</span>' +
+        "</div>";
+    }
+    html += '<div id="recList" class="rec-list"><p class="res-verifie">Chargement des enregistrements…</p></div>';
+    html += "</div>";
+    return html;
+  }
+
+  function refreshRecorderList(seanceId) {
+    var list = $("#recList");
+    if (!list) return;
+    idbAll().then(function (all) {
+      var mine = (all || []).filter(function (r) { return r.seance === seanceId; })
+        .sort(function (a, b) { return b.id - a.id; });
+      if (!mine.length) {
+        list.innerHTML = '<p class="res-verifie">Aucun enregistrement pour cette séance.</p>';
+        return;
+      }
+      list.innerHTML = "";
+      mine.forEach(function (r) {
+        var item = document.createElement("div");
+        item.className = "rec-item";
+        var audio = document.createElement("audio");
+        audio.controls = true;
+        audio.preload = "none";
+        audio.src = URL.createObjectURL(r.blob);
+        var meta = document.createElement("div");
+        meta.className = "rec-meta";
+        meta.textContent = pad2(new Date(r.date).getDate()) + "/" + pad2(new Date(r.date).getMonth() + 1) + "/" +
+          new Date(r.date).getFullYear() + " — " + Math.round(r.duree / 1000) + " s";
+        var dl = document.createElement("button");
+        dl.className = "btn btn-small"; dl.type = "button"; dl.textContent = "⬇ Fichier";
+        dl.addEventListener("click", function () {
+          var a = document.createElement("a");
+          a.href = audio.src;
+          a.download = "basse-" + seanceId + "-" + r.date.slice(0, 10) + ".webm";
+          document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        });
+        var del = document.createElement("button");
+        del.className = "btn btn-small danger"; del.type = "button"; del.textContent = "🗑 Supprimer";
+        del.addEventListener("click", function () {
+          idbDelete(r.id).then(function () { refreshRecorderList(seanceId); toast("Enregistrement supprimé"); })
+            .catch(function (e) { toast("Suppression impossible : " + e.message); });
+        });
+        item.appendChild(audio); item.appendChild(meta); item.appendChild(dl); item.appendChild(del);
+        list.appendChild(item);
+      });
+    }).catch(function (e) {
+      list.innerHTML = '<p class="res-verifie">Enregistrements indisponibles : ' + esc(e.message) + "</p>";
+    });
+  }
+
+  function wireRecorder() {
+    var box = $("#recorderBox");
+    if (!box) return;
+    var seanceId = box.getAttribute("data-seance");
+    var startBtn = $("#recStart");
+    if (startBtn) startBtn.addEventListener("click", function () {
+      if (recorder.media && recorder.media.state === "recording") {
+        recorder.media.stop();
+        return;
+      }
+      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+        var mime = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
+        recorder.media = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
+        recorder.chunks = [];
+        recorder.startedAt = Date.now();
+        recorder.media.ondataavailable = function (e) { if (e.data && e.data.size) recorder.chunks.push(e.data); };
+        recorder.media.onstop = function () {
+          stream.getTracks().forEach(function (t) { t.stop(); });
+          if (recorder.timer) clearInterval(recorder.timer);
+          var duree = Date.now() - recorder.startedAt;
+          var blob = new Blob(recorder.chunks, { type: recorder.media.mimeType || "audio/webm" });
+          idbAdd({ seance: seanceId, blob: blob, date: new Date().toISOString(), duree: duree })
+            .then(function () {
+              toast("Enregistrement sauvegardé ✔");
+              refreshRecorderList(seanceId);
+            })
+            .catch(function (e) { toast("Sauvegarde impossible : " + e.message); });
+          startBtn.textContent = "● Enregistrer";
+          startBtn.classList.remove("recording");
+          $("#recStatus").textContent = "Prêt.";
+        };
+        recorder.media.start();
+        startBtn.textContent = "⏹ Arrêter l'enregistrement";
+        startBtn.classList.add("recording");
+        var sec = 0;
+        $("#recStatus").textContent = "Enregistrement… 0 s";
+        recorder.timer = setInterval(function () {
+          sec++;
+          var s = $("#recStatus");
+          if (s) s.textContent = "Enregistrement… " + sec + " s";
+        }, 1000);
+      }).catch(function (e) {
+        toast("Micro inaccessible : " + (e.message || e.name || "permission refusée"));
+      });
+    });
+    refreshRecorderList(seanceId);
+  }
+
+  /* ---------------- Strudel (accompagnement en ligne, optionnel) ---------------- */
+
+  function renderStrudel(s) {
+    var bpm = (s.paliers_seance && s.paliers_seance[0]) || 70;
+    var code =
+      "// Accompagnement à jouer en même temps que votre exercice\n" +
+      "// Tempo de la séance : " + bpm + " BPM — adaptez les notes ci-dessous\n" +
+      "setcpm(" + bpm + "/4)\n" +
+      'note("<c2 c2 g1 a1>")\n' +
+      '  .s("sawtooth")\n' +
+      "  .clip(0.9)\n" +
+      "  .gain(0.8)";
+    return '<div class="strudel-box info-box">' +
+      '<div class="box-title">🎧 Accompagnement Strudel (en ligne, optionnel)</div>' +
+      "<p>Copiez ce motif dans <a href='https://strudel.cc/' target='_blank' rel='noopener'>strudel.cc</a> : " +
+      "il joue un accompagnement simple que vous suivez à la basse. Modifiez les notes entre guillemets pour " +
+      "l'adapter à l'exercice du jour. Fonctionne uniquement en ligne — la formation reste complète sans lui.</p>" +
+      '<pre class="strudel-code" id="strudelCode">' + esc(code) + "</pre>" +
+      '<p><button type="button" class="btn btn-small" id="strudelCopy">📋 Copier le motif</button> ' +
+      "<a class='btn btn-small' href='https://strudel.cc/' target='_blank' rel='noopener'>Ouvrir strudel.cc ↗</a></p>" +
+      "</div>";
+  }
+
+  function wireStrudel() {
+    var btn = $("#strudelCopy");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var code = $("#strudelCode").textContent;
+      var done = function () { toast("Motif copié — collez-le dans strudel.cc ✔"); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(done, function () { fallbackCopy(code, done); });
+      } else fallbackCopy(code, done);
+    });
+  }
+
+  function fallbackCopy(text, done) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); done(); } catch (e) { toast("Copie impossible : sélectionnez le code manuellement"); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------------- Recherche et filtres ---------------- */
+
+  function seanceSearchText(s, w) {
+    var parts = [s.id, s.titre, s.objectif, s.competence, w.titre, w.theme, (w.morceau && w.morceau.nom) || ""];
+    (s.exercices || []).forEach(function (ex) { parts.push(ex.nom, ex.description); });
+    return parts.join(" ").toLowerCase();
+  }
+
+  function doSearch() {
+    var q = ($("#q").value || "").trim().toLowerCase();
+    var mois = $("#qMois").value;
+    var etat = $("#qEtat").value;
+    var type = $("#qType").value;
+    var out = $("#qResults");
+    var results = [];
+    WEEKS.forEach(function (w) {
+      if (mois && String(w.mois) !== mois) return;
+      w.seances.forEach(function (s) {
+        var isFac = s.id.slice(-2) === "-F";
+        if (type === "obligatoire" && isFac) return;
+        if (type === "facultative" && !isFac) return;
+        var done = isSeanceDone(s.id);
+        if (etat === "faites" && !done) return;
+        if (etat === "a-faire" && done) return;
+        if (q && seanceSearchText(s, w).indexOf(q) < 0) return;
+        results.push({ s: s, w: w, done: done, isFac: isFac });
+      });
+    });
+    var html = "<p class='res-verifie'>" + results.length + " séance" + (results.length === 1 ? "" : "s") + " trouvée" + (results.length === 1 ? "" : "s") + "</p>";
+    results.forEach(function (r) {
+      html += '<div class="card search-hit">' +
+        "<a href='#/seance/" + r.s.id + "'><strong>" + esc(r.s.id) + " — " + esc(r.s.titre) + "</strong></a>" +
+        "<div class='meta'>Semaine " + r.w.semaine + " · " + esc(r.w.titre) + "</div>" +
+        (r.isFac ? chip("Facultative", "blue") : chip("Obligatoire", "accent")) +
+        (r.done ? chip("Réalisée", "green") : "") +
+        "</div>";
+    });
+    out.innerHTML = html;
+  }
+
+  function renderRecherche() {
+    var moisOpts = "";
+    for (var i = 1; i <= 6; i++) moisOpts += "<option value='" + i + "'>Mois " + i + "</option>";
+    return "<h1>Recherche dans la formation</h1>" +
+      "<p class='subtitle'>Retrouvez une séance par mot-clé, par mois, par état ou par type.</p>" +
+      '<div class="card search-form">' +
+      '<input type="search" id="q" placeholder="Ex. : slap, pentatonique, Billie Jean, syncopé…" aria-label="Recherche">' +
+      '<div class="search-filters">' +
+      '<select id="qMois" aria-label="Mois"><option value="">Tous les mois</option>' + moisOpts + "</select>" +
+      '<select id="qEtat" aria-label="État"><option value="">Toutes les séances</option><option value="faites">Réalisées</option><option value="a-faire">À faire</option></select>' +
+      '<select id="qType" aria-label="Type"><option value="">Obligatoires et facultatives</option><option value="obligatoire">Obligatoires</option><option value="facultative">Facultatives</option></select>' +
+      '<button type="button" class="btn btn-small" id="qReset">Réinitialiser</button>' +
+      "</div></div>" +
+      '<div id="qResults"></div>';
+  }
+
+  function wireSearch() {
+    if (!$("#q")) return;
+    var t = null;
+    $("#q").addEventListener("input", function () {
+      if (t) clearTimeout(t);
+      t = setTimeout(doSearch, 120);
+    });
+    ["#qMois", "#qEtat", "#qType"].forEach(function (sel) {
+      $(sel).addEventListener("change", doSearch);
+    });
+    $("#qReset").addEventListener("click", function () {
+      $("#q").value = ""; $("#qMois").value = ""; $("#qEtat").value = ""; $("#qType").value = "";
+      doSearch();
+    });
+    doSearch();
+  }
+
   /* ---------------- Routeur ---------------- */
 
   function route() {
@@ -645,6 +1113,8 @@
     var main = $("#main");
     var html = "";
     var m;
+
+    if (!/^#\/seance\//.test(hash) && metronome.running) metronome.stop();
 
     if (hash === "#/" || hash === "#" || hash === "") {
       html = renderAccueil(); setActiveNav("accueil");
@@ -656,6 +1126,8 @@
       html = renderRessources(); setActiveNav("ressources");
     } else if (hash === "#/reference") {
       html = renderReference(); setActiveNav("reference");
+    } else if (hash === "#/recherche") {
+      html = renderRecherche(); setActiveNav("recherche");
     } else if ((m = hash.match(/^#\/semaine\/(\d+)$/))) {
       html = renderSemaine(parseInt(m[1], 10)); setActiveNav("");
     } else if ((m = hash.match(/^#\/seance\/([A-Z0-9-]+)$/i))) {
@@ -669,10 +1141,15 @@
     window.scrollTo(0, 0);
     wireSeanceEvents();
     wireSemaineEvents();
+    wireMetronome();
+    wireRecorder();
+    wireStrudel();
+    wireSearch();
     wireExportImport("#exportBtn2", "#importBtn2", "#importFile2");
   }
 
   function wireSeanceEvents() {
+    wireVideoEmbeds($("#main"));
     var idMatch = location.hash.match(/^#\/seance\/([A-Z0-9-]+)$/i);
     if (!idMatch) return;
     var id = idMatch[1];

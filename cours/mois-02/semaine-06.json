@@ -9,7 +9,11 @@
     "Comprendre et jouer la noire pointée (1 temps et demi)",
     "Créer une variation rythmique du riff de Billie Jean"
   ],
-  "competences_semaine": ["Rythme : silences synchronisés, pointé", "Oreille : dictée rythmique", "Groove : tenues"],
+  "competences_semaine": [
+    "Rythme : silences synchronisés, pointé",
+    "Oreille : dictée rythmique",
+    "Groove : tenues"
+  ],
   "morceau": {
     "nom": "Michael Jackson — Billie Jean (riff complet, version simplifiée)",
     "categorie": "A",
@@ -24,14 +28,27 @@
       "id": "S06-A1",
       "titre": "Billie Jean (2/2) : rythme réel et silences",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "25 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "exercices": "25 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Jouer le riff de Billie Jean avec son rythme réel (croches et tenues) et des silences synchronisés, en boucle, à 75-80 BPM.",
       "competence": "Groove : tenues, silences, boucle",
       "explication": "La semaine passée a posé les notes en noires ; cette semaine, on donne au riff son rythme réel : la note E est jouée et tenue, puis les notes suivantes arrivent en croches avec des silences précis entre elles. Ce contraste tenue/silence est exactement ce qui fait le 'pouls' du morceau. Règle : le silence se prépare comme une note — on décide AVANT de l'étouffer, jamais au dernier moment.",
       "position_mains": "Version facile (cordes à vide et cases 2-3 de la corde A). Pour étouffer : le doigt main droite qui vient de jouer se repose sur la corde ; la main gauche relâche sa pression sans quitter la corde.",
       "echauffement": [
-        { "nom": "Pentatonique", "contenu": "Aller-retour à 80 BPM.", "duree": "4 min" },
-        { "nom": "Riff en noires", "contenu": "Boucle de 4 tours à 70 BPM (révision S5).", "duree": "4 min" }
+        {
+          "nom": "Pentatonique",
+          "contenu": "Aller-retour à 80 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Riff en noires",
+          "contenu": "Boucle de 4 tours à 70 BPM (révision S5).",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -40,7 +57,12 @@
           "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|----------------|\nE|--0-----0-0-----|--0-----0-0-----|\n   1 2 3 4 1 2 3 4  |1 2 3 4 1 2 3 4  (rythme simplifié : tenue, tenue, 2 croches, silence)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "4 tours de 2 mesures × 3 paliers",
           "critere_reussite": "Rythme stable à 75 BPM, silences nets."
         },
@@ -50,7 +72,13 @@
           "tablature": "G|----------------|----------------|\nD|--------0-0-----|--------0-0-----|\nA|------2-----2---|------2-----2---|\nE|--0-------------|--0-------------|\n   1 2 3 4 1 2 3 4  |1 2 3 4 1 2 3 4  (version pédagogique simplifiée du riff)",
           "diagramme": "Notes : E (E0) — B (A2) — D (D0) — E (E0) — C (A3) — B (A2) — silence — A (A0) — B (A2).",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75, 80],
+          "paliers": [
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
           "repetitions": "Boucle de 4 tours × 3 paliers",
           "critere_reussite": "Boucle propre à 75 BPM cette séance ; 80 BPM en critère de semaine."
         },
@@ -60,17 +88,36 @@
           "tablature": "reprendre 1.2",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75, 80],
+          "paliers": [
+            70,
+            75,
+            80
+          ],
           "repetitions": "3 boucles en écoute focalisée",
           "critere_reussite": "Silences parfaitement secs pendant 2 boucles complètes."
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75, 80],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Les croches du riff deviennent des triolles ou s'accélèrent", "solution": "Compter '1 2 3 4' en insistant sur la division régulière ; pratiquer le motif croches sur corde à vide avant de remettre les notes." },
-        { "erreur": "Silence rempli par une résonance de la note précédente", "solution": "Étouffer AVANT le silence : la main droite se repose sur la corde à la fin de la dernière note sonore." },
-        { "erreur": "Boucle qui se désynchronise du métronome après 2 tours", "solution": "Le riff doit faire exactement 8 temps : compter à voix haute sans exception, même en boucle." }
+        {
+          "erreur": "Les croches du riff deviennent des triolles ou s'accélèrent",
+          "solution": "Compter '1 2 3 4' en insistant sur la division régulière ; pratiquer le motif croches sur corde à vide avant de remettre les notes."
+        },
+        {
+          "erreur": "Silence rempli par une résonance de la note précédente",
+          "solution": "Étouffer AVANT le silence : la main droite se repose sur la corde à la fin de la dernière note sonore."
+        },
+        {
+          "erreur": "Boucle qui se désynchronise du métronome après 2 tours",
+          "solution": "Le riff doit faire exactement 8 temps : compter à voix haute sans exception, même en boucle."
+        }
       ],
       "criteres_reussite": [
         "Boucle de 4 tours du riff à 75 BPM, silences nets (80 en objectif semaine)",
@@ -82,20 +129,40 @@
         "normale": "Programme décrit.",
         "difficile": "Boucle à 80 BPM + jouer les silences en notes fantômes étouffées ('chack') pour garder le pouls."
       },
-      "ressource": { "titre": "Tutoriels Billie Jean (basse) — ressources vérifiées", "auteur": "YouTube", "url": "https://www.youtube.com/watch?v=0heTANdrRr8" }
+      "ressource": {
+        "titre": "Songsterr — Billie Jean (Michael Jackson), tablature de basse",
+        "auteur": "Songsterr (communauté)",
+        "url": "https://www.songsterr.com/a/wsa/michael-jackson-billie-jean-bass-tab-s10586",
+        "type": "tablature",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S06-A2",
       "titre": "Durées pointées et respiration du groove",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "exercices": "20 min",
+        "morceau": "7 min",
+        "enregistrement": "3 min"
+      },
       "objectif": "Maîtriser la noire pointée (1 temps et demi) et le lien tenue-silence dans un groove.",
       "competence": "Rythme : pointé, phrasé",
       "explication": "Le point ajoute la moitié de la durée : une noire pointée dure 1 temps et demi (elle traverse le 'et' du temps suivant). Le pointé est partout dans la pop et le funk : il crée le 'sautillement' entre tenue et mouvement. Lecture rythmique du jour : compter '1 (2) et 3 (4) et' — la parenthèse marque le temps où la note tenue continue de sonner sans nouvelle attaque.",
       "position_mains": "Normale ; attention aux tenues qui traversent les temps (main gauche reste pressée, main droite ne ré-attaque pas).",
       "echauffement": [
-        { "nom": "Riff BJ", "contenu": "2 boucles à 70 BPM.", "duree": "4 min" },
-        { "nom": "Croches", "contenu": "Corde A à vide, 2 mesures à 80 BPM.", "duree": "4 min" }
+        {
+          "nom": "Riff BJ",
+          "contenu": "2 boucles à 70 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Croches",
+          "contenu": "Corde A à vide, 2 mesures à 80 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -104,7 +171,12 @@
           "tablature": "G|--------|\nD|--------|\nA|--------|\nE|--0---0-|\n   1 (2) et 3 (4) et  (noire pointée + croche, alternée)",
           "diagramme": "Durées : ronde = 4 temps ; blanche = 2 ; noire = 1 ; noire pointée = 1,5 ; croche = 0,5.",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "4 mesures × 2 versions",
           "critere_reussite": "Pattern pointé régulier à 70 BPM, sans hésiter sur le 'et'."
         },
@@ -114,7 +186,11 @@
           "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|------3---3-----|----------------|\nE|--3-------3---3-|--3-3-----------|\n   1 (2) et 3 (4) et | 1 & 2 & (3) (4)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "4 passages",
           "critere_reussite": "4 passages sans fausse note ni dérapage rythmique à 65 BPM."
         },
@@ -124,16 +200,31 @@
           "tablature": "G|----------------|\nD|--------0-------|\nA|------2-----2---|\nE|--0-------------|\n   1 (2) 3 4 1 2  (B tenue 1,5 temps)",
           "diagramme": null,
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "Boucle de 4 tours × 2",
           "critere_reussite": "Version pointée jouée en boucle à 70 BPM."
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "La note pointée est recoupée trop tôt", "solution": "Compter le '(2)' à voix haute : tant qu'on compte le temps 2, la note sonne." },
-        { "erreur": "Confusion croche/noire pointée à la lecture", "solution": "Regarder la forme : la noire pointée a un point ; à l'oreille, elle 'traverse' un 'et'." }
+        {
+          "erreur": "La note pointée est recoupée trop tôt",
+          "solution": "Compter le '(2)' à voix haute : tant qu'on compte le temps 2, la note sonne."
+        },
+        {
+          "erreur": "Confusion croche/noire pointée à la lecture",
+          "solution": "Regarder la forme : la noire pointée a un point ; à l'oreille, elle 'traverse' un 'et'."
+        }
       ],
       "criteres_reussite": [
         "Pattern pointé régulier à 70 BPM",
@@ -145,20 +236,39 @@
         "normale": "Programme décrit.",
         "difficile": "Ligne originale jouée à 75 BPM en boucle de 4 tours."
       },
-      "ressource": { "titre": "musictheory.net — Note Duration", "auteur": "Ricci Adams", "url": "https://www.musictheory.net/lessons/11" }
+      "ressource": {
+        "titre": "musictheory.net — Leçon 11 : durée des notes",
+        "auteur": "musictheory.net",
+        "url": "https://www.musictheory.net/lessons/11",
+        "type": "page",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S06-A3",
       "titre": "Dictée rythmique n°1",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "diction": "22 min", "theorie": "12 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "diction": "22 min",
+        "theorie": "12 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Reproduire des rythmes de 1 mesure (noires, croches, silences, pointés) entendus 2 fois : 7/10.",
       "competence": "Oreille : dictée rythmique ; théorie : écriture rythmique",
       "explication": "La dictée rythmique développe l'oreille interne : on entend un rythme, on le reproduit, puis on l'écrit. Méthode en 3 étapes : 1) écouter en tapant le pouls du pied (le tempo ne bouge jamais) ; 2) reproduire en frappant sur ses cuisses (sans la basse : isoler le rythme du manche) ; 3) jouer sur la basse. On n'écrit qu'après avoir pu JOUER le rythme 2 fois de suite.",
       "position_mains": "Frappes sur cuisses pour l'étape 2 ; basse pour l'étape 3.",
       "echauffement": [
-        { "nom": "Pulsation", "contenu": "Métronome 70 : taper 1-2-3-4 au pied, 8 mesures.", "duree": "3 min" },
-        { "nom": "Riff BJ", "contenu": "1 boucle à 70 BPM.", "duree": "3 min" }
+        {
+          "nom": "Pulsation",
+          "contenu": "Métronome 70 : taper 1-2-3-4 au pied, 8 mesures.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Riff BJ",
+          "contenu": "1 boucle à 70 BPM.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -193,10 +303,19 @@
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 75],
+      "paliers_seance": [
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Reproduire le rythme trop vite, sans l'avoir compté", "solution": "Imposer l'étape 'frapper sur les cuisses' : le corps d'abord, la basse ensuite." },
-        { "erreur": "Écriture qui oublie les silences", "solution": "Un temps sans note est noté '·' : chaque temps doit contenir O, — ou ·." }
+        {
+          "erreur": "Reproduire le rythme trop vite, sans l'avoir compté",
+          "solution": "Imposer l'étape 'frapper sur les cuisses' : le corps d'abord, la basse ensuite."
+        },
+        {
+          "erreur": "Écriture qui oublie les silences",
+          "solution": "Un temps sans note est noté '·' : chaque temps doit contenir O, — ou ·."
+        }
       ],
       "criteres_reussite": [
         "7/10 dictées réussies",
@@ -208,20 +327,39 @@
         "normale": "Programme décrit.",
         "difficile": "Dictées de 2 mesures, croches et pointés."
       },
-      "ressource": { "titre": "The Rhythm Trainer (soutien)", "auteur": "The Rhythm Trainer", "url": "https://www.therhythmtrainer.com/" }
+      "ressource": {
+        "titre": "The Rhythm Trainer — entraîneur rythmique en ligne",
+        "auteur": "The Rhythm Trainer",
+        "url": "https://www.therhythmtrainer.com/",
+        "type": "outil",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S06-A4",
       "titre": "Composition : variation rythmique du riff",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "composition": "25 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Créer 2 variations rythmiques du riff de Billie Jean et en choisir une comme 'sa' version.",
       "competence": "Composition : variation sur un support existant",
       "explication": "Les bassistes professionnels ne jouent jamais exactement le même riff 40 fois : ils varient le rythme ou ajoutent une note, en gardant l'identité du riff. Exercice du jour : garder les NOTES du riff, changer le RYTHME de 1 ou 2 notes. Trois recettes simples : 1) tenir plus longtemps une note ; 2) doubler une note en croches ; 3) ajouter un silence qui n'existait pas. Après chaque essai : est-ce que le riff reste reconnaissable ? C'est LE critère d'une bonne variation.",
       "position_mains": "Normale.",
       "echauffement": [
-        { "nom": "Riff BJ", "contenu": "2 boucles à 75 BPM.", "duree": "4 min" },
-        { "nom": "Dictées express", "contenu": "3 dictées d'échauffement (1 mesure).", "duree": "4 min" }
+        {
+          "nom": "Riff BJ",
+          "contenu": "2 boucles à 75 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Dictées express",
+          "contenu": "3 dictées d'échauffement (1 mesure).",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -230,7 +368,10 @@
           "tablature": "G|----------------|----------------|\nD|--------0-------|--------0-------|\nA|------2---------|------2---------|\nE|--0-------------|--0-------------|\n   1 2 3 4 1 2 3 4  |1 2 3 4 1 2 3 4  (D tenue au lieu de D-D en croches)",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75],
+          "paliers": [
+            70,
+            75
+          ],
           "repetitions": "4 tours × 2",
           "critere_reussite": "Variation jouée en boucle, riff toujours reconnaissable."
         },
@@ -240,7 +381,10 @@
           "tablature": "Recette 2 :\nG|----------------|\nD|--------0-------|\nA|------2---3-3---|\nE|--0-------------|\n   1 2 3 4 1 2 3 4\nRecette 3 :\nG|----------------|\nD|--------0-0-----|\nA|------2-----2---|\nE|--0-------------|\n   1 2 3 4 1 2 3 4  (silence ajouté avant A-B)",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75],
+          "paliers": [
+            70,
+            75
+          ],
           "repetitions": "4 tours par recette",
           "critere_reussite": "2 variations jouées proprement, caractères différents entendus."
         },
@@ -250,16 +394,30 @@
           "tablature": "à remplir par l'élève",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75, 80],
+          "paliers": [
+            70,
+            75,
+            80
+          ],
           "repetitions": "Boucle de 4 tours",
           "critere_reussite": "Version personnelle enregistrée, archivée comme 'Variation Billie Jean'."
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 75, 80],
+      "paliers_seance": [
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Variation trop complexe : le riff devient méconnaissable", "solution": "Revenir à UNE seule modification. La retenue est une qualité de bassiste." },
-        { "erreur": "Variation jouée différemment à chaque tour", "solution": "L'écrire, puis la jouer à l'identique : une variation se répète comme un motif." }
+        {
+          "erreur": "Variation trop complexe : le riff devient méconnaissable",
+          "solution": "Revenir à UNE seule modification. La retenue est une qualité de bassiste."
+        },
+        {
+          "erreur": "Variation jouée différemment à chaque tour",
+          "solution": "L'écrire, puis la jouer à l'identique : une variation se répète comme un motif."
+        }
       ],
       "criteres_reussite": [
         "2 variations distinctes jouées",
@@ -277,22 +435,72 @@
       "id": "S06-F",
       "titre": "Séance facultative — Consolidation",
       "duree_min": 40,
-      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "25 min",
+        "ecoute": "10 min",
+        "notes": "5 min"
+      },
       "objectif": "Atteindre 80 BPM sur le riff si le critère n'est pas passé ; consolider les dictées.",
       "competence": "Consolidation",
       "explication": "Reprise ciblée : riff de Billie Jean par paliers de 3 BPM depuis 70, avec pauses de 30 s entre les paliers. Puis dictées supplémentaires.",
       "position_mains": "Normale.",
-      "echauffement": [ { "nom": "Riff lent", "contenu": "2 boucles à 65 BPM.", "duree": "5 min" } ],
+      "echauffement": [
+        {
+          "nom": "Riff lent",
+          "contenu": "2 boucles à 65 BPM.",
+          "duree": "5 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Paliers riff", "description": "70 → 73 → 76 → 79 → 80 BPM, 1 boucle par palier, pause 30 s.", "tablature": "riff BJ", "diagramme": null, "tempo_depart": 70, "paliers": [70, 73, 76, 79, 80], "repetitions": "1 boucle par palier", "critere_reussite": "Boucle propre au palier le plus haut atteint." },
-        { "nom": "F.2 — Dictées bonus", "description": "5 dictées rythmiques supplémentaires.", "tablature": null, "diagramme": null, "tempo_depart": 70, "paliers": [], "repetitions": "5", "critere_reussite": "4/5." }
+        {
+          "nom": "F.1 — Paliers riff",
+          "description": "70 → 73 → 76 → 79 → 80 BPM, 1 boucle par palier, pause 30 s.",
+          "tablature": "riff BJ",
+          "diagramme": null,
+          "tempo_depart": 70,
+          "paliers": [
+            70,
+            73,
+            76,
+            79,
+            80
+          ],
+          "repetitions": "1 boucle par palier",
+          "critere_reussite": "Boucle propre au palier le plus haut atteint."
+        },
+        {
+          "nom": "F.2 — Dictées bonus",
+          "description": "5 dictées rythmiques supplémentaires.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": 70,
+          "paliers": [],
+          "repetitions": "5",
+          "critere_reussite": "4/5."
+        }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 75, 80],
-      "erreurs_frequentes": [ { "erreur": "Sauter directement à 80 BPM", "solution": "Les petits paliers (3 BPM) construisent la fiabilité ; les grands sauts construisent la chance." } ],
-      "criteres_reussite": [ "80 BPM atteint ou tempo record consigné", "Dictées consolidées" ],
+      "paliers_seance": [
+        70,
+        75,
+        80
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Sauter directement à 80 BPM",
+          "solution": "Les petits paliers (3 BPM) construisent la fiabilité ; les grands sauts construisent la chance."
+        }
+      ],
+      "criteres_reussite": [
+        "80 BPM atteint ou tempo record consigné",
+        "Dictées consolidées"
+      ],
       "application": "Mettre à jour le tableau de bord : meilleur tempo du riff, score de dictée.",
-      "variantes": { "facile": "Paliers jusqu'à 75 seulement.", "normale": "Programme décrit.", "difficile": "Riff avec variation personnelle aux mêmes paliers." },
+      "variantes": {
+        "facile": "Paliers jusqu'à 75 seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Riff avec variation personnelle aux mêmes paliers."
+      },
       "ressource": null
     }
   ],

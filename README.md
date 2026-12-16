@@ -12,10 +12,18 @@ Formation complète de basse électrique pour débutant : 26 semaines, 130 séan
 3. Fonctionnalités : navigation par mois/semaine/séance, leçons complètes,
    tablatures, diagrammes du manche, suivi des séances réalisées, tempos
    atteints, notes personnelles, bilans mensuels, tableau de bord, export et
-   import de la progression en JSON.
+   import de la progression en JSON, recherche avec filtres (mois, état, type),
+   métronome intégré (boutons ▶ sur les paliers de BPM), enregistreur audio
+   de séance (stocké dans le navigateur, avec téléchargement en fichier),
+   motif Strudel à copier pour s'accompagner en ligne, et lecteurs vidéo
+   YouTube chargés uniquement au clic (aperçu + aucune requête hors ligne).
 
-La progression est enregistrée dans le navigateur (localStorage). Exporte-la
-régulièrement (bouton ⬇ Exporter) pour la garder en sécurité.
+La progression est enregistrée dans le navigateur (localStorage) et les
+enregistrements audio dans IndexedDB. Exporte ta progression régulièrement
+(bouton ⬇ Exporter) pour la garder en sécurité. Le métronome, l'enregistreur,
+la recherche et tout le contenu pédagogique fonctionnent hors ligne ; seules
+les vidéos et les ressources externes nécessitent une connexion, et jamais
+obligatoirement.
 
 ## Structure
 
@@ -37,6 +45,9 @@ python/
                       data/ressources.json depuis cours/
 tests/
   smoke-test.js       Test de fumée du site (node tests/smoke-test.js)
+  check_ressources.py Contrôle des ressources externes (python3 tests/check_ressources.py)
+docs/
+  registre-ressources.md  Registre des ressources vérifiées (méthode et date)
 ```
 
 ## Régénérer les données du site

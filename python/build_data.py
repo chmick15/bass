@@ -49,6 +49,9 @@ def collect_ressources(weeks):
                         "titre": r.get("titre"),
                         "auteur": r.get("auteur"),
                         "url": r.get("url"),
+                        "type": r.get("type"),
+                        "verifie": r.get("verifie"),
+                        "video_id": r.get("video_id"),
                         "semaines": [w["semaine"]],
                     }
                 else:

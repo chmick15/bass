@@ -9,7 +9,12 @@
     "Distinguer à l'oreille une croche de deux doubles croches (8/10)",
     "Varier les sous-divisions d'un même motif (noires → croches → doubles croches)"
   ],
-  "competences_semaine": ["Rythme : doubles croches moteur", "Endurance", "Oreille : sous-divisions", "Répertoire : Can't Stop"],
+  "competences_semaine": [
+    "Rythme : doubles croches moteur",
+    "Endurance",
+    "Oreille : sous-divisions",
+    "Répertoire : Can't Stop"
+  ],
   "morceau": {
     "nom": "Red Hot Chili Peppers — Can't Stop (riff simplifié)",
     "categorie": "A",
@@ -24,14 +29,28 @@
       "id": "S18-A1",
       "titre": "Le moteur de doubles croches",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "8 min", "exercices": "24 min", "application": "5 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "8 min",
+        "exercices": "24 min",
+        "application": "5 min",
+        "notes": "5 min"
+      },
       "objectif": "Tenir 8 mesures de doubles croches régulières à 80 BPM, avec relâchement et attaque légère.",
       "competence": "Rythme : doubles croches ; endurance motrice",
       "explication": "Les doubles croches continues sont le 'moteur' du funk et du rock moderne : la basse roule comme une machine. Le secret est le même qu'en disco (S11) mais à double division : attaque légère, relâchement entre chaque groupe de 4, et un comptage qui ne s'arrête jamais ('1 e & a 2 e & a'). On travaille par blocs de 2 mesures avec pauses : l'endurance à 80 BPM en doubles croches équivaut à 160 croches par minute — on ne force jamais, on construit.",
       "position_mains": "Main droite : attaque légère, alternance i-m stricte (i sur '1' et '&', m sur 'e' et 'a'), paume près du chevalet. Main gauche : pression minimale, doigts qui se relâchent entre les notes.",
       "echauffement": [
-        { "nom": "Croches", "contenu": "4 mesures à 100 BPM, corde A à vide.", "duree": "4 min" },
-        { "nom": "Doubles croches lentes", "contenu": "4 mesures à 60 BPM, compter '1 e & a' à voix haute.", "duree": "4 min" }
+        {
+          "nom": "Croches",
+          "contenu": "4 mesures à 100 BPM, corde A à vide.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Doubles croches lentes",
+          "contenu": "4 mesures à 60 BPM, compter '1 e & a' à voix haute.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -40,7 +59,11 @@
           "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--0-0-0-0-0-0-0-|--0-0-0-0-0-0-0-|\nE|----------------|----------------|\n   1 e & a 2 e & a 3 e & a 4 e & a  ×2 mesures",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75, 80],
+          "paliers": [
+            70,
+            75,
+            80
+          ],
           "repetitions": "6 blocs par palier",
           "critere_reussite": "6 blocs propres à 80 BPM (critère semaine)."
         },
@@ -50,7 +73,12 @@
           "tablature": "G|----------------|\nD|----------------|\nA|--------0-0-0-0-|\nE|--0-----0-------|\n   1 (2) 3 e & a 4 e & a  (temps 1 : noire ; temps 2 : croches ; temps 3-4 : doubles croches — ajuster le schéma selon le pattern)",
           "diagramme": "Sous-divisions : noire (1 note), croches (2), doubles croches (4). Le pouls (le temps) reste identique.",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "8 mesures × 3",
           "critere_reussite": "8 mesures sans dérapage au changement de division, à 75 BPM."
         },
@@ -60,17 +88,33 @@
           "tablature": "pattern de 1.1 × 4",
           "diagramme": null,
           "tempo_depart": 75,
-          "paliers": [75, 80],
+          "paliers": [
+            75,
+            80
+          ],
           "repetitions": "2 passages",
           "critere_reussite": "8 mesures régulières à 80 BPM."
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 75, 80],
+      "paliers_seance": [
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Fatigue rapide de la main droite", "solution": "Réduire le volume de 30 % : l'endurance en doubles croches exige une attaque légère. Pauses de 15 s entre les blocs." },
-        { "erreur": "Groupes de 4 inégaux (le 'a' plus faible)", "solution": "Compter '1 e & a' TRÈS fort à voix haute pendant 2 mesures, puis jouer : le défaut est presque toujours compté, pas joué." },
-        { "erreur": "Main gauche crispée sur les notes répétées", "solution": "Alterner pression/relâchement toutes les 4 notes (même répétée, la note se 'respire')." }
+        {
+          "erreur": "Fatigue rapide de la main droite",
+          "solution": "Réduire le volume de 30 % : l'endurance en doubles croches exige une attaque légère. Pauses de 15 s entre les blocs."
+        },
+        {
+          "erreur": "Groupes de 4 inégaux (le 'a' plus faible)",
+          "solution": "Compter '1 e & a' TRÈS fort à voix haute pendant 2 mesures, puis jouer : le défaut est presque toujours compté, pas joué."
+        },
+        {
+          "erreur": "Main gauche crispée sur les notes répétées",
+          "solution": "Alterner pression/relâchement toutes les 4 notes (même répétée, la note se 'respire')."
+        }
       ],
       "criteres_reussite": [
         "6 blocs propres à 80 BPM",
@@ -82,20 +126,40 @@
         "normale": "Programme décrit.",
         "difficile": "8 mesures à 85 BPM, avec accents sur les temps 1 et 3."
       },
-      "ressource": { "titre": "TalkingBass — Chromatic Technique Building Exercises (endurance)", "auteur": "Mark J Smith", "url": "https://www.talkingbass.net/bass-technique-chromatic-exercises/" }
+      "ressource": {
+        "titre": "TalkingBass — Exercices chromatiques de technique",
+        "auteur": "Mark J Smith (TalkingBass)",
+        "url": "https://www.talkingbass.net/bass-technique-chromatic-exercises/",
+        "type": "page",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S18-A2",
       "titre": "Can't Stop : le riff moteur",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "exercices": "20 min",
+        "morceau": "7 min",
+        "enregistrement": "3 min"
+      },
       "objectif": "Jouer le riff simplifié de Can't Stop à 80 BPM, en boucle, avec un moteur régulier.",
       "competence": "Répertoire : riff moteur ; endurance",
       "explication": "Can't Stop est un morceau-moteur : le riff roule en doubles croches presque sans arrêt. La version pédagogique simplifie le motif mais garde la sensation : un motif court répété, avec une respiration tous les 4 temps. La clé : NE PAS SE PRECIPITER. Le tempo 80 semble accessible, mais en boucle continue c'est l'endurance qui parle — exactement ce que la séance 1 a préparé.",
       "position_mains": "Motif pédagogique sur la corde A : cases 0-2-3, doigts index-majeur-annulaire, en doubles croches groupées.",
       "echauffement": [
-        { "nom": "Doubles croches", "contenu": "Exercice 1.1 à 75 BPM, 1 tour.", "duree": "4 min" },
-        { "nom": "Motif du riff", "contenu": "Jouer 0-2-3 en doubles croches, 8 fois, lentement.", "duree": "4 min" }
+        {
+          "nom": "Doubles croches",
+          "contenu": "Exercice 1.1 à 75 BPM, 1 tour.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Motif du riff",
+          "contenu": "Jouer 0-2-3 en doubles croches, 8 fois, lentement.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -104,7 +168,12 @@
           "tablature": "G|----------------|\nD|----------------|\nA|--0-0-2-3-------|\nE|----------------|\n   1 e & a 2 e & a  (motif en doubles croches puis tenue)",
           "diagramme": "Motif pédagogique inspiré du riff : A-A-C-D (cases 0-0-2-3 de la corde A).",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75],
+          "paliers": [
+            60,
+            65,
+            70,
+            75
+          ],
           "repetitions": "8 répétitions × 3",
           "critere_reussite": "8 répétitions régulières à 75 BPM."
         },
@@ -114,7 +183,11 @@
           "tablature": "motif × 4 en boucle",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75, 80],
+          "paliers": [
+            70,
+            75,
+            80
+          ],
           "repetitions": "Boucle de 4 × 3",
           "critere_reussite": "Boucle propre à 80 BPM (critère semaine)."
         },
@@ -130,10 +203,22 @@
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75, 80],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Le motif se précipite à chaque boucle", "solution": "Marquer le temps 1 de chaque boucle (accent léger) et compter les temps à voix haute." },
-        { "erreur": "Notes étouffées sur les doubles croches fretted", "solution": "Reprendre le motif à 60 BPM en vérifiant chaque note ; l'arc des doigts doit rester parfait sous la vitesse." }
+        {
+          "erreur": "Le motif se précipite à chaque boucle",
+          "solution": "Marquer le temps 1 de chaque boucle (accent léger) et compter les temps à voix haute."
+        },
+        {
+          "erreur": "Notes étouffées sur les doubles croches fretted",
+          "solution": "Reprendre le motif à 60 BPM en vérifiant chaque note ; l'arc des doigts doit rester parfait sous la vitesse."
+        }
       ],
       "criteres_reussite": [
         "Motif isolé à 75 BPM",
@@ -145,20 +230,39 @@
         "normale": "Programme décrit.",
         "difficile": "Boucle à 85 BPM + respiration tous les 2 motifs (silence d'un temps)."
       },
-      "ressource": { "titre": "Songsterr — Can't Stop (basse, consultation gratuite)", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+      "ressource": {
+        "titre": "Songsterr — Can't Stop (Red Hot Chili Peppers), tablature de basse",
+        "auteur": "Songsterr (communauté)",
+        "url": "https://www.songsterr.com/a/wsa/red-hot-chili-peppers-cant-stop-bass-tab-s12",
+        "type": "tablature",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S18-A3",
       "titre": "Oreille : sous-divisions + théorie de notation",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "oreille": "20 min", "theorie": "14 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "oreille": "20 min",
+        "theorie": "14 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Distinguer croches et doubles croches à l'oreille (8/10) ; lire et écrire la notation des doubles croches.",
       "competence": "Oreille : sous-divisions ; théorie : notation",
       "explication": "À l'oreille, la différence croches/doubles croches = la densité : 2 notes par temps contre 4. L'exercice : entendre un temps de division et dire laquelle (1, 2 ou 4 notes). Théorie : la double croche a 2 crochets (ou 2 barres de liaison) ; 4 doubles croches se regroupent sous une double barre. Lecture du jour : décoder une ligne qui mélange croches et doubles croches, puis l'écrire à partir de la dictée rythmique.",
       "position_mains": "Normale.",
       "echauffement": [
-        { "nom": "Can't Stop", "contenu": "1 boucle à 75 BPM.", "duree": "3 min" },
-        { "nom": "Sous-divisions", "contenu": "Exercice 1.2 à 70 BPM.", "duree": "3 min" }
+        {
+          "nom": "Can't Stop",
+          "contenu": "1 boucle à 75 BPM.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Sous-divisions",
+          "contenu": "Exercice 1.2 à 70 BPM.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -177,7 +281,11 @@
           "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|--------5-5-5-5-|----5---5-5-----|\nE|--3-3-3-3-------|--3-3-------3-3-|\n   1 & 2 e & a 3 & | 1 & (2) & a 3 &  (lecture mixte croches/doubles croches)",
           "diagramme": "Notation : double croche = 2 crochets ; groupe de 4 = double barre de liaison. Comptage : 1 e & a.",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "3 passages",
           "critere_reussite": "Ligne jouée sans erreur de lecture à 65 BPM."
         },
@@ -195,8 +303,14 @@
       "tempo_depart": null,
       "paliers_seance": [],
       "erreurs_frequentes": [
-        { "erreur": "Confusion croches/doubles croches à l'écoute", "solution": "Chanter les 2 divisions dos à dos ('ta-ta' vs 'ta-ta-ta-ta') sur le même tempo, 10 fois." },
-        { "erreur": "Lecture : oublier le comptage des 4", "solution": "Écrire le comptage sous la ligne AVANT de jouer, les 3 premiers passages." }
+        {
+          "erreur": "Confusion croches/doubles croches à l'écoute",
+          "solution": "Chanter les 2 divisions dos à dos ('ta-ta' vs 'ta-ta-ta-ta') sur le même tempo, 10 fois."
+        },
+        {
+          "erreur": "Lecture : oublier le comptage des 4",
+          "solution": "Écrire le comptage sous la ligne AVANT de jouer, les 3 premiers passages."
+        }
       ],
       "criteres_reussite": [
         "8/10 sous-divisions reconnues",
@@ -208,21 +322,33 @@
         "facile": "Test sur noires/croches/doubles croches, 12 essais.",
         "normale": "Programme décrit.",
         "difficile": "Dictées de 2 mesures avec syncopes et doubles croches."
-      },
-      "ressource": { "titre": "musictheory.net — Note Duration (révision)", "auteur": "Ricci Adams", "url": "https://www.musictheory.net/lessons/11" }
+      }
     },
     {
       "id": "S18-A4",
       "titre": "Composition : varier les sous-divisions",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "composition": "25 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Composer une ligne de 4 mesures où un même motif apparaît en 3 sous-divisions différentes, et l'enregistrer.",
       "competence": "Composition : variation par sous-division",
       "explication": "Le procédé du jour : prendre UN motif (par exemple A-A-C-D) et le jouer en noires (mesure 1), en croches (mesure 2), en doubles croches (mesure 3), puis combiné (mesure 4). Le même motif devient 3 caractères différents : posé, dansant, moteur. C'est exactement ce que font les bassistes dans un morceau : le même matériau, des énergies différentes. Contrainte : le motif doit rester reconnaissable à chaque sous-division.",
       "position_mains": "Normale.",
       "echauffement": [
-        { "nom": "Sous-divisions", "contenu": "Exercice 1.2 à 75 BPM.", "duree": "4 min" },
-        { "nom": "Can't Stop", "contenu": "1 boucle à 80 BPM.", "duree": "4 min" }
+        {
+          "nom": "Sous-divisions",
+          "contenu": "Exercice 1.2 à 75 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Can't Stop",
+          "contenu": "1 boucle à 80 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -231,7 +357,11 @@
           "tablature": "G|--------|----------------|----------------|--------|\nD|--------|----------------|----------------|--------|\nA|----0-2-|--0-0-2-3-0-0-2-|--0-0-2-3-0-0-2-|----0---|\nE|--------|----------------|----------------|--------|\n   1 2 3 4  | 1 & 2 & 3 & 4 & | 1 e & a ... | 1 2 3 4  (noires | croches | doubles croches | tenue)",
           "diagramme": null,
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "4 tours × 2",
           "critere_reussite": "Modèle joué aux 3 sous-divisions sans dérapage à 70 BPM."
         },
@@ -241,7 +371,11 @@
           "tablature": "à composer par l'élève",
           "diagramme": "Contraintes : même motif aux 3 sous-divisions ; m4 finit sur la fondamentale ; écriture complète avant de jouer.",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "Boucle × 4",
           "critere_reussite": "Composition jouée 4 fois à l'identique."
         },
@@ -257,10 +391,21 @@
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Le motif se déforme en changeant de sous-division", "solution": "Écrire les 3 versions mesure par mesure et les comparer : mêmes notes, même ordre, seul le rythme change." },
-        { "erreur": "Version en doubles croches trop difficile", "solution": "Commencer par un motif de 3 notes ; la 4e version peut rester en croches." }
+        {
+          "erreur": "Le motif se déforme en changeant de sous-division",
+          "solution": "Écrire les 3 versions mesure par mesure et les comparer : mêmes notes, même ordre, seul le rythme change."
+        },
+        {
+          "erreur": "Version en doubles croches trop difficile",
+          "solution": "Commencer par un motif de 3 notes ; la 4e version peut rester en croches."
+        }
       ],
       "criteres_reussite": [
         "Modèle 3 sous-divisions à 70 BPM",
@@ -278,22 +423,66 @@
       "id": "S18-F",
       "titre": "Séance facultative — Consolidation",
       "duree_min": 40,
-      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "25 min",
+        "ecoute": "10 min",
+        "notes": "5 min"
+      },
       "objectif": "Atteindre les critères manquants ; consolider le moteur.",
       "competence": "Consolidation",
       "explication": "Reprise ciblée + blocs d'endurance supplémentaires. Entretien d'un morceau en rotation.",
       "position_mains": "Normale.",
-      "echauffement": [ { "nom": "Doubles croches douces", "contenu": "4 mesures à 65 BPM.", "duree": "4 min" } ],
+      "echauffement": [
+        {
+          "nom": "Doubles croches douces",
+          "contenu": "4 mesures à 65 BPM.",
+          "duree": "4 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 65, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
-        { "nom": "F.2 — Entretien répertoire", "description": "Rejouer 1 morceau en rotation, en boucle 2 min.", "tablature": "morceau au choix", "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "2 min", "critere_reussite": "Tempo cible tenu." }
+        {
+          "nom": "F.1 — Reprise ciblée",
+          "description": "Exercice manquant, 3 blocs.",
+          "tablature": "selon le besoin",
+          "diagramme": null,
+          "tempo_depart": 65,
+          "paliers": [],
+          "repetitions": "3",
+          "critere_reussite": "Critère atteint."
+        },
+        {
+          "nom": "F.2 — Entretien répertoire",
+          "description": "Rejouer 1 morceau en rotation, en boucle 2 min.",
+          "tablature": "morceau au choix",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 min",
+          "critere_reussite": "Tempo cible tenu."
+        }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75],
-      "erreurs_frequentes": [ { "erreur": "Pousser l'endurance par la force", "solution": "La légèreté d'attaque est le seul chemin durable : réduire le volume si la fatigue arrive." } ],
-      "criteres_reussite": [ "Critères manquants atteints", "1 morceau entretenu" ],
+      "paliers_seance": [
+        65,
+        70,
+        75
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Pousser l'endurance par la force",
+          "solution": "La légèreté d'attaque est le seul chemin durable : réduire le volume si la fatigue arrive."
+        }
+      ],
+      "criteres_reussite": [
+        "Critères manquants atteints",
+        "1 morceau entretenu"
+      ],
       "application": "Consigner le meilleur tempo du moteur.",
-      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Blocs à 85 BPM." },
+      "variantes": {
+        "facile": "F.1 seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Blocs à 85 BPM."
+      },
       "ressource": null
     }
   ],

@@ -9,7 +9,12 @@
     "Jouer le motif octave slap (thumb + pop) à 60 BPM, sans tension",
     "Transcrire à l'oreille un riff simple de 4 notes"
   ],
-  "competences_semaine": ["Théorie : chromatisme", "Rythme : doubles croches", "Slap : pop + octave", "Oreille : transcription"],
+  "competences_semaine": [
+    "Théorie : chromatisme",
+    "Rythme : doubles croches",
+    "Slap : pop + octave",
+    "Oreille : transcription"
+  ],
   "morceau": {
     "nom": "Stevie Wonder — Superstition (extrait, doubles croches)",
     "categorie": "B",
@@ -24,14 +29,28 @@
       "id": "S16-A1",
       "titre": "Le chromatisme : la note qui tire",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "10 min", "exercices": "22 min", "application": "5 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "10 min",
+        "exercices": "22 min",
+        "application": "5 min",
+        "notes": "5 min"
+      },
       "objectif": "Comprendre et utiliser les notes d'approche chromatiques (demi-ton en dessous ou au-dessus de la note cible).",
       "competence": "Théorie appliquée : chromatisme, approches",
       "explication": "Une note d'approche est une note jouée juste avant une note cible, à un demi-ton en dessous ou au-dessus : elle 'tire' l'oreille vers la cible. C'est le secret des lignes qui 'swiguent' : elles ne vont pas toujours droit au but, elles font un petit détour expressif. Trois types : l'approche inférieure (demi-ton dessous), l'approche supérieure (demi-ton dessus), et la double approche (dessous-dessus). Sur le manche, c'est simple : la case voisine de la cible.",
       "position_mains": "Normale ; la note d'approche se joue légèrement plus douce que la cible (elle est un moyen, pas un but).",
       "echauffement": [
-        { "nom": "Grilles révision", "contenu": "i-VII-IV (Am-G-D-A), 2 tours à 80 BPM.", "duree": "4 min" },
-        { "nom": "EBYT", "contenu": "Ligne respirée, 1 tour à 80 BPM.", "duree": "4 min" }
+        {
+          "nom": "Grilles révision",
+          "contenu": "i-VII-IV (Am-G-D-A), 2 tours à 80 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "EBYT",
+          "contenu": "Ligne respirée, 1 tour à 80 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -40,7 +59,11 @@
           "tablature": "G|--------|--------|--------|\nD|--------|--------|--------|\nA|--------|--------|--------|\nE|--6-7-0-|--4-5-0-|--1-2-0-|\n   1 2 3 4  (Bb→B→E | Ab→A→E | Db→D→E)",
           "diagramme": "Approche inférieure : cible - 1 case. Ex. : cible B (E7), approche Bb (E6).",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "4 fois × 3 paires",
           "critere_reussite": "La cible 'tombe' avec un effet d'arrivée audible, à 70 BPM."
         },
@@ -50,7 +73,11 @@
           "tablature": "G|--------|--------|\nD|--------|--------|\nA|--------|--------|\nE|--8-7-0-|--6-5-0-|\n   1 2 3 4  (C→B→E | Bb→A→E)",
           "diagramme": "Approche supérieure : cible + 1 case. Ex. : cible B (E7), approche C (E8).",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70],
+          "paliers": [
+            60,
+            65,
+            70
+          ],
           "repetitions": "4 fois × 2 paires",
           "critere_reussite": "Idem 1.1."
         },
@@ -60,16 +87,31 @@
           "tablature": "G|----------------|----------------|----------------|----------------|\nD|--------0-------|----------------|----------------|----------------|\nA|--------------0-|----------------|--0-------------|--------2-------|\nE|--0-------------|----2-1-2-------|--------0-------|--0-------------|\n   1 2 3 4 1 2 3 4  (approche Fa→Fa# avant la mesure de Fa#m... ajuster : approche Sol#→A en fin de m4)",
           "diagramme": "Principe : la note d'approche se joue sur le dernier temps (ou 'et') de la mesure, juste avant le changement d'accord.",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "4 tours × 2",
           "critere_reussite": "Version enrichie jouée sans déraper à 75 BPM."
         }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70, 75],
+      "paliers_seance": [
+        60,
+        65,
+        70,
+        75
+      ],
       "erreurs_frequentes": [
-        { "erreur": "La note d'approche sonne 'fausse' et inquiétante", "solution": "C'est son rôle ! Mais elle doit être courte et douce : la jouer 20 % plus faible que la cible." },
-        { "erreur": "Approche jouée sur le mauvais temps (elle arrive trop tôt)", "solution": "L'approche se place sur le dernier temps ou 'et' avant la cible : compter à voix haute." }
+        {
+          "erreur": "La note d'approche sonne 'fausse' et inquiétante",
+          "solution": "C'est son rôle ! Mais elle doit être courte et douce : la jouer 20 % plus faible que la cible."
+        },
+        {
+          "erreur": "Approche jouée sur le mauvais temps (elle arrive trop tôt)",
+          "solution": "L'approche se place sur le dernier temps ou 'et' avant la cible : compter à voix haute."
+        }
       ],
       "criteres_reussite": [
         "3 paires d'approches maîtrisées à 70 BPM",
@@ -81,20 +123,40 @@
         "normale": "Programme décrit.",
         "difficile": "Double approche (dessous-dessus : Bb-B-Bb-B) sur 2 temps, à 70 BPM."
       },
-      "ressource": { "titre": "TalkingBass — Create Killer Chromatic Bass Fills Like A Pro!", "auteur": "Mark J Smith", "url": "https://www.talkingbass.net/create-killer-chromatic-bass-fills-like-pro/" }
+      "ressource": {
+        "titre": "TalkingBass — Créer des fills chromatiques de basse",
+        "auteur": "Mark J Smith (TalkingBass)",
+        "url": "https://www.talkingbass.net/create-killer-chromatic-bass-fills-like-pro/",
+        "type": "page",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S16-A2",
       "titre": "Doubles croches : le motif de 4",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "exercices": "20 min",
+        "morceau": "7 min",
+        "enregistrement": "3 min"
+      },
       "objectif": "Jouer un motif de doubles croches (4 notes par temps) à 60 BPM, puis appliquer le rythme au riff de Superstition.",
       "competence": "Rythme : doubles croches ; répertoire",
       "explication": "La double croche divise le temps en 4 : '1 e & a'. Le comptage devient syllabique : 1-e-et-a. Premier contact : jouer 4 notes par temps, sur UNE note, à 60 BPM — c'est lent mais exigeant : chaque note doit être égale. Le riff de Superstition vit sur ces groupes de 4, déplacés et syncopés. On commence par le RYTHME sur une note (comme pour Billie Jean en S6), puis on ajoute les notes du motif (transposé en Mi : E-G-A-Bb, la gamme blues).",
       "position_mains": "Normale. Pour les doubles croches, l'alternance i-m continue (i sur '1' et '&', m sur 'e' et 'a').",
       "echauffement": [
-        { "nom": "Croches", "contenu": "Corde A à vide, 4 mesures à 90 BPM.", "duree": "4 min" },
-        { "nom": "Approches", "contenu": "Exercice 1.1 à 70 BPM.", "duree": "4 min" }
+        {
+          "nom": "Croches",
+          "contenu": "Corde A à vide, 4 mesures à 90 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Approches",
+          "contenu": "Exercice 1.1 à 70 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -103,7 +165,11 @@
           "tablature": "G|--------|--------|\nD|--------|--------|\nA|--0-0-0-|--------|\nE|--------|--------|\n   1 e & a 2 e & a  (temps 1 : doubles croches ; temps 2 : silence)",
           "diagramme": "Comptage : 1 e & a 2 e & a 3 e & a 4 e & a — chaque syllabe tombe sur une division égale du temps.",
           "tempo_depart": 55,
-          "paliers": [55, 60, 65],
+          "paliers": [
+            55,
+            60,
+            65
+          ],
           "repetitions": "8 mesures × 3 paliers",
           "critere_reussite": "Groupes de 4 égaux à 60 BPM."
         },
@@ -113,7 +179,11 @@
           "tablature": "Rythme sur E :\nG|----------------|\nD|----------------|\nA|----------------|\nE|--0-0---0-------|\n   1 e & a 2 e & a  (E-E doubles croches, E croche, tenue)\nPuis avec les notes :\nG|----------------|\nD|----------------|\nA|--------0-2-----|\nE|--0-0-3---------|\n   1 e & a 2 e & a  (E-E-G-A, transposition pédagogique du motif)",
           "diagramme": "Motif pédagogique (transposé en Mi, gamme blues) : E-E-G-A, rythme 2 doubles croches + 2 croches. L'original (en Mib) sera croisé avec les ressources.",
           "tempo_depart": 55,
-          "paliers": [55, 60, 65],
+          "paliers": [
+            55,
+            60,
+            65
+          ],
           "repetitions": "Boucle de 2 mesures × 4",
           "critere_reussite": "Motif rythmé propre à 60 BPM."
         },
@@ -129,10 +199,20 @@
         }
       ],
       "tempo_depart": 55,
-      "paliers_seance": [55, 60, 65],
+      "paliers_seance": [
+        55,
+        60,
+        65
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Les 4 doubles croches ne sont pas égales (2+2 resserrées)", "solution": "Compter à voix haute '1 e & a' en exagérant ; ralentir à 50 BPM jusqu'à l'égalité." },
-        { "erreur": "Main droite en panique (le pouce veut participer)", "solution": "L'alternance i-m suffit : i-e-m-a... non : i sur 1 et &, m sur e et a. Vérifier avec des notes très douces." }
+        {
+          "erreur": "Les 4 doubles croches ne sont pas égales (2+2 resserrées)",
+          "solution": "Compter à voix haute '1 e & a' en exagérant ; ralentir à 50 BPM jusqu'à l'égalité."
+        },
+        {
+          "erreur": "Main droite en panique (le pouce veut participer)",
+          "solution": "L'alternance i-m suffit : i-e-m-a... non : i sur 1 et &, m sur e et a. Vérifier avec des notes très douces."
+        }
       ],
       "criteres_reussite": [
         "Groupes de doubles croches égaux à 60 BPM",
@@ -144,20 +224,39 @@
         "normale": "Programme décrit.",
         "difficile": "Motif complet en boucle à 65 BPM + note d'approche Bb→B en fin de mesure."
       },
-      "ressource": { "titre": "Songsterr — Superstition (basse, consultation gratuite)", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+      "ressource": {
+        "titre": "Songsterr — Superstition (Stevie Wonder), tablature de basse",
+        "auteur": "Songsterr (communauté)",
+        "url": "https://www.songsterr.com/a/wsa/stevie-wonder-superstition-bass-tab-s29553",
+        "type": "tablature",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S16-A3",
       "titre": "Pop slap + transcription d'oreille",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "slap": "18 min", "transcription": "16 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "slap": "18 min",
+        "transcription": "16 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Apprendre la pop isolée (cordes D et G) et le motif octave slap lent ; transcrire un riff de 4 notes à l'oreille.",
       "competence": "Slap : pop, motif octave ; oreille : transcription",
       "explication": "La pop : l'index (ou le majeur) accroche la corde par en dessous et la RELÂCHE pour qu'elle claque contre le manche — comme un élastique qu'on tire et lâche. On la travaille isolée sur les cordes D et G, très lentement, en vérifiant l'absence de tension (règle permanente du slap). Le motif octave : thumb sur la fondamentale, pop sur son octave — le pattern funk par excellence. Transcription : un riff de 4 notes entendu 4 fois, à retrouver sur le manche avec la méthode des directions et des écarts.",
       "position_mains": "Pop : l'index se glisse SOUS la corde (entre corde G et corde D), accroche, et laisse la corde rebondir. Le doigt ne tire pas la corde loin : 5 mm suffisent. Motif octave : thumb sur la fondamentale (corde E ou A), pop sur l'octave (corde D ou G, 2 cordes plus haut, 2 cases plus loin).",
       "echauffement": [
-        { "nom": "Thumb révision", "contenu": "8 mesures de thumb+ghost à 60 BPM.", "duree": "3 min" },
-        { "nom": "Doubles croches", "contenu": "Exercice 2.1 à 60 BPM.", "duree": "3 min" }
+        {
+          "nom": "Thumb révision",
+          "contenu": "8 mesures de thumb+ghost à 60 BPM.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Doubles croches",
+          "contenu": "Exercice 2.1 à 60 BPM.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -176,7 +275,10 @@
           "tablature": "G|--------|\nD|----2---|\nA|--------|\nE|--0-----|\n   1 2 3 4  (thumb E, pop octave ; répéter)",
           "diagramme": "Forme octave slap : fondamentale à la corde E/A, octave 2 cordes au-dessus et 2 cases plus loin. Ex. : E (E0) → octave (D2) ; A (A0) → octave (G2).",
           "tempo_depart": 55,
-          "paliers": [55, 60],
+          "paliers": [
+            55,
+            60
+          ],
           "repetitions": "8 mesures × 2",
           "critere_reussite": "8 mesures régulières à 60 BPM, thumb et pop de volume comparable."
         },
@@ -192,11 +294,23 @@
         }
       ],
       "tempo_depart": 55,
-      "paliers_seance": [55, 60],
+      "paliers_seance": [
+        55,
+        60
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Pop qui tire trop la corde (son 'sourde', doigt bloqué)", "solution": "Réduire la traction à 5 mm et relâcher immédiatement : la corde fait le travail en rebondissant." },
-        { "erreur": "Douleur au doigt qui poppe", "solution": "STOP. Vérifier l'angle (le doigt passe sous la corde sans la plier exagérément) et limiter le travail de pop à 5 minutes cette semaine." },
-        { "erreur": "Octave jouée trop loin (forme décalée)", "solution": "Réviser la forme : 2 cordes au-dessus, 2 cases plus loin. La vérifier au son (même note, plus aiguë)." }
+        {
+          "erreur": "Pop qui tire trop la corde (son 'sourde', doigt bloqué)",
+          "solution": "Réduire la traction à 5 mm et relâcher immédiatement : la corde fait le travail en rebondissant."
+        },
+        {
+          "erreur": "Douleur au doigt qui poppe",
+          "solution": "STOP. Vérifier l'angle (le doigt passe sous la corde sans la plier exagérément) et limiter le travail de pop à 5 minutes cette semaine."
+        },
+        {
+          "erreur": "Octave jouée trop loin (forme décalée)",
+          "solution": "Réviser la forme : 2 cordes au-dessus, 2 cases plus loin. La vérifier au son (même note, plus aiguë)."
+        }
       ],
       "criteres_reussite": [
         "Pop nette sans tension (10/12)",
@@ -209,20 +323,41 @@
         "normale": "Programme décrit.",
         "difficile": "Motif octave en croches (thumb-pop-thumb-pop) à 60 BPM."
       },
-      "ressource": { "titre": "Thomann — Slap Bass Lesson : Beginner Slap & Pop Technique", "auteur": "Julia (Thomann)", "url": "https://www.youtube.com/watch?v=ZihTfk2vYYI" }
+      "ressource": {
+        "titre": "Thomann — Slap & pop : technique pour débutants",
+        "auteur": "Thomann",
+        "url": "https://www.youtube.com/watch?v=ZihTfk2vYYI",
+        "type": "video",
+        "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+        "video_id": "ZihTfk2vYYI",
+        "titre_original": "Slap Bass Lesson | Beginner Slap & Pop Technique | Thomann"
+      }
     },
     {
       "id": "S16-A4",
       "titre": "Composition : approche chromatique + enregistrement",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "composition": "25 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Ajouter une approche chromatique à sa composition I-IV-V (S14) et enregistrer la version enrichie.",
       "competence": "Composition : enrichissement chromatique",
       "explication": "On reprend la composition n°4 (I-IV-V) et on l'enrichit : au moins 2 notes d'approche (1 inférieure, 1 supérieure), placées avant les changements d'accord les plus importants (avant le retour à I notamment). Contrainte de goût : les approches doivent se faire sentir sans surcharger — 2 approches bien placées valent mieux que 8 éparses.",
       "position_mains": "Normale.",
       "echauffement": [
-        { "nom": "Composition n°4", "contenu": "Rejouer la ligne I-IV-V personnelle, 2 tours.", "duree": "4 min" },
-        { "nom": "Approches", "contenu": "Exercice 1.1 à 70 BPM.", "duree": "4 min" }
+        {
+          "nom": "Composition n°4",
+          "contenu": "Rejouer la ligne I-IV-V personnelle, 2 tours.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Approches",
+          "contenu": "Exercice 1.1 à 70 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -231,7 +366,10 @@
           "tablature": "composition n°4 + annotations",
           "diagramme": "Règle de placement : l'approche se joue sur le dernier temps ou 'et' avant le changement d'accord.",
           "tempo_depart": 70,
-          "paliers": [70, 75],
+          "paliers": [
+            70,
+            75
+          ],
           "repetitions": "4 tours d'analyse jouée",
           "critere_reussite": "2 points d'approche choisis et notés."
         },
@@ -241,7 +379,11 @@
           "tablature": "version enrichie (à écrire par l'élève)",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75, 80],
+          "paliers": [
+            70,
+            75,
+            80
+          ],
           "repetitions": "Boucle × 4",
           "critere_reussite": "Version enrichie fluide à 80 BPM."
         },
@@ -257,9 +399,16 @@
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 75, 80],
+      "paliers_seance": [
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Trop d'approches : la ligne devient agitée", "solution": "Revenir à 2 approches. La retenue est un choix de composition." }
+        {
+          "erreur": "Trop d'approches : la ligne devient agitée",
+          "solution": "Revenir à 2 approches. La retenue est un choix de composition."
+        }
       ],
       "criteres_reussite": [
         "Version enrichie jouée et enregistrée",
@@ -277,22 +426,66 @@
       "id": "S16-F",
       "titre": "Séance facultative — Consolidation",
       "duree_min": 40,
-      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "25 min",
+        "ecoute": "10 min",
+        "notes": "5 min"
+      },
       "objectif": "Atteindre les critères manquants ; consolider slap et doubles croches avant le bilan M4.",
       "competence": "Consolidation",
       "explication": "Reprise ciblée + répétition générale des tests du bilan M4 (slap octave, transcription, endurance mixte, impro).",
       "position_mains": "Normale.",
-      "echauffement": [ { "nom": "Motif octave", "contenu": "4 mesures à 60 BPM.", "duree": "4 min" } ],
+      "echauffement": [
+        {
+          "nom": "Motif octave",
+          "contenu": "4 mesures à 60 BPM.",
+          "duree": "4 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
-        { "nom": "F.2 — Répétition générale", "description": "Passer les tests du bilan M4 en mode répétition : doubles croches, octave slap, transcription, impro 2 min sur pédale.", "tablature": "supports des tests", "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "1 passage chacun", "critere_reussite": "Prêt sur les 4 tests." }
+        {
+          "nom": "F.1 — Reprise ciblée",
+          "description": "Exercice manquant, 3 blocs.",
+          "tablature": "selon le besoin",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [],
+          "repetitions": "3",
+          "critere_reussite": "Critère atteint."
+        },
+        {
+          "nom": "F.2 — Répétition générale",
+          "description": "Passer les tests du bilan M4 en mode répétition : doubles croches, octave slap, transcription, impro 2 min sur pédale.",
+          "tablature": "supports des tests",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "1 passage chacun",
+          "critere_reussite": "Prêt sur les 4 tests."
+        }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
-      "erreurs_frequentes": [ { "erreur": "Accumuler du slap en cas de doute", "solution": "Le slap ne rattrape jamais les fondamentaux : si un doute existe, travailler le jeu aux doigts." } ],
-      "criteres_reussite": [ "Critères manquants atteints", "Répétition générale faite" ],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Accumuler du slap en cas de doute",
+          "solution": "Le slap ne rattrape jamais les fondamentaux : si un doute existe, travailler le jeu aux doigts."
+        }
+      ],
+      "criteres_reussite": [
+        "Critères manquants atteints",
+        "Répétition générale faite"
+      ],
       "application": "Lister les 3 réussites à montrer au bilan M4.",
-      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Répétition générale aux tempos cibles." },
+      "variantes": {
+        "facile": "F.1 seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Répétition générale aux tempos cibles."
+      },
       "ressource": null
     }
   ],

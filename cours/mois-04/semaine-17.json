@@ -9,7 +9,12 @@
     "Improviser 2 minutes sans arrêt sur une pédale",
     "Réviser toute l'harmonie vue depuis le mois 1 (révision active)"
   ],
-  "competences_semaine": ["Bilan mensuel", "Slap : application", "Improvisation libre", "Révision harmonique"],
+  "competences_semaine": [
+    "Bilan mensuel",
+    "Slap : application",
+    "Improvisation libre",
+    "Révision harmonique"
+  ],
   "morceau": {
     "nom": "Stevie Wonder — Higher Ground (approche, riff slap simplifié)",
     "categorie": "A",
@@ -21,11 +26,31 @@
     "type": "bilan-mensuel",
     "mois": 4,
     "tests": [
-      { "nom": "Test doubles croches", "protocole": "Groupes de 4 sur une note, meilleur tempo avec groupes égaux, filmé.", "objectif": "60 BPM (65 en bonus)." },
-      { "nom": "Test octave slap", "protocole": "8 mesures du motif octave à 60 BPM, filmé : régularité, volumes thumb/pop, absence de tension.", "objectif": "8 mesures propres à 60 BPM." },
-      { "nom": "Test transcription", "protocole": "1 riff inconnu de 4 notes, entendu 3 fois, retrouvé sur le manche.", "objectif": "Riff retrouvé (2 essais max)." },
-      { "nom": "Test impro", "protocole": "2 minutes d'improvisation continue sur pédale E (métronome 70), enregistrées.", "objectif": "2 minutes sans arrêt ni trou de plus de 2 secondes." },
-      { "nom": "Test répertoire", "protocole": "Rejouer Californication et EBYT à leurs tempos cibles.", "objectif": "70 et 80 BPM." }
+      {
+        "nom": "Test doubles croches",
+        "protocole": "Groupes de 4 sur une note, meilleur tempo avec groupes égaux, filmé.",
+        "objectif": "60 BPM (65 en bonus)."
+      },
+      {
+        "nom": "Test octave slap",
+        "protocole": "8 mesures du motif octave à 60 BPM, filmé : régularité, volumes thumb/pop, absence de tension.",
+        "objectif": "8 mesures propres à 60 BPM."
+      },
+      {
+        "nom": "Test transcription",
+        "protocole": "1 riff inconnu de 4 notes, entendu 3 fois, retrouvé sur le manche.",
+        "objectif": "Riff retrouvé (2 essais max)."
+      },
+      {
+        "nom": "Test impro",
+        "protocole": "2 minutes d'improvisation continue sur pédale E (métronome 70), enregistrées.",
+        "objectif": "2 minutes sans arrêt ni trou de plus de 2 secondes."
+      },
+      {
+        "nom": "Test répertoire",
+        "protocole": "Rejouer Californication et EBYT à leurs tempos cibles.",
+        "objectif": "70 et 80 BPM."
+      }
     ],
     "regle_progression": "Critère non atteint = priorité de la séance facultative de la semaine 18. Le mois 5 démarre dans tous les cas."
   },
@@ -35,14 +60,27 @@
       "id": "S17-A1",
       "titre": "Test technique mixte et révision harmonique",
       "duree_min": 50,
-      "repartition": { "echauffement": "10 min", "tests_technique": "18 min", "revision_harmonie": "17 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "10 min",
+        "tests_technique": "18 min",
+        "revision_harmonie": "17 min",
+        "notes": "5 min"
+      },
       "objectif": "Mesurer doubles croches et propreté générale ; réviser activement l'harmonie des 4 mois (triades, grilles, degrés, chromatisme).",
       "competence": "Auto-évaluation ; théorie : synthèse",
       "explication": "La révision harmonique de fin de mois 4 couvre : triades M/m (construction et formes), grilles I-IV-V et i-VII-IV, degrés et fonctions, relatif mineur, notes d'approche. Chaque notion doit être expliquée à voix haute ET démontrée sur le manche : expliquer seul ne suffit pas, jouer seul non plus — les deux ensemble valident l'acquis.",
       "position_mains": "Normale.",
       "echauffement": [
-        { "nom": "Tour des acquis", "contenu": "Grilles I-IV-V et i-VII-IV + approches, 1 tour chacun.", "duree": "6 min" },
-        { "nom": "Doubles croches douces", "contenu": "4 mesures à 55 BPM.", "duree": "4 min" }
+        {
+          "nom": "Tour des acquis",
+          "contenu": "Grilles I-IV-V et i-VII-IV + approches, 1 tour chacun.",
+          "duree": "6 min"
+        },
+        {
+          "nom": "Doubles croches douces",
+          "contenu": "4 mesures à 55 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -51,7 +89,12 @@
           "tablature": "corde A : 1 e & a (joué) / 2 e & a (silence), en boucle",
           "diagramme": null,
           "tempo_depart": 55,
-          "paliers": [55, 60, 65, 70],
+          "paliers": [
+            55,
+            60,
+            65,
+            70
+          ],
           "repetitions": "Jusqu'au premier échec",
           "critere_reussite": "60 BPM avec groupes égaux (tempo réel consigné)."
         },
@@ -61,7 +104,11 @@
           "tablature": "ligne mixte à composer par l'élève sur A-D-E-A",
           "diagramme": null,
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "2 essais",
           "critere_reussite": "Meilleur tempo propre consigné."
         },
@@ -77,10 +124,21 @@
         }
       ],
       "tempo_depart": 55,
-      "paliers_seance": [55, 60, 65, 70],
+      "paliers_seance": [
+        55,
+        60,
+        65,
+        70
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Doubles croches propres mais lentes à se mettre en place", "solution": "Normal : c'est la découverte du trimestre. Noter le tempo réel et viser 65-70 en fin de mois 5." },
-        { "erreur": "Révision théorique bâclée", "solution": "Chaque notion doit être JOUÉE, pas seulement expliquée : la théorie sans le manche ne vaut rien." }
+        {
+          "erreur": "Doubles croches propres mais lentes à se mettre en place",
+          "solution": "Normal : c'est la découverte du trimestre. Noter le tempo réel et viser 65-70 en fin de mois 5."
+        },
+        {
+          "erreur": "Révision théorique bâclée",
+          "solution": "Chaque notion doit être JOUÉE, pas seulement expliquée : la théorie sans le manche ne vaut rien."
+        }
       ],
       "criteres_reussite": [
         "Tests filmés et chiffrés",
@@ -98,14 +156,28 @@
       "id": "S17-A2",
       "titre": "Higher Ground : le pattern octave en action",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "exercices": "20 min",
+        "morceau": "7 min",
+        "enregistrement": "3 min"
+      },
       "objectif": "Jouer le riff approché de Higher Ground (pattern octave slap simplifié) à 70 BPM, propre et relâché.",
       "competence": "Slap : application musicale ; répertoire",
       "explication": "Higher Ground transforme le motif octave en riff : thumb sur la fondamentale, pop sur l'octave, avec le rythme syncopé du morceau. La version pédagogique simplifie le rythme mais garde la logique : fondamentale à la corde grave, octave à la pop, au service du groove. Rappel sécurité : si une tension apparaît (pouce, poignet, doigt qui poppe), on arrête et on revient au motif lent de la semaine 16.",
       "position_mains": "Motif octave : fondamentale E (corde E à vide), octave (corde D case 2). Le rythme pédagogique : thumb sur 1, pop sur 2, thumb sur 3, thumb+pop sur 4.",
       "echauffement": [
-        { "nom": "Thumb+ghost", "contenu": "4 mesures à 60 BPM.", "duree": "4 min" },
-        { "nom": "Motif octave", "contenu": "4 mesures à 60 BPM (révision S16).", "duree": "4 min" }
+        {
+          "nom": "Thumb+ghost",
+          "contenu": "4 mesures à 60 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Motif octave",
+          "contenu": "4 mesures à 60 BPM (révision S16).",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -114,7 +186,12 @@
           "tablature": "G|--------|\nD|----2---|\nA|--------|\nE|--0---0-|\n   1 2 3 4  (thumb, pop, thumb, thumb+pop — en boucle)",
           "diagramme": "Pattern pédagogique de Higher Ground (transposé en Mi, rythme simplifié) : T (thumb) sur 1 et 3, P (pop octave) sur 2, T+P sur 4.",
           "tempo_depart": 55,
-          "paliers": [55, 60, 65, 70],
+          "paliers": [
+            55,
+            60,
+            65,
+            70
+          ],
           "repetitions": "8 mesures × 3",
           "critere_reussite": "8 mesures régulières à 70 BPM (critère semaine)."
         },
@@ -124,7 +201,10 @@
           "tablature": "A : G|--2---|\n      D|------|\n      A|--0-0-|\n      E|------|\nD : G|--7---|\n    D|--0-0-|",
           "diagramme": "Forme octave : fondamentale → 2 cordes au-dessus, 2 cases plus loin. A (A0) → G2 ; D (D0) → G7.",
           "tempo_depart": 60,
-          "paliers": [60, 65],
+          "paliers": [
+            60,
+            65
+          ],
           "repetitions": "4 mesures × 2 fondamentales",
           "critere_reussite": "Pattern transposé propre sur A et D."
         },
@@ -140,10 +220,21 @@
         }
       ],
       "tempo_depart": 55,
-      "paliers_seance": [55, 60, 65, 70],
+      "paliers_seance": [
+        55,
+        60,
+        65,
+        70
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Pop plus faible que le thumb (déséquilibre du motif)", "solution": "Travailler les pops isolées 2 minutes (révision S16), puis rééquilibrer le motif." },
-        { "erreur": "Tension du poignet au rythme syncopé", "solution": "Ralentir à 55 BPM et vérifier le relâchement entre chaque coup ; si la tension persiste, revenir au motif en noires." }
+        {
+          "erreur": "Pop plus faible que le thumb (déséquilibre du motif)",
+          "solution": "Travailler les pops isolées 2 minutes (révision S16), puis rééquilibrer le motif."
+        },
+        {
+          "erreur": "Tension du poignet au rythme syncopé",
+          "solution": "Ralentir à 55 BPM et vérifier le relâchement entre chaque coup ; si la tension persiste, revenir au motif en noires."
+        }
       ],
       "criteres_reussite": [
         "Pattern octave à 70 BPM propre et relâché",
@@ -155,20 +246,41 @@
         "normale": "Programme décrit.",
         "difficile": "Ajouter un ghost entre les thumbs, à 70 BPM."
       },
-      "ressource": { "titre": "BassBuzz — Slap & Pop : Bad vs Good Technique", "auteur": "Josh Fossgreen", "url": "https://www.youtube.com/watch?v=600EIdfoHgM" }
+      "ressource": {
+        "titre": "BassBuzz — Slap & pop : mauvaise vs bonne technique",
+        "auteur": "Josh Fossgreen (BassBuzz)",
+        "url": "https://www.youtube.com/watch?v=600EIdfoHgM",
+        "type": "video",
+        "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+        "video_id": "600EIdfoHgM",
+        "titre_original": "Slap & Pop Bass - Bad vs Good Technique (Beginner/Intermediate...)"
+      }
     },
     {
       "id": "S17-A3",
       "titre": "Tests d'oreille et impro libre",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "test_transcription": "15 min", "test_impro": "18 min", "notes": "6 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "test_transcription": "15 min",
+        "test_impro": "18 min",
+        "notes": "6 min"
+      },
       "objectif": "Valider la transcription d'un riff inconnu ; improviser 2 minutes sans arrêt sur pédale E.",
       "competence": "Oreille : transcription ; improvisation libre",
       "explication": "L'improvisation libre sur pédale : la seule consigne est de NE PAS S'ARRÊTER. Les notes viennent de la pentatonique de E et des notes d'approche vues cette semaine. Si une idée s'arrête, on rejoue la dernière note tenue — le silence actif est une technique d'impro. La transcription d'un riff inconnu teste la synthèse de toutes les méthodes d'oreille du trimestre.",
       "position_mains": "Impro : pentatonique Em, position 1 + formes déplacées si besoin.",
       "echauffement": [
-        { "nom": "Pentatonique", "contenu": "Em aller-retour à 85 BPM.", "duree": "3 min" },
-        { "nom": "Phrases guidées", "contenu": "Jouer 3 mini-phrases pentatoniques (2 mesures chacune).", "duree": "3 min" }
+        {
+          "nom": "Pentatonique",
+          "contenu": "Em aller-retour à 85 BPM.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "Phrases guidées",
+          "contenu": "Jouer 3 mini-phrases pentatoniques (2 mesures chacune).",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -203,10 +315,18 @@
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70],
+      "paliers_seance": [
+        70
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Impro qui s'arrête (trou de réflexion)", "solution": "La règle anti-trou : rejouer la dernière note (tenue) pendant que le cerveau cherche la suite. Personne n'entend la différence." },
-        { "erreur": "Impro hors pentatonique qui sonne faux", "solution": "Rester dans E-G-A-B-D ; les approches chromatiques sont les seules notes autorisées en dehors, et toujours courtes." }
+        {
+          "erreur": "Impro qui s'arrête (trou de réflexion)",
+          "solution": "La règle anti-trou : rejouer la dernière note (tenue) pendant que le cerveau cherche la suite. Personne n'entend la différence."
+        },
+        {
+          "erreur": "Impro hors pentatonique qui sonne faux",
+          "solution": "Rester dans E-G-A-B-D ; les approches chromatiques sont les seules notes autorisées en dehors, et toujours courtes."
+        }
       ],
       "criteres_reussite": [
         "Transcription réussie",
@@ -218,20 +338,41 @@
         "normale": "Programme décrit.",
         "difficile": "Impro avec 2 techniques imposées (1 approche + 1 octave par mesure)."
       },
-      "ressource": { "titre": "Quist — backing tracks (pour improviser)", "auteur": "Quist", "url": "https://www.youtube.com/channel/UCEXDaXzYhqYdLCQ3Ce7U2Og" }
+      "ressource": {
+        "titre": "Quist — Jazz Funk Backing Track (D Dorian)",
+        "auteur": "Quist",
+        "url": "https://www.youtube.com/watch?v=UuRjSlEpa5c",
+        "type": "video",
+        "verifie": "oEmbed YouTube vérifié le 2026-12-16 (titre et auteur confirmés)",
+        "video_id": "UuRjSlEpa5c",
+        "titre_original": "Jazz Funk Backing Track (D Dorian) - Quist"
+      }
     },
     {
       "id": "S17-A4",
       "titre": "Bilan M4 : enregistrement et écrit",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "enregistrements": "22 min", "bilan_ecrit": "12 min", "repertoire": "8 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "enregistrements": "22 min",
+        "bilan_ecrit": "12 min",
+        "repertoire": "8 min"
+      },
       "objectif": "Enregistrer le bilan M4 complet ; écrire le bilan du mois ; entretenir 2 morceaux.",
       "competence": "Auto-évaluation ; répertoire",
       "explication": "Bilan M4 : les tests s'enregistrent en une prise chacun. Le point important du mois 4 : l'harmonie est devenue un outil de jeu (compositions sur grilles) et le slap a trouvé sa place dans un morceau. Le bilan écrit interroge ces deux axes.",
       "position_mains": "Selon les tests.",
       "echauffement": [
-        { "nom": "Higher Ground", "contenu": "2 passages à 65 BPM.", "duree": "4 min" },
-        { "nom": "Californication", "contenu": "1 passage à 70 BPM.", "duree": "4 min" }
+        {
+          "nom": "Higher Ground",
+          "contenu": "2 passages à 65 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Californication",
+          "contenu": "1 passage à 70 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -268,7 +409,10 @@
       "tempo_depart": null,
       "paliers_seance": [],
       "erreurs_frequentes": [
-        { "erreur": "Bilan écrit trop vague ('j'ai progressé')", "solution": "Exiger des EXEMPLES concrets : un passage, un tempo, un exercice." }
+        {
+          "erreur": "Bilan écrit trop vague ('j'ai progressé')",
+          "solution": "Exiger des EXEMPLES concrets : un passage, un tempo, un exercice."
+        }
       ],
       "criteres_reussite": [
         "Bilan M4 enregistré",
@@ -287,22 +431,66 @@
       "id": "S17-F",
       "titre": "Séance facultative — Consolidation de bilan",
       "duree_min": 45,
-      "repartition": { "reprise": "30 min", "ecoute": "10 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "30 min",
+        "ecoute": "10 min",
+        "notes": "5 min"
+      },
       "objectif": "Réparer les critères manquants du bilan M4 ; écoute comparative M1→M4.",
       "competence": "Consolidation",
       "explication": "30 minutes sur le point faible du bilan, 3 blocs progressifs. Écoute des bilans M1 à M4 : noter l'évolution, en particulier le son (volume, régularité) et l'aisance.",
       "position_mains": "Selon le point faible.",
-      "echauffement": [ { "nom": "Tour des acquis", "contenu": "1 passage de chaque bloc du mois (grilles, doubles croches, slap).", "duree": "8 min" } ],
+      "echauffement": [
+        {
+          "nom": "Tour des acquis",
+          "contenu": "1 passage de chaque bloc du mois (grilles, doubles croches, slap).",
+          "duree": "8 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Point faible (3 blocs)", "description": "Tempo -10, -5, nominal.", "tablature": "selon le point faible", "diagramme": null, "tempo_depart": 60, "paliers": [], "repetitions": "3 blocs", "critere_reussite": "Propre au nominal." },
-        { "nom": "F.2 — Écoute des 4 bilans", "description": "Écouter M1→M4 d'affilée, noter 3 évolutions.", "tablature": null, "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "1 fois", "critere_reussite": "3 évolutions notées." }
+        {
+          "nom": "F.1 — Point faible (3 blocs)",
+          "description": "Tempo -10, -5, nominal.",
+          "tablature": "selon le point faible",
+          "diagramme": null,
+          "tempo_depart": 60,
+          "paliers": [],
+          "repetitions": "3 blocs",
+          "critere_reussite": "Propre au nominal."
+        },
+        {
+          "nom": "F.2 — Écoute des 4 bilans",
+          "description": "Écouter M1→M4 d'affilée, noter 3 évolutions.",
+          "tablature": null,
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "1 fois",
+          "critere_reussite": "3 évolutions notées."
+        }
       ],
       "tempo_depart": 60,
-      "paliers_seance": [60, 65, 70],
-      "erreurs_frequentes": [ { "erreur": "Tension ressentie au slap pendant la reprise", "solution": "Reprendre à 50 BPM, 3 minutes maximum, et ne pas dépasser ce volume de travail slap avant la semaine suivante." } ],
-      "criteres_reussite": [ "Point faible M4 réparé", "Écoute comparative commentée" ],
+      "paliers_seance": [
+        60,
+        65,
+        70
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Tension ressentie au slap pendant la reprise",
+          "solution": "Reprendre à 50 BPM, 3 minutes maximum, et ne pas dépasser ce volume de travail slap avant la semaine suivante."
+        }
+      ],
+      "criteres_reussite": [
+        "Point faible M4 réparé",
+        "Écoute comparative commentée"
+      ],
       "application": "Le point faible ouvre le mois 5 en échauffement.",
-      "variantes": { "facile": "F.1 à tempo -10.", "normale": "Programme décrit.", "difficile": "Ajouter : rejouer les compositions n°4 et n°5 de mémoire." },
+      "variantes": {
+        "facile": "F.1 à tempo -10.",
+        "normale": "Programme décrit.",
+        "difficile": "Ajouter : rejouer les compositions n°4 et n°5 de mémoire."
+      },
       "ressource": null
     }
   ],

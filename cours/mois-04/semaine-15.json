@@ -9,7 +9,12 @@
     "Reconnaître une progression i-VII-IV entendue (3/5)",
     "Maîtriser les déplacements avec respiration du phrasé"
   ],
-  "competences_semaine": ["Harmonie : progressions mineures", "Composition : ligne sur grille mineure", "Phrasé", "Répertoire : EBYT"],
+  "competences_semaine": [
+    "Harmonie : progressions mineures",
+    "Composition : ligne sur grille mineure",
+    "Phrasé",
+    "Répertoire : EBYT"
+  ],
   "morceau": {
     "nom": "The Police — Every Breath You Take (riff + couplets simplifiés)",
     "categorie": "A",
@@ -24,14 +29,28 @@
       "id": "S15-A1",
       "titre": "La progression mineure i-VII-IV",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "10 min", "exercices": "22 min", "application": "5 min", "notes": "5 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "10 min",
+        "exercices": "22 min",
+        "application": "5 min",
+        "notes": "5 min"
+      },
       "objectif": "Comprendre et jouer la progression i-VII-IV en La mineur (Am-G-D) et en Mi mineur (Em-D-A).",
       "competence": "Harmonie : progressions mineures",
       "explication": "En mineur, les accords construits sur les degrés changent de caractère : i (la maison sombre), VII (le voisin qui éclaire), IV (le voisin stable). La progression i-VII-IV (ex. Am-G-D) est un standard du rock et de la pop : elle sonne mélancolique mais 'en mouvement'. La basse suit les fondamentales et habille avec les notes d'accord, comme sur I-IV-V, mais les couleurs changent : les tierces mineures d'Am et Em contre les tierces majeures de G et D créent la tension typique.",
       "position_mains": "Am : A(0) ; G : E(3) ; D : D(0). Em : E(0) ; D : D(0) ; A : A(0). Triades : Am (La-Do-Mi), G (Sol-Si-Ré), D (Ré-Fa#-La).",
       "echauffement": [
-        { "nom": "Triades révision", "contenu": "Arpèges Am, G, D, 2 fois chacun.", "duree": "4 min" },
-        { "nom": "EBYT", "contenu": "Intro/couplets (révision S14 si jouée), 2 passages.", "duree": "4 min" }
+        {
+          "nom": "Triades révision",
+          "contenu": "Arpèges Am, G, D, 2 fois chacun.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "EBYT",
+          "contenu": "Intro/couplets (révision S14 si jouée), 2 passages.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -40,7 +59,12 @@
           "tablature": "G|--------|--------|--------|--------|\nD|--------|--------|--0-----|--------|\nA|--------|--------|--------|--0-----|\nE|--0-----|--3-----|--------|--------|\n   1 2 3 4  ×4  (Am | G | D | Am)",
           "diagramme": "Degrés en La mineur : i = Am ; VII = G ; IV = D. Fondamentales : A (A0), G (E3), D (D0).",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75, 80],
+          "paliers": [
+            65,
+            70,
+            75,
+            80
+          ],
           "repetitions": "4 tours × 2",
           "critere_reussite": "Grille fluide à 80 BPM, degrés nommés."
         },
@@ -50,7 +74,11 @@
           "tablature": "G|----------------|----------------|----------------|----------------|\nD|--------0-------|--------0-------|--0-----0-0-----|--------0-------|\nA|--0-0-------0-0-|------2-3-------|------------0---|--0-0-------0-0-|\nE|--------3-------|--3-------------|----------------|----------------|\n   1 & 2 & 3 & 4 &  ×4  (Am + quinte Mi | G + quinte Ré | D | Am)",
           "diagramme": "Quintes : quinte de Am = Mi (D2) ; quinte de G = Ré (D0) ; quinte de D = La (A0).",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "4 tours × 2",
           "critere_reussite": "Habillage propre à 75 BPM."
         },
@@ -60,16 +88,31 @@
           "tablature": "G|----------------|----------------|----------------|----------------|\nD|------2-0-2-----|--------0-------|----------------|------2-0-2-----|\nA|--------------0-|------2---------|--0-0-0-0-0-0---|--------------0-|\nE|--0-0-----------|--0-0-0-0-0-0---|--------2-2-2-2-|--0-0-----------|\n   1 & 2 & 3 & 4 &  ×4  (Em | D | A | Em)",
           "diagramme": "En Mi mineur : i = Em (E0) ; VII = D (D0) ; IV = A (A0).",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75],
+          "paliers": [
+            65,
+            70,
+            75
+          ],
           "repetitions": "4 tours × 2",
           "critere_reussite": "Grille transposée propre à 75 BPM."
         }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75, 80],
+      "paliers_seance": [
+        65,
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Mélanger les accords entre les mesures (quinte de G sur la mesure de Am)", "solution": "Écrire les notes d'accord en tête de chaque mesure ; vérifier chaque note." },
-        { "erreur": "G joué trop bas (corde E case 3 inattendue)", "solution": "G sur corde E case 3 est correct ; l'alternative corde A case 10 est plus éloignée. Choisir la plus économique." }
+        {
+          "erreur": "Mélanger les accords entre les mesures (quinte de G sur la mesure de Am)",
+          "solution": "Écrire les notes d'accord en tête de chaque mesure ; vérifier chaque note."
+        },
+        {
+          "erreur": "G joué trop bas (corde E case 3 inattendue)",
+          "solution": "G sur corde E case 3 est correct ; l'alternative corde A case 10 est plus éloignée. Choisir la plus économique."
+        }
       ],
       "criteres_reussite": [
         "Grille i-VII-IV fluide à 80 BPM",
@@ -81,20 +124,40 @@
         "normale": "Programme décrit.",
         "difficile": "Ajouter les tierces sur les 'et' de 2 (tension chromatique entre Do et Si)."
       },
-      "ressource": { "titre": "StudyBass — Chord Progressions", "auteur": "Andrew Pouska", "url": "https://www.studybass.com/" }
+      "ressource": {
+        "titre": "StudyBass — Analyser des progressions d'accords diatoniques",
+        "auteur": "Andrew Pouska",
+        "url": "https://www.studybass.com/lessons/harmony/analyzing-diatonic-chord-progressions/",
+        "type": "page",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S15-A2",
       "titre": "Every Breath You Take : riff et couplets",
       "duree_min": 45,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "exercices": "20 min", "morceau": "7 min", "enregistrement": "3 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "exercices": "20 min",
+        "morceau": "7 min",
+        "enregistrement": "3 min"
+      },
       "objectif": "Jouer les couplets simplifiés d'EBYT (A-F#m-D-E) et le riff d'intro simplifié, à 80 BPM.",
       "competence": "Répertoire ; ligne de fondamentales 'qui respire'",
       "explication": "EBYT repose sur la progression '50s' : A-F#m-D-E (I-vi-IV-V) — la même logique que I-IV-V mais avec larelative mineure en 2e position. La basse y joue des fondamentales qui respirent : tenues, avec des entrées précises et des silences qui laissent la guitare chanter. Le phrasé est le sujet du jour : une ligne de fondamentales n'est pas une suite de noires mécaniques, c'est une respiration.",
       "position_mains": "Fondamentales : A (A0), Fa# (E2), Ré (D0), Mi (E0). Riff d'intro simplifié : sur les cordes E et A, autour des cases 0-5.",
       "echauffement": [
-        { "nom": "Grille 50s", "contenu": "A-F#m-D-E en fondamentales tenues, 2 boucles.", "duree": "4 min" },
-        { "nom": "Tenues et silences", "contenu": "Exercice tenue/coupure (révision S2) à 75 BPM.", "duree": "4 min" }
+        {
+          "nom": "Grille 50s",
+          "contenu": "A-F#m-D-E en fondamentales tenues, 2 boucles.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Tenues et silences",
+          "contenu": "Exercice tenue/coupure (révision S2) à 75 BPM.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -103,7 +166,12 @@
           "tablature": "G|----------------|----------------|----------------|----------------|\nD|--------0-------|----------------|----------------|----------------|\nA|----------------|----------------|--0-------------|--------2-------|\nE|--0-------------|--2-------------|--------0-------|--0-------------|\n   1 2 3 4 1 2 3 4  ×4  (A tenue | Fa# tenue | Ré tenue | Mi tenue, avec silences)",
           "diagramme": "Fondamentales : A (A0), Fa# (E2), Ré (D0), Mi (E0). Chaque note : attaque sur le temps 1, tenue jusqu'au temps 3, silence sur le temps 4.",
           "tempo_depart": 65,
-          "paliers": [65, 70, 75, 80],
+          "paliers": [
+            65,
+            70,
+            75,
+            80
+          ],
           "repetitions": "4 tours × 2",
           "critere_reussite": "Ligne respirée à 80 BPM : entrées précises, silences nets."
         },
@@ -113,7 +181,13 @@
           "tablature": "G|----------------|\nD|----------------|\nA|--------0-2-----|\nE|--0-3-5-----5-3-|\n   1 & 2 & 3 & 4 &  (motif pédagogique simplifié du riff d'intro)",
           "diagramme": "Motif simplifié : mouvement E-G-A-B-A-G (pédagogique). La ligne exacte sera croisée avec la ressource vérifiée.",
           "tempo_depart": 60,
-          "paliers": [60, 65, 70, 75, 80],
+          "paliers": [
+            60,
+            65,
+            70,
+            75,
+            80
+          ],
           "repetitions": "8 répétitions × 2",
           "critere_reussite": "Motif fluide à 80 BPM (critère semaine)."
         },
@@ -129,10 +203,21 @@
         }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75, 80],
+      "paliers_seance": [
+        65,
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Ligne mécanique (pas de respiration)", "solution": "Exagérer le silence du temps 4 pendant 2 tours : le phrasé s'installe, puis on l'adoucit." },
-        { "erreur": "Fa# confondu avec Fa (case 1)", "solution": "Fa# = corde E case 2. Vérifier au son : la tierce de la fondamentale doit sonner juste." }
+        {
+          "erreur": "Ligne mécanique (pas de respiration)",
+          "solution": "Exagérer le silence du temps 4 pendant 2 tours : le phrasé s'installe, puis on l'adoucit."
+        },
+        {
+          "erreur": "Fa# confondu avec Fa (case 1)",
+          "solution": "Fa# = corde E case 2. Vérifier au son : la tierce de la fondamentale doit sonner juste."
+        }
       ],
       "criteres_reussite": [
         "Ligne de couplets respirée à 80 BPM",
@@ -144,20 +229,39 @@
         "normale": "Programme décrit.",
         "difficile": "Ajouter une note d'approche chromatique avant chaque changement d'accord (Mi avant Fa#, etc.)."
       },
-      "ressource": { "titre": "Songsterr — Every Breath You Take (basse)", "auteur": "Songsterr", "url": "https://www.songsterr.com/" }
+      "ressource": {
+        "titre": "Songsterr — Every Breath You Take (The Police), tablature de basse",
+        "auteur": "Songsterr (communauté)",
+        "url": "https://www.songsterr.com/a/wsa/police-every-breath-you-take-bass-tab-s438",
+        "type": "tablature",
+        "verifie": "index de recherche, 2026-12-16 (le site refuse l'accès automatisé) — à confirmer manuellement"
+      }
     },
     {
       "id": "S15-A3",
       "titre": "Oreille : reconnaître i-VII-IV",
       "duree_min": 45,
-      "repartition": { "echauffement": "6 min", "oreille": "22 min", "theorie": "12 min", "enregistrement": "5 min" },
+      "repartition": {
+        "echauffement": "6 min",
+        "oreille": "22 min",
+        "theorie": "12 min",
+        "enregistrement": "5 min"
+      },
       "objectif": "Reconnaître à l'oreille une progression i-VII-IV (3/5) et distinguer majeur/mineur de tonalité.",
       "competence": "Oreille : progressions ; théorie : relatif mineur",
       "explication": "Reconnaître une progression à l'oreille suit la même méthode que la fondamentale : 1) trouver la note 'maison' (la fondamentale de la tonalité) ; 2) sentir si la maison est sombre (mineure) ou claire (majeure) ; 3) suivre le mouvement des accords (montent-ils ? descendent-ils ?). Théorie du jour : chaque tonalité majeure a une 'sœur' mineure (le relatif mineur) — La mineur est la sœur de Do majeur, elles partagent les mêmes notes. C'est pourquoi Am-G-D sonne 'naturel' : tout vient de la même famille.",
       "position_mains": "Normale.",
       "echauffement": [
-        { "nom": "Grilles", "contenu": "I-IV-V en La puis i-VII-IV en Am, 1 tour chacun.", "duree": "3 min" },
-        { "nom": "EBYT", "contenu": "Ligne de couplets, 1 tour à 80 BPM.", "duree": "3 min" }
+        {
+          "nom": "Grilles",
+          "contenu": "I-IV-V en La puis i-VII-IV en Am, 1 tour chacun.",
+          "duree": "3 min"
+        },
+        {
+          "nom": "EBYT",
+          "contenu": "Ligne de couplets, 1 tour à 80 BPM.",
+          "duree": "3 min"
+        }
       ],
       "exercices": [
         {
@@ -176,7 +280,10 @@
           "tablature": "Gamme de Do (cordes E-A-D) :\nG|--------------7-|\nD|------5-7-------|\nA|--3-5-----------|\nE|----------------|\n   1 & 2 & 3 & 4 & 1 (C D E F G A B C)",
           "diagramme": "Relatifs : Do majeur ↔ La mineur ; Sol majeur ↔ Mi mineur ; Ré majeur ↔ Si mineur.",
           "tempo_depart": 60,
-          "paliers": [60, 70],
+          "paliers": [
+            60,
+            70
+          ],
           "repetitions": "2 gammes",
           "critere_reussite": "Gamme de Do jouée proprement ; le lien relatif expliqué à voix haute."
         },
@@ -194,7 +301,10 @@
       "tempo_depart": null,
       "paliers_seance": [],
       "erreurs_frequentes": [
-        { "erreur": "Confondre tonalité et accord de départ", "solution": "La tonalité = la note 'maison' ENTENDUE (celle du repos), pas la première note jouée." }
+        {
+          "erreur": "Confondre tonalité et accord de départ",
+          "solution": "La tonalité = la note 'maison' ENTENDUE (celle du repos), pas la première note jouée."
+        }
       ],
       "criteres_reussite": [
         "3/5 progressions reconnues",
@@ -206,20 +316,39 @@
         "normale": "Programme décrit.",
         "difficile": "Ajouter la '50s' et une progression quelconque."
       },
-      "ressource": { "titre": "teoria.com — Tutorials : Key Signatures", "auteur": "José Rodríguez Alvira", "url": "https://www.teoria.com/" }
+      "ressource": {
+        "titre": "teoria — Lecture : les armures (key signatures)",
+        "auteur": "José Rodríguez Alvira",
+        "url": "https://www.teoria.com/en/tutorials/reading/15-ks.php",
+        "type": "page",
+        "verifie": "HTTP 200 vérifié le 2026-12-16"
+      }
     },
     {
       "id": "S15-A4",
       "titre": "Composition : ligne de 8 mesures sur grille mineure",
       "duree_min": 50,
-      "repartition": { "echauffement": "8 min", "explication": "7 min", "composition": "25 min", "enregistrement": "10 min" },
+      "repartition": {
+        "echauffement": "8 min",
+        "explication": "7 min",
+        "composition": "25 min",
+        "enregistrement": "10 min"
+      },
       "objectif": "Composer une ligne de 8 mesures sur Am-G-D-A (ou Em-D-A-Em), la jouer de mémoire et l'enregistrer.",
       "competence": "Composition : ligne complète sur grille mineure",
       "explication": "Reprise du procédé de la semaine 14, avec les couleurs mineures. Contraintes : m1=m5 (motif maison) ; m4 et m8 finissent sur la fondamentale ; au moins une note d'approche chromatique avant un changement d'accord (introduite en S16 mais on peut la préparer : jouer la note juste EN DESSOUS de la fondamentale suivante). Le choix personnel du style (syncope, tenues, ligatures) rend la ligne 'sienne'.",
       "position_mains": "Selon la grille choisie.",
       "echauffement": [
-        { "nom": "Grille", "contenu": "Am-G-D-A en fondamentales, 2 tours à 80 BPM.", "duree": "4 min" },
-        { "nom": "Phrasé", "contenu": "Ligne EBYT respirée, 1 tour.", "duree": "4 min" }
+        {
+          "nom": "Grille",
+          "contenu": "Am-G-D-A en fondamentales, 2 tours à 80 BPM.",
+          "duree": "4 min"
+        },
+        {
+          "nom": "Phrasé",
+          "contenu": "Ligne EBYT respirée, 1 tour.",
+          "duree": "4 min"
+        }
       ],
       "exercices": [
         {
@@ -228,7 +357,11 @@
           "tablature": "G|--------|--------|--------|--------|--------|--------|--------|--------|\nD|--------|--------|--0-----|--------|--------|--------|--0-----|--------|\nA|--0-----|--------|--------|--0-----|--0-----|--------|--------|--0-----|\nE|--------|--3-----|--------|--------|--------|--3-----|--------|--------|\n   1 2 3 4  ×8",
           "diagramme": null,
           "tempo_depart": 70,
-          "paliers": [70, 75, 80],
+          "paliers": [
+            70,
+            75,
+            80
+          ],
           "repetitions": "4 tours",
           "critere_reussite": "Squelette régulier à 80 BPM."
         },
@@ -238,7 +371,11 @@
           "tablature": "à composer par l'élève",
           "diagramme": "Contraintes : m1=m5 ; m4 et m8 finissent sur A (ou E) ; notes d'accord uniquement ; 1 élément de style au minimum.",
           "tempo_depart": 70,
-          "paliers": [70, 75, 80],
+          "paliers": [
+            70,
+            75,
+            80
+          ],
           "repetitions": "Boucle × 4",
           "critere_reussite": "Ligne jouée 4 fois à l'identique."
         },
@@ -254,9 +391,16 @@
         }
       ],
       "tempo_depart": 70,
-      "paliers_seance": [70, 75, 80],
+      "paliers_seance": [
+        70,
+        75,
+        80
+      ],
       "erreurs_frequentes": [
-        { "erreur": "Ligne impossible à mémoriser", "solution": "Simplifier : moins de notes, plus de répétition. La mémorisation teste la solidité de l'écriture." }
+        {
+          "erreur": "Ligne impossible à mémoriser",
+          "solution": "Simplifier : moins de notes, plus de répétition. La mémorisation teste la solidité de l'écriture."
+        }
       ],
       "criteres_reussite": [
         "Ligne de 8 mesures de mémoire",
@@ -274,22 +418,66 @@
       "id": "S15-F",
       "titre": "Séance facultative — Consolidation",
       "duree_min": 40,
-      "repartition": { "reprise": "25 min", "ecoute": "10 min", "notes": "5 min" },
+      "repartition": {
+        "reprise": "25 min",
+        "ecoute": "10 min",
+        "notes": "5 min"
+      },
       "objectif": "Atteindre les critères manquants ; consolider le phrasé.",
       "competence": "Consolidation",
       "explication": "Reprise ciblée + entretien d'un morceau du mois 3 (rotation du répertoire).",
       "position_mains": "Normale.",
-      "echauffement": [ { "nom": "Grilles", "contenu": "I-IV-V et i-VII-IV, 1 tour chacun.", "duree": "4 min" } ],
+      "echauffement": [
+        {
+          "nom": "Grilles",
+          "contenu": "I-IV-V et i-VII-IV, 1 tour chacun.",
+          "duree": "4 min"
+        }
+      ],
       "exercices": [
-        { "nom": "F.1 — Reprise ciblée", "description": "Exercice manquant, 3 blocs.", "tablature": "selon le besoin", "diagramme": null, "tempo_depart": 65, "paliers": [], "repetitions": "3", "critere_reussite": "Critère atteint." },
-        { "nom": "F.2 — Entretien répertoire", "description": "Rejouer 1 morceau du trimestre non choisi au bilan M3, en boucle 2 min.", "tablature": "morceau au choix", "diagramme": null, "tempo_depart": null, "paliers": [], "repetitions": "2 min", "critere_reussite": "Tempo cible tenu." }
+        {
+          "nom": "F.1 — Reprise ciblée",
+          "description": "Exercice manquant, 3 blocs.",
+          "tablature": "selon le besoin",
+          "diagramme": null,
+          "tempo_depart": 65,
+          "paliers": [],
+          "repetitions": "3",
+          "critere_reussite": "Critère atteint."
+        },
+        {
+          "nom": "F.2 — Entretien répertoire",
+          "description": "Rejouer 1 morceau du trimestre non choisi au bilan M3, en boucle 2 min.",
+          "tablature": "morceau au choix",
+          "diagramme": null,
+          "tempo_depart": null,
+          "paliers": [],
+          "repetitions": "2 min",
+          "critere_reussite": "Tempo cible tenu."
+        }
       ],
       "tempo_depart": 65,
-      "paliers_seance": [65, 70, 75],
-      "erreurs_frequentes": [ { "erreur": "Oublier d'entretenir le répertoire ancien", "solution": "1 morceau par semaine en séance facultative : la rotation entretient tout le répertoire." } ],
-      "criteres_reussite": [ "Critères manquants atteints", "1 morceau entretenu" ],
+      "paliers_seance": [
+        65,
+        70,
+        75
+      ],
+      "erreurs_frequentes": [
+        {
+          "erreur": "Oublier d'entretenir le répertoire ancien",
+          "solution": "1 morceau par semaine en séance facultative : la rotation entretient tout le répertoire."
+        }
+      ],
+      "criteres_reussite": [
+        "Critères manquants atteints",
+        "1 morceau entretenu"
+      ],
       "application": "Mettre à jour la rotation du répertoire dans le tableau de bord.",
-      "variantes": { "facile": "F.1 seulement.", "normale": "Programme décrit.", "difficile": "Entretien de 2 morceaux." },
+      "variantes": {
+        "facile": "F.1 seulement.",
+        "normale": "Programme décrit.",
+        "difficile": "Entretien de 2 morceaux."
+      },
       "ressource": null
     }
   ],
