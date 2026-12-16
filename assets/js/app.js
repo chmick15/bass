@@ -126,8 +126,10 @@
 
   var STRING_CLASS = { G: "str-g", D: "str-d", A: "str-a", E: "str-e" };
 
-  function renderTab(tab) {
+  function renderTab(tab, bpm) {
     if (!tab) return "";
+    var tabId = "tab-" + (tabSeq++);
+    TAB_CACHE[tabId] = { tab: tab, bpm: bpm || 60 };
     var lines = tab.split("\n");
     var html = '<div class="tab-block">';
     lines.forEach(function (line) {
@@ -139,6 +141,13 @@
       }
     });
     html += "</div>";
+    html += '<div class="tab-tools">' +
+      '<button type="button" class="btn btn-small btn-primary tab-play" data-tab="' + tabId + '">▶ Écouter</button>' +
+      '<span class="res-verifie">Lecture hors ligne au tempo de ' + (bpm || 60) + " BPM</span></div>";
+    html += '<details class="strudel-mini"><summary>🎧 Accompagnement Strudel (en ligne, optionnel)</summary>' +
+      '<pre class="strudel-code">' + esc(strudelCodeFromTab(tab, bpm)) + "</pre>" +
+      '<p><button type="button" class="btn btn-small strudel-copy">📋 Copier le motif</button> ' +
+      "<a class='btn btn-small' href='https://strudel.cc/' target='_blank' rel='noopener'>Ouvrir strudel.cc ↗</a></p></details>";
     return html;
   }
 
@@ -195,7 +204,8 @@
           svg += '<circle class="note' + (fr === 0 ? " open" : "") + '" cx="' + cx + '" cy="' + y + '" r="12" fill="' + isHi + '"/>';
           svg += '<text class="note-text" x="' + cx + '" y="' + (y + 4) + '" text-anchor="middle">' + name + "</text>";
         } else {
-          svg += '<text x="' + cx + '" y="' + (y + 4) + '" text-anchor="middle" font-size="10" fill="#9a938510">' + "" + "</text>";
+          svg += '<text class="fret-note" data-midi="' + (OPEN_MIDI[sn] + fr) +
+            '" x="' + cx + '" y="' + (y + 4) + '" text-anchor="middle" font-size="10">' + name + "</text>";
         }
       }
     });
@@ -209,12 +219,13 @@
     return '<span class="chip ' + (cls || "") + '">' + esc(text) + "</span>";
   }
 
-  function renderExercice(ex, idx) {
+  function renderExercice(ex, idx, sid) {
     var html = '<div class="exercice">';
     html += "<h4>" + esc(ex.nom || ("Exercice " + (idx + 1))) + "</h4>";
     if (ex.description) html += "<p>" + esc(ex.description) + "</p>";
-    if (ex.tablature && ex.tablature !== "libre" && ex.tablature.indexOf("|") >= 0) {
-      html += renderTab(ex.tablature);
+    var tabBpm = ex.tempo_depart || (ex.paliers && ex.paliers[0]) || 60;
+    if (ex.tablature && ex.tablature !== "libre" && /[GDAE]\|/.test(ex.tablature)) {
+      html += renderTab(ex.tablature, tabBpm);
     } else if (ex.tablature) {
       html += '<div class="info-box"><div class="box-title">Tablature</div>' + esc(ex.tablature) + "</div>";
     }
@@ -233,6 +244,13 @@
     if (meta.length) html += '<div class="paliers-meta"><p>' + meta.join(" &nbsp;·&nbsp; ") + "</p></div>";
     if (ex.critere_reussite) {
       html += '<div class="critere"><strong>✔ Critère de réussite :</strong> ' + esc(ex.critere_reussite) + "</div>";
+    }
+    html += metroHTML();
+    var exRecTag = sid + "::ex" + idx;
+    var wantsRec = (ex.paliers && ex.paliers.length) ||
+      /bpm|tempo|vitesse|rapide|régular/i.test(ex.critere_reussite || "");
+    if (wantsRec) {
+      html += renderRecorderBox(exRecTag, "Enregistrer ma prise de cet exercice", null);
     }
     html += "</div>";
     return html;
@@ -271,7 +289,14 @@
       '<input type="number" id="tempoInput" min="30" max="220" value="' + (st.tempo || "") + '" placeholder="ex. 75"></div>';
     html += "</div></div>";
 
-    html += renderMetronome();
+    html += '<details class="accordeur-mini"><summary>🎸 Accorder ma basse</summary>' +
+      "<p class='res-verifie'>Jouez chaque corde à vide et comparez avec le son de référence. " +
+      "Accordeur chromatique au micro sur la page <a href='#/reference'>Manche</a>.</p>" +
+      '<div class="ref-notes">' +
+      ["E", "A", "D", "G"].map(function (sn) {
+        return '<button type="button" class="btn btn-small ref-note" data-string="' + sn + '">Corde ' + sn + " (à vide)</button>";
+      }).join("") +
+      "</div></details>";
 
     if (s.objectif) html += '<div class="info-box ok"><div class="box-title">Objectif de la séance</div>' + esc(s.objectif) + "</div>";
     if (s.competence) html += "<p>" + chip("Compétence", "blue") + " " + esc(s.competence) + "</p>";
@@ -288,7 +313,7 @@
 
     if (s.exercices && s.exercices.length) {
       html += "<h2>Exercices</h2>";
-      s.exercices.forEach(function (ex, i) { html += renderExercice(ex, i); });
+      s.exercices.forEach(function (ex, i) { html += renderExercice(ex, i, id); });
     }
 
     if (s.paliers_seance && s.paliers_seance.length) {
@@ -336,8 +361,7 @@
       html += '<div class="info-box"><div class="box-title">Ressource externe (connexion requise, optionnel)</div>' + resBody + "</div>";
     }
 
-    html += renderStrudel(s);
-    html += renderRecorder(id);
+    html += renderRecorderBox(id, "Enregistreur de la séance", "Comparez vos prises d'une semaine à l'autre pour mesurer vos progrès.");
 
     html += '<label class="field">Mes notes personnelles sur cette séance</label>' +
       '<textarea id="noteInput" placeholder="Ce qui a marché, ce qui bloque, tempo atteint, ressentis…">' + esc(st.note || "") + "</textarea>" +
@@ -585,8 +609,26 @@
 
   function renderReference() {
     var html = "<h1>Le manche de la basse (E-A-D-G)</h1>" +
-      "<p class='subtitle'>Repères des notes, frettes 0 à 12. Survole ou repère les cases : 3, 5, 7, 9, 12 (points de repère).</p>";
-    html += '<div class="card"><div class="fretboard-wrap">' + fretboardSVG({ maxFret: 12 }) + "</div></div>";
+      "<p class='subtitle'>Repères des notes, frettes 0 à 12. Cliquez sur n'importe quelle note du manche pour l'écouter.</p>";
+    html += '<div class="card"><div class="fretboard-wrap">' + fretboardSVG({ maxFret: 12 }) + "</div>" +
+      "<p class='res-verifie'>Cliquez sur une note pour l'entendre (fonctionne hors ligne).</p></div>";
+
+    html += '<div class="card" id="tunerCard"><h3>🎸 Accordeur chromatique (micro)</h3>' +
+      "<p>Jouez une corde à vide : l'accordeur détecte la note et vous dit si vous êtes trop bas ou trop haut. Fonctionne hors ligne, une fois le micro autorisé.</p>" +
+      '<div class="tuner-display">' +
+      '<div class="tuner-readout"><span id="tunerNote">—</span><span id="tunerCents"></span></div>' +
+      '<div class="tuner-bar"><div id="tunerNeedle"></div><span class="tuner-center"></span></div>' +
+      '<div id="tunerTarget" class="res-verifie"></div>' +
+      "</div>" +
+      '<p><button type="button" class="btn btn-primary" id="tunerStart">🎤 Activer le micro</button></p>' +
+      "<p class='res-verifie'>Astuce : accordez d'abord la corde A (référence la plus fiable), puis les autres par harmoniques ou avec les sons de référence ci-dessous.</p></div>";
+
+    html += '<div class="card"><h3>Sons de référence (E-A-D-G)</h3>' +
+      '<div class="ref-notes">' +
+      ["E", "A", "D", "G"].map(function (sn) {
+        return '<button type="button" class="btn ref-note" data-string="' + sn + '">Corde ' + sn + " — " + midiName(OPEN_MIDI[sn]) + "</button>";
+      }).join("") +
+      "</div></div>";
 
     var strings = ["E", "A", "D", "G"];
     html += "<h2>Notes par corde</h2><div class='card'><table class='dash-table'><tr><th>Corde</th>";
@@ -690,20 +732,122 @@
     });
   }
 
-  /* ---------------- Métronome (Web Audio, hors ligne) ---------------- */
+  /* ---------------- Moteur audio (Web Audio, hors ligne) ---------------- */
 
-  var metronome = {
-    ctx: null, timer: null, nextTime: 0, beat: 0,
-    bpm: 70, beatsPerBar: 4, running: false,
-    ensureCtx: function () {
+  var OPEN_FREQ = { E: 41.203, A: 55.0, D: 73.416, G: 97.999 };
+  var OPEN_MIDI = { E: 28, A: 33, D: 38, G: 43 }; // E1, A1, D2, G2
+
+  var audio = {
+    ctx: null,
+    ensure: function () {
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) throw new Error("Web Audio non disponible dans ce navigateur");
       if (!this.ctx) this.ctx = new AC();
       if (this.ctx.state === "suspended") this.ctx.resume();
       return this.ctx;
     },
+    freqFromMidi: function (midi) { return 440 * Math.pow(2, (midi - 69) / 12); },
+    pluck: function (freq, when, dur, vol) {
+      var ctx = this.ensure();
+      var o = ctx.createOscillator(), f = ctx.createBiquadFilter(), g = ctx.createGain();
+      o.type = "sawtooth";
+      o.frequency.value = freq;
+      f.type = "lowpass";
+      f.Q.value = 1;
+      f.frequency.setValueAtTime(1400, when);
+      f.frequency.exponentialRampToValueAtTime(320, when + Math.max(dur, 0.15));
+      var v = vol || 0.32;
+      g.gain.setValueAtTime(0.0001, when);
+      g.gain.exponentialRampToValueAtTime(v, when + 0.01);
+      g.gain.setTargetAtTime(v * 0.45, when + 0.03, 0.14);
+      g.gain.setTargetAtTime(0.0001, when + dur * 0.9, 0.06);
+      o.connect(f); f.connect(g); g.connect(ctx.destination);
+      o.start(when); o.stop(when + dur + 0.4);
+    },
+    note: function (midi, when, dur, vol) {
+      this.pluck(this.freqFromMidi(midi), when, dur || 0.5, vol);
+    },
+    openString: function (sn) {
+      var when = this.ensure().currentTime + 0.05;
+      this.pluck(OPEN_FREQ[sn], when, 2.2, 0.4);
+      return OPEN_MIDI[sn];
+    }
+  };
+
+  /* ---------------- Lecture des tablatures (hors ligne) ---------------- */
+
+  var TAB_CACHE = {}, tabSeq = 0;
+
+  function midiName(midi) {
+    return NOTES_SHARP[midi % 12] + (Math.floor(midi / 12) - 1);
+  }
+
+  function parseTab(tab) {
+    var lines = tab.split("\n");
+    var bodies = [];
+    lines.forEach(function (line) {
+      var m = line.match(/^\s*([GDAE])\|(.*)$/);
+      if (m) bodies.push({ str: m[1], body: m[2] });
+    });
+    var byCol = {};
+    bodies.forEach(function (b) {
+      for (var i = 0; i < b.body.length; i++) {
+        if (b.body[i] >= "0" && b.body[i] <= "9") {
+          var fretStr = b.body[i];
+          if (b.body[i] === "1" && b.body[i + 1] >= "0" && b.body[i + 1] <= "9") {
+            fretStr += b.body[i + 1]; i++;
+          }
+          var midi = OPEN_MIDI[b.str] + parseInt(fretStr, 10);
+          if (!byCol[i]) byCol[i] = [];
+          byCol[i].push(midi);
+        }
+      }
+    });
+    var cols = Object.keys(byCol).map(Number).sort(function (a, b) { return a - b; });
+    var events = cols.map(function (c, idx) {
+      var next = idx + 1 < cols.length ? cols[idx + 1] : c + 2;
+      return { col: c, durCols: Math.min(next - c, 4), midis: byCol[c] };
+    });
+    var hasOff = lines.some(function (l) { return !/^[GDAE]\|/.test(l) && l.indexOf("&") >= 0; });
+    return { events: events, hasOff: hasOff };
+  }
+
+  function playTab(tab, bpm) {
+    var parsed = parseTab(tab);
+    if (!parsed.events.length) { toast("Aucune note à jouer dans cette tablature"); return; }
+    var ctx = audio.ensure();
+    var beat = 60 / (bpm || 60);
+    var step = parsed.hasOff ? beat / 2 : beat;
+    var t0 = ctx.currentTime + 0.12;
+    parsed.events.forEach(function (ev) {
+      var when = t0 + ev.col * step;
+      var dur = ev.durCols * step * 0.92;
+      ev.midis.forEach(function (midi) { audio.note(midi, when, dur, 0.34); });
+    });
+  }
+
+  function strudelCodeFromTab(tab, bpm) {
+    var parsed = parseTab(tab);
+    var seq = parsed.events.map(function (ev) {
+      return ev.midis.map(midiName).join(",");
+    }).join(" ");
+    if (!seq) seq = "c2 c2 g2 a2";
+    return "// Accompagnement généré depuis la tablature de l'exercice — tempo " + (bpm || 60) + " BPM\n" +
+      "setcpm(" + (bpm || 60) + "/2)\n" +
+      'note("' + seq + '")\n' +
+      '  .s("sawtooth")\n' +
+      "  .clip(0.9)\n" +
+      "  .gain(0.8)\n" +
+      "// Lancez la lecture dans strudel.cc, puis jouez la tablature par-dessus.";
+  }
+
+  /* ---------------- Métronome (Web Audio, hors ligne) ---------------- */
+
+  var metronome = {
+    timer: null, nextTime: 0, beat: 0,
+    bpm: 70, beatsPerBar: 4, running: false,
     click: function (time, accent) {
-      var ctx = this.ctx;
+      var ctx = audio.ensure();
       var o = ctx.createOscillator(), g = ctx.createGain();
       o.frequency.value = accent ? 1600 : 1050;
       g.gain.setValueAtTime(0.0001, time);
@@ -715,38 +859,36 @@
       setTimeout(function () { metronome.pulse(); }, delay);
     },
     pulse: function () {
-      var dots = $("#metroDots");
-      if (!dots) return;
-      var children = dots.children;
-      for (var i = 0; i < children.length; i++) {
-        children[i].classList.toggle("on", i === this.beat);
-      }
+      $all("[data-metro-dots]").forEach(function (dots) {
+        for (var i = 0; i < dots.children.length; i++) {
+          dots.children[i].classList.toggle("on", i === metronome.beat);
+        }
+      });
     },
     schedule: function () {
       var lookahead = 0.12;
       while (this.nextTime < this.ctx.currentTime + lookahead) {
-        var accent = this.beat === 0;
-        this.click(this.nextTime, accent && this.beatsPerBar > 1);
+        this.click(this.nextTime, this.beat === 0 && this.beatsPerBar > 1);
         this.beat = (this.beat + 1) % this.beatsPerBar;
         this.nextTime += 60 / this.bpm;
       }
     },
     start: function () {
       if (this.running) return;
-      this.ensureCtx();
+      this.ctx = audio.ensure();
       this.beat = 0;
       this.nextTime = this.ctx.currentTime + 0.08;
       var self = this;
       this.timer = setInterval(function () { self.schedule(); }, 25);
       this.running = true;
-      this.ui();
+      this.syncUI();
     },
     stop: function () {
       if (this.timer) clearInterval(this.timer);
       this.timer = null;
       this.running = false;
       this.pulse();
-      this.ui();
+      this.syncUI();
     },
     toggle: function () {
       if (this.running) this.stop();
@@ -758,7 +900,7 @@
     setBpm: function (bpm) {
       bpm = Math.min(240, Math.max(30, parseInt(bpm, 10) || 70));
       this.bpm = bpm;
-      this.ui();
+      this.syncUI();
     },
     tapTimes: [],
     tap: function () {
@@ -772,69 +914,74 @@
         this.setBpm(Math.round(60000 / avg));
       }
     },
-    ui: function () {
-      var play = $("#metroPlay"), bpmNum = $("#metroBpm"), bpmRange = $("#metroRange"),
-        bpmVal = $("#metroBpmVal"), beats = $("#metroBeats"), dots = $("#metroDots");
-      if (play) {
-        play.textContent = this.running ? "⏸ Stop" : "▶ Démarrer";
-        play.classList.toggle("running", this.running);
-      }
-      if (bpmNum) bpmNum.value = this.bpm;
-      if (bpmRange) bpmRange.value = this.bpm;
-      if (bpmVal) bpmVal.textContent = this.bpm;
-      if (beats && !this.running) beats.value = this.beatsPerBar;
-      if (dots) {
-        if (dots.children.length !== this.beatsPerBar) {
+    syncUI: function () {
+      $all("[data-metro]").forEach(function (box) {
+        var q = function (sel) { return box.querySelector(sel); };
+        var play = q("[data-metro-play]");
+        if (play) {
+          play.textContent = metronome.running ? "⏸ Stop" : "▶ Démarrer";
+          play.classList.toggle("running", metronome.running);
+        }
+        var range = q("[data-metro-range]");
+        if (range) range.value = metronome.bpm;
+        var num = q("[data-metro-bpm]");
+        if (num) num.value = metronome.bpm;
+        var beats = q("[data-metro-beats]");
+        if (beats && !metronome.running) beats.value = metronome.beatsPerBar;
+        var dots = q("[data-metro-dots]");
+        if (dots && dots.children.length !== metronome.beatsPerBar) {
           dots.innerHTML = "";
-          for (var i = 0; i < this.beatsPerBar; i++) {
+          for (var i = 0; i < metronome.beatsPerBar; i++) {
             var d = document.createElement("span");
             d.className = "beat-dot";
             dots.appendChild(d);
           }
         }
-      }
+      });
     }
   };
 
-  function renderMetronome() {
-    return '<div class="metronome" id="metronomeBox">' +
-      '<div class="box-title">⏱ Métronome intégré (fonctionne hors ligne)</div>' +
+  function metroHTML() {
+    return '<details class="metro-mini" data-metro>' +
+      "<summary>⏱ Métronome</summary>" +
       '<div class="metro-controls">' +
-      '<button type="button" class="btn btn-primary" id="metroPlay">▶ Démarrer</button>' +
-      '<span class="metro-bpm"><strong id="metroBpmVal">70</strong> BPM</span>' +
-      '<button type="button" class="btn btn-small" id="metroMinus" aria-label="Ralentir de 5 BPM">−5</button>' +
-      '<input type="range" id="metroRange" min="30" max="240" step="1" value="70" aria-label="Tempo du métronome">' +
-      '<button type="button" class="btn btn-small" id="metroPlus" aria-label="Accélérer de 5 BPM">+5</button>' +
-      '<input type="number" id="metroBpm" min="30" max="240" value="70" aria-label="Tempo exact">' +
-      '<select id="metroBeats" aria-label="Mesure"><option value="2">2 temps</option><option value="3">3 temps</option><option value="4" selected>4 temps</option></select>' +
-      '<button type="button" class="btn btn-small" id="metroTap">TAP</button>' +
-      '<span id="metroDots" class="metro-dots" aria-hidden="true"></span>' +
-      "</div></div>";
+      '<button type="button" class="btn btn-small btn-primary" data-metro-play>▶ Démarrer</button>' +
+      '<button type="button" class="btn btn-small" data-metro-minus aria-label="Ralentir de 5 BPM">−5</button>' +
+      '<input type="range" data-metro-range min="30" max="240" step="1" value="70" aria-label="Tempo du métronome">' +
+      '<button type="button" class="btn btn-small" data-metro-plus aria-label="Accélérer de 5 BPM">+5</button>' +
+      '<input type="number" data-metro-bpm min="30" max="240" value="70" aria-label="Tempo exact">' +
+      '<select data-metro-beats aria-label="Mesure"><option value="2">2 temps</option><option value="3">3 temps</option><option value="4" selected>4 temps</option></select>' +
+      '<button type="button" class="btn btn-small" data-metro-tap>TAP</button>' +
+      '<span data-metro-dots class="metro-dots" aria-hidden="true"></span>' +
+      "</div></details>";
   }
 
   function wireMetronome() {
-    var box = $("#metronomeBox");
-    if (!box) return;
-    metronome.ui();
-    $("#metroPlay").addEventListener("click", function () { metronome.toggle(); });
-    $("#metroMinus").addEventListener("click", function () { metronome.setBpm(metronome.bpm - 5); });
-    $("#metroPlus").addEventListener("click", function () { metronome.setBpm(metronome.bpm + 5); });
-    $("#metroRange").addEventListener("input", function () { metronome.setBpm(this.value); });
-    $("#metroBpm").addEventListener("change", function () { metronome.setBpm(this.value); });
-    $("#metroBeats").addEventListener("change", function () {
-      metronome.beatsPerBar = parseInt(this.value, 10);
-      metronome.beat = 0;
-      metronome.ui();
+    metronome.syncUI();
+    $all("[data-metro]").forEach(function (box) {
+      var q = function (sel) { return box.querySelector(sel); };
+      q("[data-metro-play]").addEventListener("click", function () { metronome.toggle(); });
+      q("[data-metro-minus]").addEventListener("click", function () { metronome.setBpm(metronome.bpm - 5); });
+      q("[data-metro-plus]").addEventListener("click", function () { metronome.setBpm(metronome.bpm + 5); });
+      q("[data-metro-range]").addEventListener("input", function () { metronome.setBpm(this.value); });
+      q("[data-metro-bpm]").addEventListener("change", function () { metronome.setBpm(this.value); });
+      q("[data-metro-beats]").addEventListener("change", function () {
+        metronome.beatsPerBar = parseInt(this.value, 10);
+        metronome.beat = 0;
+        metronome.syncUI();
+      });
+      q("[data-metro-tap]").addEventListener("click", function () { metronome.tap(); });
     });
-    $("#metroTap").addEventListener("click", function () { metronome.tap(); });
     $all(".bpm-play").forEach(function (b) {
       b.addEventListener("click", function () {
         metronome.setBpm(b.getAttribute("data-bpm"));
         metronome.beatsPerBar = 4;
+        metronome.beat = 0;
         if (!metronome.running) metronome.start();
-        metronome.ui();
-        box.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        toast("Métronome lancé à " + metronome.bpm + " BPM");
+        var det = b.closest ? b.closest("details") : null;
+        if (det) det.open = true;
+        metronome.syncUI();
+        toast("Métronome : " + metronome.bpm + " BPM");
       });
     });
   }
@@ -876,151 +1023,136 @@
   var recorder = { media: null, chunks: [], startedAt: 0, timer: null };
 
   function recorderSupported() {
-    return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia &&
-      window.MediaRecorder && window.indexedDB);
+    return !!(typeof navigator !== "undefined" && navigator.mediaDevices &&
+      navigator.mediaDevices.getUserMedia && window.MediaRecorder && window.indexedDB);
   }
 
-  function renderRecorder(seanceId) {
-    var html = '<div class="recorder info-box" id="recorderBox" data-seance="' + esc(seanceId) + '">' +
-      '<div class="box-title">🎙 Enregistreur (stocké localement dans ce navigateur)</div>';
+  function renderRecorderBox(tag, title, note) {
+    var html = '<details class="rec-mini" data-rec-tag="' + esc(tag) + '">' +
+      "<summary>🎙 " + esc(title) + "</summary>";
     if (!recorderSupported()) {
-      html += "<p>Cet enregistrement nécessite un navigateur récent (Chrome, Edge ou Safari) et l'accès au microphone. " +
-        "Ouvrez le site dans Chrome pour enregistrer vos séances.</p>";
+      html += "<p class='res-verifie'>L'enregistrement nécessite un navigateur récent (Chrome, Edge ou Safari) et l'accès au microphone. Ouvrez le site dans Chrome pour enregistrer vos prises.</p>";
     } else {
       html += '<div class="rec-controls">' +
-        '<button type="button" class="btn btn-primary" id="recStart">● Enregistrer</button>' +
-        '<span id="recStatus">Prêt. Utilisez-le pour écouter vos progrès et comparer d\'une semaine à l\'autre.</span>' +
+        '<button type="button" class="btn btn-small btn-primary" data-rec-start>● Enregistrer</button>' +
+        '<span data-rec-status>La prise est stockée dans ce navigateur (hors ligne).</span>' +
         "</div>";
     }
-    html += '<div id="recList" class="rec-list"><p class="res-verifie">Chargement des enregistrements…</p></div>';
-    html += "</div>";
+    html += '<div data-rec-list class="rec-list"></div>';
+    if (note) html += "<p class='res-verifie'>" + esc(note) + "</p>";
+    html += "</details>";
     return html;
   }
 
-  function refreshRecorderList(seanceId) {
-    var list = $("#recList");
-    if (!list) return;
-    idbAll().then(function (all) {
-      var mine = (all || []).filter(function (r) { return r.seance === seanceId; })
-        .sort(function (a, b) { return b.id - a.id; });
-      if (!mine.length) {
-        list.innerHTML = '<p class="res-verifie">Aucun enregistrement pour cette séance.</p>';
-        return;
-      }
-      list.innerHTML = "";
-      mine.forEach(function (r) {
-        var item = document.createElement("div");
-        item.className = "rec-item";
-        var audio = document.createElement("audio");
-        audio.controls = true;
-        audio.preload = "none";
-        audio.src = URL.createObjectURL(r.blob);
-        var meta = document.createElement("div");
-        meta.className = "rec-meta";
-        meta.textContent = pad2(new Date(r.date).getDate()) + "/" + pad2(new Date(r.date).getMonth() + 1) + "/" +
-          new Date(r.date).getFullYear() + " — " + Math.round(r.duree / 1000) + " s";
-        var dl = document.createElement("button");
-        dl.className = "btn btn-small"; dl.type = "button"; dl.textContent = "⬇ Fichier";
-        dl.addEventListener("click", function () {
-          var a = document.createElement("a");
-          a.href = audio.src;
-          a.download = "basse-" + seanceId + "-" + r.date.slice(0, 10) + ".webm";
-          document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  function refreshRecorderList(tag) {
+    $all('[data-rec-tag="' + tag + '"] [data-rec-list]').forEach(function (list) {
+      idbAll().then(function (all) {
+        var mine = (all || []).filter(function (r) { return r.tag === tag; })
+          .sort(function (a, b) { return b.id - a.id; });
+        if (!mine.length) {
+          list.innerHTML = '<p class="res-verifie">Aucun enregistrement pour l\'instant.</p>';
+          return;
+        }
+        list.innerHTML = "";
+        mine.forEach(function (r) {
+          var item = document.createElement("div");
+          item.className = "rec-item";
+          var audio = document.createElement("audio");
+          audio.controls = true;
+          audio.preload = "none";
+          audio.src = URL.createObjectURL(r.blob);
+          var d = new Date(r.date);
+          var meta = document.createElement("div");
+          meta.className = "rec-meta";
+          meta.textContent = pad2(d.getDate()) + "/" + pad2(d.getMonth() + 1) + "/" + d.getFullYear() +
+            " — " + Math.round(r.duree / 1000) + " s";
+          var dl = document.createElement("button");
+          dl.className = "btn btn-small"; dl.type = "button"; dl.textContent = "⬇ Fichier";
+          dl.addEventListener("click", function () {
+            var a = document.createElement("a");
+            a.href = audio.src;
+            a.download = "basse-" + tag.replace(/[^a-z0-9-]/gi, "_") + "-" + r.date.slice(0, 10) + ".webm";
+            document.body.appendChild(a); a.click(); document.body.removeChild(a);
+          });
+          var del = document.createElement("button");
+          del.className = "btn btn-small danger"; del.type = "button"; del.textContent = "🗑 Supprimer";
+          del.addEventListener("click", function () {
+            idbDelete(r.id).then(function () { refreshRecorderList(tag); toast("Enregistrement supprimé"); })
+              .catch(function (e) { toast("Suppression impossible : " + e.message); });
+          });
+          item.appendChild(audio); item.appendChild(meta); item.appendChild(dl); item.appendChild(del);
+          list.appendChild(item);
         });
-        var del = document.createElement("button");
-        del.className = "btn btn-small danger"; del.type = "button"; del.textContent = "🗑 Supprimer";
-        del.addEventListener("click", function () {
-          idbDelete(r.id).then(function () { refreshRecorderList(seanceId); toast("Enregistrement supprimé"); })
-            .catch(function (e) { toast("Suppression impossible : " + e.message); });
-        });
-        item.appendChild(audio); item.appendChild(meta); item.appendChild(dl); item.appendChild(del);
-        list.appendChild(item);
+      }).catch(function (e) {
+        list.innerHTML = '<p class="res-verifie">Enregistrements indisponibles : ' + esc(e.message) + "</p>";
       });
-    }).catch(function (e) {
-      list.innerHTML = '<p class="res-verifie">Enregistrements indisponibles : ' + esc(e.message) + "</p>";
     });
   }
 
-  function wireRecorder() {
-    var box = $("#recorderBox");
-    if (!box) return;
-    var seanceId = box.getAttribute("data-seance");
-    var startBtn = $("#recStart");
-    if (startBtn) startBtn.addEventListener("click", function () {
-      if (recorder.media && recorder.media.state === "recording") {
-        recorder.media.stop();
-        return;
-      }
-      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
-        var mime = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
-        recorder.media = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
-        recorder.chunks = [];
-        recorder.startedAt = Date.now();
-        recorder.media.ondataavailable = function (e) { if (e.data && e.data.size) recorder.chunks.push(e.data); };
-        recorder.media.onstop = function () {
-          stream.getTracks().forEach(function (t) { t.stop(); });
-          if (recorder.timer) clearInterval(recorder.timer);
-          var duree = Date.now() - recorder.startedAt;
-          var blob = new Blob(recorder.chunks, { type: recorder.media.mimeType || "audio/webm" });
-          idbAdd({ seance: seanceId, blob: blob, date: new Date().toISOString(), duree: duree })
-            .then(function () {
-              toast("Enregistrement sauvegardé ✔");
-              refreshRecorderList(seanceId);
-            })
-            .catch(function (e) { toast("Sauvegarde impossible : " + e.message); });
-          startBtn.textContent = "● Enregistrer";
-          startBtn.classList.remove("recording");
-          $("#recStatus").textContent = "Prêt.";
-        };
-        recorder.media.start();
-        startBtn.textContent = "⏹ Arrêter l'enregistrement";
-        startBtn.classList.add("recording");
-        var sec = 0;
-        $("#recStatus").textContent = "Enregistrement… 0 s";
-        recorder.timer = setInterval(function () {
-          sec++;
-          var s = $("#recStatus");
-          if (s) s.textContent = "Enregistrement… " + sec + " s";
-        }, 1000);
-      }).catch(function (e) {
-        toast("Micro inaccessible : " + (e.message || e.name || "permission refusée"));
+  function wireRecorderBoxes() {
+    $all("[data-rec-tag]").forEach(function (box) {
+      var tag = box.getAttribute("data-rec-tag");
+      var startBtn = box.querySelector("[data-rec-start]");
+      if (!startBtn) return;
+      startBtn.addEventListener("click", function () {
+        if (recorder.media && recorder.media.state === "recording") {
+          if (box.contains(recorder.media._box)) { recorder.media.stop(); return; }
+          toast("Un enregistrement est déjà en cours — arrêtez-le d'abord");
+          return;
+        }
+        navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+          var mime = MediaRecorder.isTypeSupported("audio/webm") ? "audio/webm" : "";
+          var rec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
+          recorder.media = rec;
+          rec._box = box;
+          recorder.chunks = [];
+          recorder.startedAt = Date.now();
+          var status = box.querySelector("[data-rec-status]");
+          rec.ondataavailable = function (e) { if (e.data && e.data.size) recorder.chunks.push(e.data); };
+          rec.onstop = function () {
+            stream.getTracks().forEach(function (t) { t.stop(); });
+            if (recorder.timer) clearInterval(recorder.timer);
+            var duree = Date.now() - recorder.startedAt;
+            var blob = new Blob(recorder.chunks, { type: rec.mimeType || "audio/webm" });
+            idbAdd({ tag: tag, blob: blob, date: new Date().toISOString(), duree: duree })
+              .then(function () { toast("Enregistrement sauvegardé ✔"); refreshRecorderList(tag); })
+              .catch(function (e) { toast("Sauvegarde impossible : " + e.message); });
+            startBtn.textContent = "● Enregistrer";
+            startBtn.classList.remove("recording");
+            if (status) status.textContent = "La prise est stockée dans ce navigateur (hors ligne).";
+          };
+          rec.start();
+          startBtn.textContent = "⏹ Arrêter";
+          startBtn.classList.add("recording");
+          var sec = 0;
+          if (status) status.textContent = "Enregistrement… 0 s";
+          recorder.timer = setInterval(function () {
+            sec++;
+            var s = box.querySelector("[data-rec-status]");
+            if (s) s.textContent = "Enregistrement… " + sec + " s";
+          }, 1000);
+        }).catch(function (e) {
+          toast("Micro inaccessible : " + (e.message || e.name || "permission refusée"));
+        });
       });
+      refreshRecorderList(tag);
     });
-    refreshRecorderList(seanceId);
   }
 
   /* ---------------- Strudel (accompagnement en ligne, optionnel) ---------------- */
 
-  function renderStrudel(s) {
-    var bpm = (s.paliers_seance && s.paliers_seance[0]) || 70;
-    var code =
-      "// Accompagnement à jouer en même temps que votre exercice\n" +
-      "// Tempo de la séance : " + bpm + " BPM — adaptez les notes ci-dessous\n" +
-      "setcpm(" + bpm + "/4)\n" +
-      'note("<c2 c2 g1 a1>")\n' +
-      '  .s("sawtooth")\n' +
-      "  .clip(0.9)\n" +
-      "  .gain(0.8)";
-    return '<div class="strudel-box info-box">' +
-      '<div class="box-title">🎧 Accompagnement Strudel (en ligne, optionnel)</div>' +
-      "<p>Copiez ce motif dans <a href='https://strudel.cc/' target='_blank' rel='noopener'>strudel.cc</a> : " +
-      "il joue un accompagnement simple que vous suivez à la basse. Modifiez les notes entre guillemets pour " +
-      "l'adapter à l'exercice du jour. Fonctionne uniquement en ligne — la formation reste complète sans lui.</p>" +
-      '<pre class="strudel-code" id="strudelCode">' + esc(code) + "</pre>" +
-      '<p><button type="button" class="btn btn-small" id="strudelCopy">📋 Copier le motif</button> ' +
-      "<a class='btn btn-small' href='https://strudel.cc/' target='_blank' rel='noopener'>Ouvrir strudel.cc ↗</a></p>" +
-      "</div>";
-  }
-
-  function wireStrudel() {
-    var btn = $("#strudelCopy");
-    if (!btn) return;
-    btn.addEventListener("click", function () {
-      var code = $("#strudelCode").textContent;
-      var done = function () { toast("Motif copié — collez-le dans strudel.cc ✔"); };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(code).then(done, function () { fallbackCopy(code, done); });
-      } else fallbackCopy(code, done);
+  function wireStrudelCopies() {
+    $all(".strudel-copy").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var box = btn.closest ? btn.closest(".strudel-mini") : null;
+        var pre = box ? box.querySelector(".strudel-code") : null;
+        if (!pre) return;
+        var code = pre.textContent;
+        var done = function () { toast("Motif copié — collez-le dans strudel.cc ✔"); };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(code).then(done, function () { fallbackCopy(code, done); });
+        } else fallbackCopy(code, done);
+      });
     });
   }
 
@@ -1033,6 +1165,118 @@
     document.body.removeChild(ta);
   }
 
+  /* ---------------- Accordeur chromatique (micro, hors ligne) ---------------- */
+
+  function tunerDetectPitch(buf, sampleRate) {
+    var SIZE = buf.length, rms = 0, i;
+    for (i = 0; i < SIZE; i++) rms += buf[i] * buf[i];
+    rms = Math.sqrt(rms / SIZE);
+    if (rms < 0.015) return -1;
+    var r1 = 0, r2 = SIZE - 1, thres = 0.2;
+    for (i = 0; i < SIZE / 2; i++) { if (Math.abs(buf[i]) < thres) { r1 = i; break; } }
+    for (i = 1; i < SIZE / 2; i++) { if (Math.abs(buf[SIZE - i]) < thres) { r2 = SIZE - i; break; } }
+    var seg = buf.slice(r1, r2);
+    SIZE = seg.length;
+    if (SIZE < 100) return -1;
+    var c = new Array(SIZE);
+    for (i = 0; i < SIZE; i++) c[i] = 0;
+    for (i = 0; i < SIZE; i++) {
+      for (var j = 0; j < SIZE - i; j++) c[i] += seg[j] * seg[j + i];
+    }
+    var d = 0; while (d < SIZE - 1 && c[d] > c[d + 1]) d++;
+    var maxval = -1, maxpos = -1;
+    for (i = d; i < SIZE; i++) { if (c[i] > maxval) { maxval = c[i]; maxpos = i; } }
+    if (maxpos <= 0) return -1;
+    var T0 = maxpos;
+    var x1 = c[T0 - 1] || 0, x2 = c[T0], x3 = c[T0 + 1] || 0;
+    var a = (x1 + x3 - 2 * x2) / 2, b = (x3 - x1) / 2;
+    if (a) T0 = T0 - b / (2 * a);
+    var freq = sampleRate / T0;
+    if (freq < 30 || freq > 500) return -1;
+    return freq;
+  }
+
+  var tuner = {
+    stream: null, analyser: null, raf: null, frame: 0, on: false,
+    start: function () {
+      var self = this;
+      navigator.mediaDevices.getUserMedia({
+        audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }
+      }).then(function (stream) {
+        var ctx = audio.ensure();
+        self.stream = stream;
+        self.analyser = ctx.createAnalyser();
+        self.analyser.fftSize = 1024;
+        ctx.createMediaStreamSource(stream).connect(self.analyser);
+        self.on = true;
+        self.frame = 0;
+        var btn = $("#tunerStart");
+        if (btn) { btn.textContent = "⏹ Couper le micro"; btn.classList.add("recording"); }
+        self.loop();
+      }).catch(function (e) {
+        toast("Micro inaccessible : " + (e.message || e.name || "permission refusée"));
+      });
+    },
+    stop: function () {
+      this.on = false;
+      if (this.raf) cancelAnimationFrame(this.raf);
+      this.raf = null;
+      if (this.stream) this.stream.getTracks().forEach(function (t) { t.stop(); });
+      this.stream = null; this.analyser = null;
+      var btn = $("#tunerStart");
+      if (btn) { btn.textContent = "🎤 Activer le micro"; btn.classList.remove("recording"); }
+      var n = $("#tunerNote"); if (n) n.textContent = "—";
+      var cents = $("#tunerCents"); if (cents) cents.textContent = "";
+      var needle = $("#tunerNeedle"); if (needle) needle.style.left = "50%";
+      var target = $("#tunerTarget"); if (target) target.textContent = "";
+    },
+    loop: function () {
+      var self = this;
+      var buf = new Float32Array(this.analyser.fftSize);
+      function tick() {
+        if (!self.on) return;
+        self.raf = requestAnimationFrame(tick);
+        self.frame++;
+        if (self.frame % 2) return;
+        self.analyser.getFloatTimeDomainData(buf);
+        var pitch = tunerDetectPitch(buf, audio.ctx.sampleRate);
+        self.display(pitch);
+      }
+      tick();
+    },
+    display: function (pitch) {
+      var note = $("#tunerNote"), centsEl = $("#tunerCents"), needle = $("#tunerNeedle"), target = $("#tunerTarget");
+      if (!note) return;
+      if (!pitch) return;
+      var midi = Math.round(69 + 12 * Math.log2(pitch / 440));
+      var cents = Math.round(1200 * Math.log2(pitch / audio.freqFromMidi(midi)));
+      note.textContent = midiName(midi);
+      centsEl.textContent = (cents > 0 ? "+" : "") + cents + " cents";
+      var clamped = Math.max(-50, Math.min(50, cents));
+      needle.style.left = (50 + clamped) + "%";
+      needle.classList.toggle("ok", Math.abs(cents) <= 5);
+      var best = null, bestD = 99;
+      ["E", "A", "D", "G"].forEach(function (sn) {
+        var d = ((midi - OPEN_MIDI[sn]) % 12 + 12) % 12;
+        if (d > 6) d = 12 - d;
+        if (d < bestD) { bestD = d; best = sn; }
+      });
+      target.textContent = "Comparez à la corde " + best + (bestD === 0 ? " — bonne corde !" : "");
+    }
+  };
+
+  function wireTuner() {
+    var btn = $("#tunerStart");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      if (tuner.on) tuner.stop();
+      else {
+        try { tuner.start(); }
+        catch (e) { toast("Accordeur indisponible : " + e.message); }
+      }
+    });
+  }
+
   /* ---------------- Recherche et filtres ---------------- */
 
   function seanceSearchText(s, w) {
@@ -1041,12 +1285,7 @@
     return parts.join(" ").toLowerCase();
   }
 
-  function doSearch() {
-    var q = ($("#q").value || "").trim().toLowerCase();
-    var mois = $("#qMois").value;
-    var etat = $("#qEtat").value;
-    var type = $("#qType").value;
-    var out = $("#qResults");
+  function searchCore(q, mois, etat, type) {
     var results = [];
     WEEKS.forEach(function (w) {
       if (mois && String(w.mois) !== mois) return;
@@ -1061,6 +1300,16 @@
         results.push({ s: s, w: w, done: done, isFac: isFac });
       });
     });
+    return results;
+  }
+
+  function doSearch() {
+    var q = ($("#q").value || "").trim().toLowerCase();
+    var mois = $("#qMois").value;
+    var etat = $("#qEtat").value;
+    var type = $("#qType").value;
+    var out = $("#qResults");
+    var results = searchCore(q, mois, etat, type);
     var html = "<p class='res-verifie'>" + results.length + " séance" + (results.length === 1 ? "" : "s") + " trouvée" + (results.length === 1 ? "" : "s") + "</p>";
     results.forEach(function (r) {
       html += '<div class="card search-hit">' +
@@ -1106,6 +1355,55 @@
     doSearch();
   }
 
+  function wireGlobalSearch() {
+    var input = $("#globalSearch");
+    if (!input) return;
+    var out = $("#globalResults");
+    input.addEventListener("input", function () {
+      var q = input.value.trim().toLowerCase();
+      if (q.length < 2) { out.hidden = true; out.innerHTML = ""; return; }
+      var res = searchCore(q, "", "", "").slice(0, 8);
+      out.innerHTML = res.length ? res.map(function (r) {
+        return "<a href='#/seance/" + r.s.id + "'><strong>" + esc(r.s.id) + " — " + esc(r.s.titre) + "</strong>" +
+          "<span class='meta'>Semaine " + r.w.semaine + (r.done ? " · réalisée" : "") + "</span></a>";
+      }).join("") : "<span class='search-empty'>Aucune séance trouvée</span>";
+      out.hidden = false;
+    });
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { out.hidden = true; input.blur(); }
+    });
+  }
+
+  function closeGlobalSearch() {
+    var input = $("#globalSearch"), out = $("#globalResults");
+    if (out) { out.hidden = true; out.innerHTML = ""; }
+    if (input) input.value = "";
+  }
+
+  function wireNoteClicks() {
+    document.body.addEventListener("click", function (e) {
+      if (!e.target || !e.target.closest) return;
+      var el = e.target.closest(".fret-note, .ref-note");
+      if (!el) return;
+      try { audio.ensure(); } catch (err) { toast("Audio indisponible : " + err.message); return; }
+      if (el.classList.contains("ref-note")) {
+        var sn = el.getAttribute("data-string");
+        var midi = audio.openString(sn);
+        toast("Corde " + sn + " — " + midiName(midi));
+      } else {
+        var m = parseInt(el.getAttribute("data-midi"), 10);
+        audio.note(m, audio.ctx.currentTime + 0.02, 1.2, 0.4);
+      }
+    });
+    document.body.addEventListener("click", function (e) {
+      if (!e.target || !e.target.closest) return;
+      if (!e.target.closest("#topSearch")) {
+        var out = $("#globalResults");
+        if (out) out.hidden = true;
+      }
+    });
+  }
+
   /* ---------------- Routeur ---------------- */
 
   function route() {
@@ -1115,6 +1413,7 @@
     var m;
 
     if (!/^#\/seance\//.test(hash) && metronome.running) metronome.stop();
+    if (hash !== "#/reference" && tuner.on) tuner.stop();
 
     if (hash === "#/" || hash === "#" || hash === "") {
       html = renderAccueil(); setActiveNav("accueil");
@@ -1142,14 +1441,23 @@
     wireSeanceEvents();
     wireSemaineEvents();
     wireMetronome();
-    wireRecorder();
-    wireStrudel();
+    wireRecorderBoxes();
+    wireStrudelCopies();
+    wireTuner();
     wireSearch();
     wireExportImport("#exportBtn2", "#importBtn2", "#importFile2");
   }
 
   function wireSeanceEvents() {
     wireVideoEmbeds($("#main"));
+    $all(".tab-play").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var cached = TAB_CACHE[b.getAttribute("data-tab")];
+        if (!cached) return;
+        try { playTab(cached.tab, cached.bpm); }
+        catch (e) { toast("Lecture impossible : " + e.message); }
+      });
+    });
     var idMatch = location.hash.match(/^#\/seance\/([A-Z0-9-]+)$/i);
     if (!idMatch) return;
     var id = idMatch[1];
@@ -1194,6 +1502,8 @@
     renderSidebar();
     updateTopbar();
     wireExportImport("#exportBtn", "#importBtn", "#importFile");
+    wireGlobalSearch();
+    wireNoteClicks();
 
     $("#menuBtn").addEventListener("click", function () {
       $("#sidebar").classList.toggle("open");
@@ -1207,6 +1517,7 @@
     window.addEventListener("hashchange", function () {
       $("#sidebar").classList.remove("open");
       $("#sidebarBackdrop").classList.remove("show");
+      closeGlobalSearch();
       route();
     });
 
