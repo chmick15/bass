@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "riff",
     "confiance_tab": "exact-simplifie",
-    "note": "Riff simplifié : notes E-E-E-G-E-D-E-D-E. Version facile sur corde E à vide (0-3-5), version normale sur corde A comme l'original (cases 7-10-5). Rythme simplifié en noires et croches pour ce niveau."
+    "note": "Riff simplifié : notes Mi-Mi-Sol-Mi-Ré-Do-Si (E-E-G-E-D-C-B), vérifié sur les tablatures en ligne (Ultimate-Guitar, version officielle UG) ; l'original est en 7/8, le rythme est ici simplifié en croches. Version facile sur corde E à vide (0-3-5), version normale sur corde A comme l'original (cases 7-10-5). Rythme simplifié en noires et croches pour ce niveau."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le riff de Seven Nation Army à 70 BPM et les croches à 80 BPM.",
@@ -185,7 +185,7 @@
         {
           "nom": "2.2 — SNA version facile (corde E)",
           "description": "Le riff sur la corde E : 0-0-0-3-0-5-0-5-0, en noires et tenues simples. Répéter 8 fois, lentement.",
-          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|--0---0---0-3-0-|\n   1 2 3 4 1 2 3 4  (E E E G E, puis D E D E à la mesure suivante)\nG|----------------|\nD|----------------|\nA|----------------|\nE|--5-0---5-0-----|\n   1 & 2 & 3 & 4 &",
+          "tablature": "G|----------------|\nD|----------------|\nA|----------5-3-2-|\nE|0---0-3-0-------|\n   1 2 & 3 & 4 &  (Mi Mi Sol Mi, puis Ré Do Si — notes exactes du riff)",
           "diagramme": null,
           "tempo_depart": 60,
           "paliers": [
@@ -199,7 +199,7 @@
         {
           "nom": "2.3 — SNA version normale (corde A)",
           "description": "Même riff sur la corde A (comme l'original) : 7-7-7-10-7-5-7-5-7. Bien plus difficile : main gauche en position 5 puis déplacement pour la 10.",
-          "tablature": "G|--------------------|\nD|--------------------|\nA|--7---7---7-10-7-5--|\nE|--------------------|\n   1 2 3 4 1 2 3 4    (puis 7-5-7 mesure suivante)",
+          "tablature": "G|--------------------|\nD|--------------------|\nA|7---7-10-7-5-3-2----|\nE|--------------------|\n   1 2 & 3 & 4 &      (Mi Mi Sol Mi Ré Do Si — riff original sur la corde A)",
           "diagramme": "Position : index case 5 (corde A), annulaire 7, déplacement main pour case 10 (ou auriculaire en étirement).",
           "tempo_depart": 55,
           "paliers": [

@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "riff",
     "confiance_tab": "exact-simplifie",
-    "note": "Riff principal simplifié sur la corde E : E-E-E-E-G-A-Bb-B (0-0-0-0-3-5-6-7), rythme simplifié. La ligne originale inclut des notes étouffées qui seront ajoutées en semaine 10."
+    "note": "Notes du riff vérifiées en ligne (Ultimate-Guitar) : Mi-Mi-Mi-Mi | Mi-Mi-Sol-Mi-La, avec La-Sol en fin de phrase de 4 mesures (E-E-E-E | E-E-G-E-A ... A-G), tout sur la corde E (cases 0, 3, 5). Rythme simplifié en croches ; les notes étouffées de l'original seront ajoutées en semaine 10."
   },
   "bilan": {
     "type": "bilan-mensuel",
@@ -198,7 +198,7 @@
         {
           "nom": "2.1 — Le motif chromatique final",
           "description": "Isoler la fin du riff : Bb-B (cases 6-7) en croches, joué 12 fois. C'est le moment le plus délicat.",
-          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|----6-7-|\n   3 & 4 &  (Bb B en croches)",
+          "tablature": "G|--------|\nD|--------|\nA|--------|\nE|----6-7-|\n   3 & 4 &  (Sib-Si : l'approche chromatique du pré-refrain, La-La-La-Sib-Si)",
           "diagramme": "Doigtés : case 6 = auriculaire en extension depuis la position index-3/annulaire-5, ou petit déplacement de la main. Choisir UNE option et s'y tenir.",
           "tempo_depart": 60,
           "paliers": [
@@ -212,7 +212,7 @@
         {
           "nom": "2.2 — Le riff complet",
           "description": "Jouer le riff simplifié en boucle : E-E-E-E (noires et croches) puis G-A-Bb-B. Compter à voix haute.",
-          "tablature": "G|--------------------|--------------------|\nD|--------------------|--------------------|\nA|--------------------|--------------------|\nE|--0-0-0-0-3-5-6-7---|--0-0-0-0-3-5-6-7---|\n   1 & 2 & 3 & 4 & 1 & |1 & 2 & 3 & 4 & 1 &  (E E E E G A | Bb B, en boucle, version simplifiée)",
+          "tablature": "G|----------------|----------------|----------------|----------------|\nD|----------------|----------------|----------------|----------------|\nA|----------------|----------------|----------------|----------------|\nE|0---0---0---0-0-|0-0-3-0-5-5-----|0---0---0---0-0-|0-0-3-0-5-5-5-3-|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Mi-Mi-Mi-Mi | Mi-Mi-Sol-Mi-La, en boucle ; La-Sol en fin de phrase)",
           "diagramme": "Notes : E (à vide) G (3) A (5) Bb (6) B (7). Rythme pédagogique simplifié : l'original joue avec des notes étouffées, ajoutées en semaine 10.",
           "tempo_depart": 60,
           "paliers": [

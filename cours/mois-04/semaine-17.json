@@ -20,7 +20,7 @@
     "categorie": "A",
     "type": "approche",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Riff approché : pattern octave slap (thumb fondamentale + pop octave) sur le motif rythmique du morceau, transposé en Mi, simplifié. Objectif : la logique du pattern, pas la reprise exacte."
+    "note": "Notes du riff vérifiées en ligne (Ultimate-Guitar, transcription officielle) : Mi-Mi-Mi-Sol-Sol-La-La (corde E, cases 0-0-0-3-3-5-5), joué en triolets à l'origine. Slap : thumb sur toutes les notes, pops optionnels sur les octaves (Sol corde G à vide, La corde A à vide). Objectif : la logique du pattern, pas la reprise exacte."
   },
   "bilan": {
     "type": "bilan-mensuel",
@@ -183,7 +183,7 @@
         {
           "nom": "2.1 — Le pattern du riff",
           "description": "Jouer le pattern simplifié : thumb E (1), pop octave (2), thumb E (3), thumb E + pop octave (4). En boucle, 8 mesures, à 55 BPM.",
-          "tablature": "G|--------|\nD|----2---|\nA|--------|\nE|--0---0-|\n   1 2 3 4  (thumb, pop, thumb, thumb+pop — en boucle)",
+          "tablature": "G|----------------|\nD|----------------|\nA|----------------|\nE|--0-0-0-3-3-5-5-|\n   1 & 2 & 3 & 4 &  (Mi Mi Mi Sol Sol La La — riff réel ; thumb partout, triolets à l'origine, pops optionnels sur les octaves)",
           "diagramme": "Pattern pédagogique de Higher Ground (transposé en Mi, rythme simplifié) : T (thumb) sur 1 et 3, P (pop octave) sur 2, T+P sur 4.",
           "tempo_depart": 55,
           "paliers": [

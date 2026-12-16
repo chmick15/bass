@@ -20,7 +20,7 @@
     "categorie": "B (Good Times) / A (Chan Chan)",
     "type": "extrait",
     "confiance_tab": "arrangement-pedagogique",
-    "note": "Good Times : ligne disco emblématique simplifiée (croches + octaves). Chan Chan : ligne bucolique sur Em-G, un des morceaux les plus accessibles du répertoire."
+    "note": "Good Times : ligne vérifiée en ligne (Ultimate-Guitar, tab de Tonus) — tonalité Mi DORIEN, la ligne ne quitte jamais Mi : Mi-Mi-Mi (note étouffée) Mi-Fa#-Sol puis La-Si-Do# et La-La-La-Si en ligature. Chan Chan : ligne de basse réelle vérifiée (Ultimate-Guitar, tab de lily.b.stevenson) : boucle Ré-Fa puis Si-Do#-La (corde D cases 0-3, corde G cases 0-2, corde A à vide). Un des morceaux les plus accessibles du répertoire."
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer Good Times à 105 BPM et Chan Chan à 90 BPM.",
@@ -77,7 +77,7 @@
         {
           "nom": "1.2 — La ligne complète",
           "description": "La ligne complète de l'extrait (4 mesures avec les changements de fondamentale), à 90 BPM puis 105.",
-          "tablature": "G|--------7-------|--------7-------|--------7-------|--------7-------|\nD|----------------|----------------|----------------|----------------|\nA|----------------|--------0-------|----------------|--------2-------|\nE|--0-0-x-0-0-x-x-|----------------|--5-5-x-5-5-x-x-|----------------|\n   1 & 2 & 3 & 4 &  (E | A | D | E : cellule transposée, à vérifier avec la ressource)",
+          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|0-2-4---0-0-0-2-|\nE|0-0-0-x-0-2-3---|----------------|\n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &  (Mi-Mi-Mi (ghost), Mi-Fa#-Sol | La-Si-Do# puis La-La-La-Si : boucle Mi dorien, la ligne ne quitte jamais Mi)",
           "diagramme": null,
           "tempo_depart": 90,
           "paliers": [
@@ -184,7 +184,7 @@
         {
           "nom": "2.2 — Chan Chan : la ligne",
           "description": "Jouer la ligne simplifiée de Chan Chan (Em-G) à 75 BPM : fondamentales + quelques notes de la gamme.",
-          "tablature": "G|----------------|----------------|\nD|----------------|----------------|\nA|----------------|--------5-7-----|\nE|--0-0-0---0-0-0-|--3-3-3---------|\n   1 2 3 4        (Em : E répété | G : G + passage A-B, ligne bucolique à affiner avec la ressource)",
+          "tablature": "G|----------------|0---2-----------|\nD|0---3-----------|----------------|\nA|----------------|--------0-------|\n   1 2 3 4 1 2 3 4  1 2 3 4 1 2 3 4  (Ré-Fa | Si-Do#-La : la boucle réelle du morceau, jouée souple)",
           "diagramme": "Chan Chan : alternance Em / G, ligne qui suit le chant, avec des tenues et des silences.",
           "tempo_depart": 75,
           "paliers": [
