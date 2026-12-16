@@ -58,7 +58,24 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|                                \nA|                                \nE|0       0       0             0 \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|                                \nA|                                \nE|0       0       0             0 \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "E majeur",
+  "positions_rythme": [
+   "1",
+   "2",
+   "3",
+   "4 a"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "E",
+    "c": 3,
+    "f": 0
+   }
+  ],
+  "rythme_tab": "G|                                \nD|                                \nA|                                \nE|0       0       0             0 \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "E",
+  "notes_tab": "G|                \nD|                \nA|                \nE|0               \n   1 & 2 & 3 & 4 &"
  },
  "around-the-world": {
   "titre": "Daft Punk — Around The World",
@@ -165,7 +182,62 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|4   2                           \nA|0       5   3   2               \nE|                    5   3       \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|4   2                           \nA|0       5   3   2               \nE|                    5   3       \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "E mineur",
+  "positions_rythme": [
+   "1",
+   "1 &",
+   "2",
+   "2 &",
+   "3",
+   "3 &",
+   "4"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "A",
+    "c": 2,
+    "f": 0
+   },
+   {
+    "nom": "E",
+    "c": 1,
+    "f": 2
+   },
+   {
+    "nom": "F#",
+    "c": 1,
+    "f": 4
+   },
+   {
+    "nom": "D",
+    "c": 2,
+    "f": 5
+   },
+   {
+    "nom": "C",
+    "c": 2,
+    "f": 3
+   },
+   {
+    "nom": "B",
+    "c": 2,
+    "f": 2
+   },
+   {
+    "nom": "A",
+    "c": 3,
+    "f": 5
+   },
+   {
+    "nom": "G",
+    "c": 3,
+    "f": 3
+   }
+  ],
+  "rythme_tab": "G|                                \nD|0   0                           \nA|0       0   0   0               \nE|                    0   0       \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "A",
+  "notes_tab": "G|                |                \nD|    2   4       |                \nA|0           5   |3   2           \nE|                |        5   3   \n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &"
  },
  "billie-jean": {
   "titre": "Michael Jackson — Billie Jean",
@@ -280,7 +352,48 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|4       2   4   2               \nA|    4               4   2   4   \nE|2           2                   \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|4       2   4   2               \nA|    4               4   2   4   \nE|2           2                   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "F# mineur",
+  "positions_rythme": [
+   "1",
+   "1 &",
+   "2",
+   "2 &",
+   "3",
+   "3 &",
+   "4",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "F#",
+    "c": 1,
+    "f": 4
+   },
+   {
+    "nom": "F#",
+    "c": 3,
+    "f": 2
+   },
+   {
+    "nom": "C#",
+    "c": 2,
+    "f": 4
+   },
+   {
+    "nom": "E",
+    "c": 1,
+    "f": 2
+   },
+   {
+    "nom": "B",
+    "c": 2,
+    "f": 2
+   }
+  ],
+  "rythme_tab": "G|                                \nD|0       0   0   0               \nA|    0               0   0   0   \nE|0           0                   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "D",
+  "notes_tab": "G|                |                \nD|4           2   |                \nA|        4       |2               \nE|    2           |                \n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &"
  },
  "californication": {
   "titre": "Red Hot Chili Peppers — Californication",
@@ -387,7 +500,43 @@
     "ghost": false
    }
   ],
-  "tab": "G|                  9     9     9     7  7        \nD|7           7                             10    \nA|                                                \nE|                                                \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a"
+  "tab": "G|                  9     9     9     7  7        \nD|7           7                             10    \nA|                                                \nE|                                                \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a",
+  "tonalite_probable": "E mineur",
+  "positions_rythme": [
+   "1",
+   "2",
+   "2 &",
+   "3",
+   "3 &",
+   "4",
+   "4 e",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "A",
+    "c": 1,
+    "f": 7
+   },
+   {
+    "nom": "E",
+    "c": 0,
+    "f": 9
+   },
+   {
+    "nom": "D",
+    "c": 0,
+    "f": 7
+   },
+   {
+    "nom": "C",
+    "c": 1,
+    "f": 10
+   }
+  ],
+  "rythme_tab": "G|            0   0   0   0 0     \nD|0       0                   0   \nA|                                \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "G",
+  "notes_tab": "G|      9     7           \nD|7                 10    \nA|                        \nE|                        \n   1  &  2  &  3  &  4  &"
  },
  "cant-stop": {
   "titre": "Red Hot Chili Peppers — Can't Stop",
@@ -521,7 +670,42 @@
     "ghost": false
    }
   ],
-  "tab": "G|    7   9     7   7   9   9     \nD|                                \nA|7           7   7   7   7   7   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|    7   9     7   7   9   9     \nD|                                \nA|7           7   7   7   7   7   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "E mineur",
+  "positions_rythme": [
+   "1",
+   "1 &",
+   "2",
+   "2 &",
+   "2 a",
+   "3",
+   "3 e",
+   "3 &",
+   "3 a",
+   "4",
+   "4 e",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "E",
+    "c": 2,
+    "f": 7
+   },
+   {
+    "nom": "D",
+    "c": 0,
+    "f": 7
+   },
+   {
+    "nom": "E",
+    "c": 0,
+    "f": 9
+   }
+  ],
+  "rythme_tab": "G|    0   0     0   0   0   0     \nD|                                \nA|0           0   0   0   0   0   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "A",
+  "notes_tab": "G|    7   9       \nD|                \nA|7               \nE|                \n   1 & 2 & 3 & 4 &"
  },
  "dont-stop-me-now": {
   "titre": "Queen — Don't Stop Me Now",
@@ -618,7 +802,33 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|                                \nA|5   5   5   5   5   5   5       \nE|                            5   \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|                                \nA|5   5   5   5   5   5   5       \nE|                            5   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "D majeur",
+  "positions_rythme": [
+   "1",
+   "1 &",
+   "2",
+   "2 &",
+   "3",
+   "3 &",
+   "4",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "D",
+    "c": 2,
+    "f": 5
+   },
+   {
+    "nom": "A",
+    "c": 3,
+    "f": 5
+   }
+  ],
+  "rythme_tab": "G|                                \nD|                                \nA|0   0   0   0   0   0   0       \nE|                            0   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "A",
+  "notes_tab": "G|                \nD|                \nA|5               \nE|    5           \n   1 & 2 & 3 & 4 &"
  },
  "every-breath-you-take": {
   "titre": "The Police — Every Breath You Take",
@@ -715,7 +925,28 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|                                \nA|                                \nE|5   5   5   5   5   5   5   5   \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|                                \nA|                                \nE|5   5   5   5   5   5   5   5   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "G# majeur",
+  "positions_rythme": [
+   "1",
+   "1 &",
+   "2",
+   "2 &",
+   "3",
+   "3 &",
+   "4",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "G#",
+    "c": 3,
+    "f": 5
+   }
+  ],
+  "rythme_tab": "G|                                \nD|                                \nA|                                \nE|0   0   0   0   0   0   0   0   \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "E",
+  "notes_tab": "G|                \nD|                \nA|                \nE|5               \n   1 & 2 & 3 & 4 &"
  },
  "get-lucky": {
   "titre": "Daft Punk — Get Lucky",
@@ -803,7 +1034,37 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|                                \nA|2   2   2   0 2     2       5   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|                                \nA|2   2   2   0 2     2       5   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "B mineur",
+  "positions_rythme": [
+   "1",
+   "1 &",
+   "2",
+   "2 &",
+   "2 a",
+   "3 &",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "B",
+    "c": 2,
+    "f": 2
+   },
+   {
+    "nom": "A",
+    "c": 2,
+    "f": 0
+   },
+   {
+    "nom": "D",
+    "c": 2,
+    "f": 5
+   }
+  ],
+  "rythme_tab": "G|                                \nD|                                \nA|0   0   0   0 0     0       0   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "A",
+  "notes_tab": "G|                \nD|                \nA|2   0   5       \nE|                \n   1 & 2 & 3 & 4 &"
  },
  "good-times": {
   "titre": "The Chic — Good Times",
@@ -874,7 +1135,25 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|                                \nA|0       0       0   0 0         \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|                                \nA|0       0       0   0 0         \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "A majeur",
+  "positions_rythme": [
+   "1",
+   "2",
+   "3",
+   "3 &",
+   "3 a"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "A",
+    "c": 2,
+    "f": 0
+   }
+  ],
+  "rythme_tab": "G|                                \nD|                                \nA|0       0       0   0 0         \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "A",
+  "notes_tab": "G|                \nD|                \nA|0               \nE|                \n   1 & 2 & 3 & 4 &"
  },
  "higher-ground": {
   "titre": "Stevie Wonder — Higher Ground",
@@ -964,7 +1243,52 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|1       1                   6   \nA|            6       9           \nE|                2       4       \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|1       1                   6   \nA|            6       9           \nE|                2       4       \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "D# mineur",
+  "positions_rythme": [
+   "1",
+   "2",
+   "2 &",
+   "3",
+   "3 &",
+   "4",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "D#",
+    "c": 1,
+    "f": 1
+   },
+   {
+    "nom": "D#",
+    "c": 2,
+    "f": 6
+   },
+   {
+    "nom": "F#",
+    "c": 3,
+    "f": 2
+   },
+   {
+    "nom": "F#",
+    "c": 2,
+    "f": 9
+   },
+   {
+    "nom": "G#",
+    "c": 3,
+    "f": 4
+   },
+   {
+    "nom": "G#",
+    "c": 1,
+    "f": 6
+   }
+  ],
+  "rythme_tab": "G|                                \nD|0       0                   0   \nA|            0       0           \nE|                0       0       \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "D",
+  "notes_tab": "G|                |                \nD|1               |    6           \nA|    6       9   |                \nE|        2       |4               \n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &"
  },
  "hysteria": {
   "titre": "Muse — Hysteria",
@@ -1133,7 +1457,56 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                                \nD|                                                \nA|                     10          10 10    10 12 \nE|0  0  10 0  10 12 0     0  12 0        12       \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a"
+  "tab": "G|                                                \nD|                                                \nA|                     10          10 10    10 12 \nE|0  0  10 0  10 12 0     0  12 0        12       \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a",
+  "tonalite_probable": "E mineur",
+  "positions_rythme": [
+   "1",
+   "1 e",
+   "1 &",
+   "1 a",
+   "2",
+   "2 e",
+   "2 &",
+   "2 a",
+   "3",
+   "3 e",
+   "3 &",
+   "3 a",
+   "4",
+   "4 e",
+   "4 &",
+   "4 a"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "E",
+    "c": 3,
+    "f": 0
+   },
+   {
+    "nom": "D",
+    "c": 3,
+    "f": 10
+   },
+   {
+    "nom": "E",
+    "c": 3,
+    "f": 12
+   },
+   {
+    "nom": "G",
+    "c": 2,
+    "f": 10
+   },
+   {
+    "nom": "A",
+    "c": 2,
+    "f": 12
+   }
+  ],
+  "rythme_tab": "G|                                \nD|                                \nA|              0       0 0   0 0 \nE|0 0 0 0 0 0 0   0 0 0     0     \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "E",
+  "notes_tab": "G|                        |                        \nD|                        |                        \nA|                  10    |12                      \nE|0     10    12          |                        \n   1  &  2  &  3  &  4  &  1  &  2  &  3  &  4  &"
  },
  "is-this-love": {
   "titre": "Bob Marley — Is This Love",
@@ -1210,7 +1583,41 @@
     "ghost": false
    }
   ],
-  "tab": "G|                2   2           \nD|    2   4                   4   \nA|4                               \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                2   2           \nD|    2   4                   4   \nA|4                               \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "F# mineur",
+  "positions_rythme": [
+   "1",
+   "1 &",
+   "2",
+   "3",
+   "3 &",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "C#",
+    "c": 2,
+    "f": 4
+   },
+   {
+    "nom": "E",
+    "c": 1,
+    "f": 2
+   },
+   {
+    "nom": "F#",
+    "c": 1,
+    "f": 4
+   },
+   {
+    "nom": "A",
+    "c": 0,
+    "f": 2
+   }
+  ],
+  "rythme_tab": "G|                0   0           \nD|    0   0                   0   \nA|0                               \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "D",
+  "notes_tab": "G|            2   \nD|    2   4       \nA|4               \nE|                \n   1 & 2 & 3 & 4 &"
  },
  "lose-yourself-to-dance": {
   "titre": "Daft Punk — Lose Yourself To Dance",
@@ -1280,7 +1687,25 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|                                \nA|2     2 2       2   2           \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|                                \nA|2     2 2       2   2           \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "A# majeur",
+  "positions_rythme": [
+   "1",
+   "1 a",
+   "2",
+   "3",
+   "3 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "A#",
+    "c": 2,
+    "f": 2
+   }
+  ],
+  "rythme_tab": "G|                                \nD|                                \nA|0     0 0       0   0           \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "A",
+  "notes_tab": "G|                \nD|                \nA|2               \nE|                \n   1 & 2 & 3 & 4 &"
  },
  "lovely-day": {
   "titre": "Bill Withers — Lovely Day",
@@ -1377,7 +1802,38 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|2   2     2     2           2 1 \nA|              2           2     \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|2   2     2     2           2 1 \nA|              2           2     \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "E majeur",
+  "positions_rythme": [
+   "1",
+   "1 &",
+   "2 e",
+   "2 a",
+   "3",
+   "4 e",
+   "4 &",
+   "4 a"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "E",
+    "c": 1,
+    "f": 2
+   },
+   {
+    "nom": "B",
+    "c": 2,
+    "f": 2
+   },
+   {
+    "nom": "D#",
+    "c": 1,
+    "f": 1
+   }
+  ],
+  "rythme_tab": "G|                                \nD|0   0     0     0           0 0 \nA|              0           0     \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "D",
+  "notes_tab": "G|                \nD|2       1       \nA|    2           \nE|                \n   1 & 2 & 3 & 4 &"
  },
  "otherside": {
   "titre": "Red Hot Chili Peppers — Otherside",
@@ -1466,7 +1922,27 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|                                \nA|0       0   0   0   0   0   0   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|                                \nA|0       0   0   0   0   0   0   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "A majeur",
+  "positions_rythme": [
+   "1",
+   "2",
+   "2 &",
+   "3",
+   "3 &",
+   "4",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "A",
+    "c": 2,
+    "f": 0
+   }
+  ],
+  "rythme_tab": "G|                                \nD|                                \nA|0       0   0   0   0   0   0   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "A",
+  "notes_tab": "G|                \nD|                \nA|0               \nE|                \n   1 & 2 & 3 & 4 &"
  },
  "sna": {
   "titre": "The White Stripes — Seven Nation Army (With Bass Guitar)",
@@ -1534,7 +2010,35 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|                5               \nA|7           7         7     5   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|                5               \nA|7           7         7     5   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "E mineur",
+  "positions_rythme": [
+   "1",
+   "2 &",
+   "3",
+   "3 a",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "E",
+    "c": 2,
+    "f": 7
+   },
+   {
+    "nom": "G",
+    "c": 1,
+    "f": 5
+   },
+   {
+    "nom": "D",
+    "c": 2,
+    "f": 5
+   }
+  ],
+  "rythme_tab": "G|                                \nD|                0               \nA|0           0         0     0   \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "A",
+  "notes_tab": "G|                \nD|    5           \nA|7       5       \nE|                \n   1 & 2 & 3 & 4 &"
  },
  "starlight": {
   "titre": "Muse — Starlight",
@@ -1631,7 +2135,33 @@
     "ghost": false
    }
   ],
-  "tab": "G|                        \nD|                        \nA|14 14 14 14 14 14 14 16 \nE|                        \n   1  &  2  &  3  &  4  &"
+  "tab": "G|                        \nD|                        \nA|14 14 14 14 14 14 14 16 \nE|                        \n   1  &  2  &  3  &  4  &",
+  "tonalite_probable": "B majeur",
+  "positions_rythme": [
+   "1",
+   "1 &",
+   "2",
+   "2 &",
+   "3",
+   "3 &",
+   "4",
+   "4 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "B",
+    "c": 2,
+    "f": 14
+   },
+   {
+    "nom": "C#",
+    "c": 2,
+    "f": 16
+   }
+  ],
+  "rythme_tab": "G|                \nD|                \nA|0 0 0 0 0 0 0 0 \nE|                \n   1 & 2 & 3 & 4 &",
+  "rythme_corde": "A",
+  "notes_tab": "G|                        \nD|                        \nA|14    16                \nE|                        \n   1  &  2  &  3  &  4  &"
  },
  "superstition": {
   "titre": "Stevie Wonder — Superstition",
@@ -1693,7 +2223,24 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                \nD|1       1       1       1       \nA|                                \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                                \nD|1       1       1       1       \nA|                                \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "D# majeur",
+  "positions_rythme": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "D#",
+    "c": 1,
+    "f": 1
+   }
+  ],
+  "rythme_tab": "G|                                \nD|0       0       0       0       \nA|                                \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "D",
+  "notes_tab": "G|                \nD|1               \nA|                \nE|                \n   1 & 2 & 3 & 4 &"
  },
  "under-pressure": {
   "titre": "Queen — Under Pressure",
@@ -1782,7 +2329,32 @@
     "ghost": false
    }
   ],
-  "tab": "G|                                                \nD|12    12    12    12 12 12                      \nA|                              12                \nE|                                                \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a"
+  "tab": "G|                                                \nD|12    12    12    12 12 12                      \nA|                              12                \nE|                                                \n   1  e  &  a  2  e  &  a  3  e  &  a  4  e  &  a",
+  "tonalite_probable": "D majeur",
+  "positions_rythme": [
+   "1",
+   "1 &",
+   "2",
+   "2 &",
+   "2 a",
+   "3",
+   "3 &"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "D",
+    "c": 1,
+    "f": 12
+   },
+   {
+    "nom": "A",
+    "c": 2,
+    "f": 12
+   }
+  ],
+  "rythme_tab": "G|                                \nD|0   0   0   0 0 0               \nA|                    0           \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "D",
+  "notes_tab": "G|                        \nD|12                      \nA|      12                \nE|                        \n   1  &  2  &  3  &  4  &"
  },
  "virtual-insanity": {
   "titre": "Jamiroquai — Virtual Insanity",
@@ -1854,6 +2426,44 @@
     "ghost": false
    }
   ],
-  "tab": "G|                  4             \nD|  6                             \nA|          1     2               \nE|4                               \n   1 e & a 2 e & a 3 e & a 4 e & a"
+  "tab": "G|                  4             \nD|  6                             \nA|          1     2               \nE|4                               \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "tonalite_probable": "G# mineur",
+  "positions_rythme": [
+   "1",
+   "1 e",
+   "2 e",
+   "3",
+   "3 e"
+  ],
+  "notes_uniques": [
+   {
+    "nom": "G#",
+    "c": 3,
+    "f": 4
+   },
+   {
+    "nom": "G#",
+    "c": 1,
+    "f": 6
+   },
+   {
+    "nom": "A#",
+    "c": 2,
+    "f": 1
+   },
+   {
+    "nom": "B",
+    "c": 2,
+    "f": 2
+   },
+   {
+    "nom": "B",
+    "c": 0,
+    "f": 4
+   }
+  ],
+  "rythme_tab": "G|                  0             \nD|  0                             \nA|          0     0               \nE|0                               \n   1 e & a 2 e & a 3 e & a 4 e & a",
+  "rythme_corde": "A",
+  "notes_tab": "G|                |4               \nD|    6           |                \nA|        1   2   |                \nE|4               |                \n   1 & 2 & 3 & 4 &  1 & 2 & 3 & 4 &"
  }
 }

@@ -33,7 +33,31 @@
     "riff_bpm": 98,
     "riff_source": "John Rousseau",
     "riff_url": "https://www.songsterr.com/a/wsa/bill-withers-lovely-day-bass-tab-s498002",
-    "riff_info": "Riff principal mesuré sur la piste basse Songsterr « John Rousseau », répété 19 fois dans le morceau, tempo réel 98 BPM ; notes du riff : E E E B E B E D#."
+    "riff_info": "Le riff attaque sur : 1, 1 &, 2 e, 2 a, 3, 4 e, 4 &, 4 a. Sous-division dominante : doubles croches. Tonalité probable du riff : E majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (D2) — Si (A2) — Ré# (D1).",
+    "ateliers": [
+      {
+        "slug": "lovely-day",
+        "titre": "Lovely Day",
+        "titre_complet": "Bill Withers — Lovely Day",
+        "bpm": 98,
+        "source": "John Rousseau",
+        "riff_tab": "G|                                \nD|2   2     2     2           2 1 \nA|              2           2     \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+        "rythme_tab": "G|                                \nD|0   0     0     0           0 0 \nA|              0           0     \nE|                                \n   1 e & a 2 e & a 3 e & a 4 e & a",
+        "rythme_corde": "D",
+        "notes_tab": "G|                \nD|2       1       \nA|    2           \nE|                \n   1 & 2 & 3 & 4 &",
+        "analyse_rythme": "Le riff attaque sur : 1, 1 &, 2 e, 2 a, 3, 4 e, 4 &, 4 a. Sous-division dominante : doubles croches.",
+        "analyse_notes": "Tonalité probable du riff : E majeur (une basse seule ne tranche pas toujours, confirme à l'oreille avec le morceau). Notes utilisées, dans l'ordre d'apparition : Mi (D2) — Si (A2) — Ré# (D1).",
+        "plan": [
+          "Rythme à nu : joue la tablature « rythme seul » (une seule corde à vide) en suivant le décompte, à 60 BPM puis 80 BPM, sans manquer une attaque. La régularité passe avant tout.",
+          "Notes isolées : joue la tablature « notes seules » en noires, en repérant chaque case sur le manche ; reviens en position entre deux notes éloignées.",
+          "Assemblage lent : riff complet à 50 % puis 75 % du tempo réel (boutons ×0,5 et ×0,75 sous la tablature du riff).",
+          "Tempo réel (98 BPM) : boucle 🔁 sur la tablature, ou lance la piste Songsterr (lien ci-dessous) et joue le riff par-dessus, puis accompagne tout le morceau."
+        ],
+        "repetitions": 19,
+        "nb_mesures_riff": 1,
+        "url": "https://www.songsterr.com/a/wsa/bill-withers-lovely-day-bass-tab-s498002"
+      }
+    ]
   },
   "bilan": null,
   "enregistrement_hebdo": "Enregistrer le shuffle à 90 BPM, la gamme blues et un chorus d'impro sur 12 mesures.",
